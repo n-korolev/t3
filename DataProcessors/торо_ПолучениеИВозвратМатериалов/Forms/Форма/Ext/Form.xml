@@ -1,0 +1,737 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаИнформированияОРасчетеПроектныхЗатрат" id="144">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа информирования о расчете проектных затрат</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа информирования о расчете проектных затрат</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:NavigationColor</BackColor>
+			<ExtendedTooltip name="ГруппаИнформированияОРасчетеПроектныхЗатратРасширеннаяПодсказка" id="145"/>
+			<ChildItems>
+				<PictureDecoration name="ПредупреждениеРасчетПроектныхЗатратКартинка" id="146">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Предупреждение расчет проектных затрат картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Picture>
+						<xr:Ref>StdPicture.Information</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ContextMenu name="ПредупреждениеРасчетПроектныхЗатратКартинкаКонтекстноеМеню" id="147"/>
+					<ExtendedTooltip name="ПредупреждениеРасчетПроектныхЗатратКартинкаРасширеннаяПодсказка" id="148"/>
+				</PictureDecoration>
+				<LabelDecoration name="ПредупреждениеРасчетПроектныхЗатрат" id="141">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для некоторых ремонтов еще не выполнен расчет проектных затрат, затраты по ним не будут отображаться</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПредупреждениеРасчетПроектныхЗатратКонтекстноеМеню" id="142"/>
+					<ExtendedTooltip name="ПредупреждениеРасчетПроектныхЗатратРасширеннаяПодсказка" id="143"/>
+				</LabelDecoration>
+				<Button name="РассчитатьПроектныеЗатратыСейчас" id="149">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.РассчитатьПроектныеЗатратыСейчас</CommandName>
+					<BackColor>style:FormBackColor</BackColor>
+					<Picture>
+						<xr:Ref>CommonPicture.ДлительнаяОперацияСиняяСНоменклатурой</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="РассчитатьПроектныеЗатратыСейчасРасширеннаяПодсказка" id="150"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПодразделениеСкладДата" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение / Склад / РемонтыПоДату</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подразделение склад дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодразделениеСкладДатаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Подразделение" id="9">
+					<DataPath>Подразделение</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="11"/>
+					<Events>
+						<Event name="OnChange">ПодразделениеПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПодразделениеСклад" id="12">
+					<DataPath>Склад</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ПодразделениеСкладКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ПодразделениеСкладРасширеннаяПодсказка" id="14"/>
+					<Events>
+						<Event name="OnChange">ПодразделениеСкладПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Период" id="58">
+					<DataPath>Период</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ПериодКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="60"/>
+					<Events>
+						<Event name="OnChange">ПериодПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Материалы" id="15">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Материалы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МатериалыКонтекстноеМеню" id="16">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="МатериалыКонтекстноеМенюГруппаСкорректировать" id="117">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа скорректировать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа скорректировать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюГруппаСкорректироватьРасширеннаяПодсказка" id="118"/>
+						<ChildItems>
+							<Button name="МатериалыКонтекстноеМенюПереместитьИзлишкиНаДругойСклад" id="65">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПереместитьИзлишкиНаДругойСклад</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюПереместитьИзлишкиНаДругойСкладРасширеннаяПодсказка" id="66"/>
+							</Button>
+							<Button name="МатериалыКонтекстноеМенюУстранитьДефицитЗаказами" id="125">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.УстранитьДефицитЗаказами</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюУстранитьДефицитЗаказамиРасширеннаяПодсказка" id="126"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="МатериалыКонтекстноеМенюОбновить" id="131">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Обновить</CommandName>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюОбновитьРасширеннаяПодсказка" id="132"/>
+					</Button>
+					<ButtonGroup name="МатериалыКонтекстноеМенюГруппаПоиск" id="127">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа поиск</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа поиск</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюГруппаПоискРасширеннаяПодсказка" id="128"/>
+						<ChildItems>
+							<Button name="МатериалыКонтекстноеМенюНайти" id="85">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.Find</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюНайтиРасширеннаяПодсказка" id="86"/>
+							</Button>
+							<Button name="МатериалыКонтекстноеМенюОтменитьПоиск" id="87">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.CancelSearch</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="88"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="МатериалыКонтекстноеМенюГруппаПереместить" id="119">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа переместить</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа переместить</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюГруппаПереместитьРасширеннаяПодсказка" id="120"/>
+						<ChildItems>
+							<Button name="МатериалыКонтекстноеМенюПереместитьВверх" id="89">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.MoveUp</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюПереместитьВверхРасширеннаяПодсказка" id="90"/>
+							</Button>
+							<Button name="МатериалыКонтекстноеМенюПереместитьВниз" id="91">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.MoveDown</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюПереместитьВнизРасширеннаяПодсказка" id="92"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="МатериалыКонтекстноеМенюГруппаСортировать" id="115">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа сортировать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы контекстное меню группа сортировать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюГруппаСортироватьРасширеннаяПодсказка" id="116"/>
+						<ChildItems>
+							<Button name="МатериалыКонтекстноеМенюСортироватьСписокПоВозрастанию" id="93">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.SortListAsc</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="94"/>
+							</Button>
+							<Button name="МатериалыКонтекстноеМенюСортироватьСписокПоУбыванию" id="95">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.SortListDesc</CommandName>
+								<ExtendedTooltip name="МатериалыКонтекстноеМенюСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="96"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="МатериалыКонтекстноеМенюВывестиСписок" id="97">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.OutputList</CommandName>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="98"/>
+					</Button>
+					<Button name="МатериалыКонтекстноеМенюКопироватьВБуферОбмена" id="99">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.CopyToClipboard</CommandName>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюКопироватьВБуферОбменаРасширеннаяПодсказка" id="100"/>
+					</Button>
+					<Button name="МатериалыКонтекстноеМенюВыделитьВсе" id="101">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.SelectAll</CommandName>
+						<ExtendedTooltip name="МатериалыКонтекстноеМенюВыделитьВсеРасширеннаяПодсказка" id="102"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="МатериалыКоманднаяПанель" id="17">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="Скорректировать" id="63">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Скорректировать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Скорректировать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СкорректироватьРасширеннаяПодсказка" id="64"/>
+						<ChildItems>
+							<Button name="МатериалыОформитьЗаказДляУстраненияОжидаемогоДефицита" id="61">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПереместитьИзлишкиНаДругойСклад</CommandName>
+								<ExtendedTooltip name="МатериалыОформитьЗаказДляУстраненияОжидаемогоДефицитаРасширеннаяПодсказка" id="62"/>
+							</Button>
+							<Button name="МатериалыУстранитьДефицитЗаказами" id="121">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.УстранитьДефицитЗаказами</CommandName>
+								<ExtendedTooltip name="МатериалыУстранитьДефицитЗаказамиРасширеннаяПодсказка" id="122"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="МатериалыОбновить" id="129">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Обновить</CommandName>
+						<ExtendedTooltip name="МатериалыОбновитьРасширеннаяПодсказка" id="130"/>
+					</Button>
+					<ButtonGroup name="МатериалыГруппаПоиск" id="123">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы группа поиск</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы группа поиск</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыГруппаПоискРасширеннаяПодсказка" id="124"/>
+						<ChildItems>
+							<Button name="МатериалыНайти" id="67">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.Find</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="МатериалыНайтиРасширеннаяПодсказка" id="68"/>
+							</Button>
+							<Button name="МатериалыОтменитьПоиск" id="69">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Материалы.StandardCommand.CancelSearch</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="МатериалыОтменитьПоискРасширеннаяПодсказка" id="70"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="МатериалыГруппаСортировать" id="111">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы группа сортировать</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы группа сортировать</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыГруппаСортироватьРасширеннаяПодсказка" id="112"/>
+						<ChildItems>
+							<Button name="МатериалыСортироватьСписокПоВозрастанию" id="133">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СортироватьМатериалыПоВозрастанию</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="МатериалыСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="134"/>
+							</Button>
+							<Button name="МатериалыСортироватьСписокПоУбыванию" id="135">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.СортироватьМатериалыПоУбыванию</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="МатериалыСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="136"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="МатериалыВывестиСписок" id="79">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.OutputList</CommandName>
+						<ExtendedTooltip name="МатериалыВывестиСписокРасширеннаяПодсказка" id="80"/>
+					</Button>
+					<Button name="КопироватьВБуферОбмена" id="81">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.CopyToClipboard</CommandName>
+						<ExtendedTooltip name="КопироватьВБуферОбменаРасширеннаяПодсказка" id="82"/>
+					</Button>
+					<Button name="МатериалыВыделитьВсе" id="83">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Материалы.StandardCommand.SelectAll</CommandName>
+						<ExtendedTooltip name="МатериалыВыделитьВсеРасширеннаяПодсказка" id="84"/>
+					</Button>
+					<ButtonGroup name="МатериалыГруппаФорма" id="109">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кнопки формы</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы группа форма</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="МатериалыГруппаФормаРасширеннаяПодсказка" id="110"/>
+						<ChildItems>
+							<Button name="МатериалыИзменитьФорму" id="105">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+								<ExtendedTooltip name="МатериалыИзменитьФормуРасширеннаяПодсказка" id="106"/>
+							</Button>
+							<Button name="МатериалыСправка" id="107">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.StandardCommand.Help</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="МатериалыСправкаРасширеннаяПодсказка" id="108"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="МатериалыВосстановитьЗначения" id="139">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.StandardCommand.RestoreValues</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="МатериалыВосстановитьЗначенияРасширеннаяПодсказка" id="140"/>
+					</Button>
+					<Button name="МатериалыСохранитьЗначения" id="137">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.StandardCommand.SaveValues</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="МатериалыСохранитьЗначенияРасширеннаяПодсказка" id="138"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="МатериалыРасширеннаяПодсказка" id="18"/>
+			<SearchStringAddition name="МатериалыСтрокаПоиска" id="19">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыСтрокаПоискаКонтекстноеМеню" id="22"/>
+				<ExtendedTooltip name="МатериалыСтрокаПоискаРасширеннаяПодсказка" id="23"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МатериалыСостояниеПросмотра" id="24">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыСостояниеПросмотраКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="МатериалыСостояниеПросмотраРасширеннаяПодсказка" id="28"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МатериалыУправлениеПоиском" id="29">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыУправлениеПоискомКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="МатериалыУправлениеПоискомРасширеннаяПодсказка" id="33"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">МатериалыВыбор</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="МатериалыНоменклатура" id="37">
+					<DataPath>Объект.Материалы.Номенклатура</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыНоменклатураКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="МатериалыНоменклатураРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<InputField name="МатериалыХарактеристика" id="40">
+					<DataPath>Объект.Материалы.Характеристика</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыХарактеристикаКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="МатериалыХарактеристикаРасширеннаяПодсказка" id="42"/>
+				</InputField>
+				<InputField name="МатериалыЕдиницаИзмерения" id="43">
+					<DataPath>Объект.Материалы.ЕдиницаИзмерения</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ед. изм.</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыЕдиницаИзмеренияКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="МатериалыЕдиницаИзмеренияРасширеннаяПодсказка" id="45"/>
+				</InputField>
+				<InputField name="МатериалыОстатокНаСкладе" id="46">
+					<DataPath>Объект.Материалы.ОстатокНаСкладе</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыОстатокНаСкладеКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="МатериалыОстатокНаСкладеРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="МатериалыОстатокВсего" id="49">
+					<DataPath>Объект.Материалы.ОстатокВсего</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыОстатокВсегоКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="МатериалыОстатокВсегоРасширеннаяПодсказка" id="51"/>
+				</InputField>
+				<InputField name="МатериалыТекущийИзлишекДефицит" id="52">
+					<DataPath>Объект.Материалы.ТекущийИзлишекДефицит</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыТекущийИзлишекДефицитКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="МатериалыТекущийИзлишекДефицитРасширеннаяПодсказка" id="54"/>
+				</InputField>
+				<InputField name="МатериалыПланируемыйИзлишекДефицит" id="55">
+					<DataPath>Объект.Материалы.ПланируемыйИзлишекДефицит</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыПланируемыйИзлишекДефицитКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="МатериалыПланируемыйИзлишекДефицитРасширеннаяПодсказка" id="57"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_ПолучениеИВозвратМатериалов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Columns>
+				<AdditionalColumns table="Объект.Материалы">
+					<Column name="ХарактеристикиИспользуются" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Характеристики используются</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВыбраннаяСтрокаДляОтбора" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбранная строка для отбора</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Склад" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+			<Save>
+				<Field>Склад</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Период" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+			<Save>
+				<Field>Период</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Подразделение" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+			</Type>
+			<Save>
+				<Field>Подразделение</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Направление" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Направление</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Направление</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Сортировка" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Сортировка</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ВсеПроектныеЗатратыРассчитаны" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все проектные затраты рассчитаны</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторЗадания" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор задания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПереместитьИзлишкиНаДругойСклад" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить излишки на другой склад</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить излишки на другой склад</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПереместитьИзлишкиНаДругойСклад</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УстранитьДефицитЗаказами" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Устранить дефицит заказами</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Устранить дефицит заказами</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УстранитьДефицитЗаказами</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Обновить" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>F5</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СортироватьМатериалыПоВозрастанию" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать материалы по возрастанию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать материалы по возрастанию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListAsc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СортироватьМатериалыПоВозрастанию</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СортироватьМатериалыПоУбыванию" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать материалы по убыванию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать материалы по убыванию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListDesc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СортироватьМатериалыПоУбыванию</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="РассчитатьПроектныеЗатратыСейчас" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать проектные затраты сейчас</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать проектные затраты сейчас</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РассчитатьПроектныеЗатратыСейчас</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,742 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройка интеграции с АИС Диспетчер</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСоставОтправляемыхДанных" id="91">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоставОтправляемыхДанных</CommandName>
+				<ExtendedTooltip name="ФормаСоставОтправляемыхДанныхРасширеннаяПодсказка" id="92"/>
+			</Button>
+			<Popup name="ГруппаСинхронизация" id="84">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Синхронизация</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа синхронизация</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Picture>
+					<xr:Ref>CommonPicture.СинхронизацияДанных</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Representation>PictureAndText</Representation>
+				<ExtendedTooltip name="ГруппаСинхронизацияРасширеннаяПодсказка" id="85"/>
+				<ChildItems>
+					<Button name="ФормаОткрытьФормуПервичногоСопоставленияСправочников" id="66">
+						<Type>CommandBarHyperlink</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>Form.Command.ОткрытьФормуПервичногоСопоставленияСправочников</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.СинхронизацияДанныхИнтерактивноеВыполнение</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Загрузка и сопоставление НСИ</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ФормаОткрытьФормуПервичногоСопоставленияСправочниковРасширеннаяПодсказка" id="67"/>
+					</Button>
+					<Button name="ФормаОткрытьФормуЗагрузкиДанныхПоОР" id="89">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ОткрытьФормуЗагрузкиДанныхПоОР</CommandName>
+						<Picture>
+							<xr:Ref>CommonPicture.СинхронизацияДанныхНастройка</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Загрузка данных по ОР</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ФормаОткрытьФормуЗагрузкиДанныхПоОРРасширеннаяПодсказка" id="90"/>
+					</Button>
+					<Button name="ВыполнитьОбмен" id="68">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+						<CommandName>Form.Command.ВыполнитьОбмен</CommandName>
+						<BackColor>#FFE100</BackColor>
+						<BorderColor>#71641A</BorderColor>
+						<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+						<Picture>
+							<xr:Ref>CommonPicture.СинхронизацияДанныхВыполнение</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<ExtendedTooltip name="ВыполнитьОбменРасширеннаяПодсказка" id="69"/>
+					</Button>
+				</ChildItems>
+			</Popup>
+			<Button name="НастроитьРасписание" id="64">
+				<Type>CommandBarHyperlink</Type>
+				<Representation>PictureAndText</Representation>
+				<Enabled>false</Enabled>
+				<CommandName>Form.Command.НастроитьРасписание</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.ScheduledJob</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Настроить расписание</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="НастроитьРасписаниеРасширеннаяПодсказка" id="65"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКодИНаименование" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код и наименование</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код и наименование</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКодИНаименованиеРасширеннаяПодсказка" id="55"/>
+			<ChildItems>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметры" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="61"/>
+		</UsualGroup>
+		<UsualGroup name="ГруппаНастройкиПодключения" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки подключения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки подключения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаНастройкиПодключенияРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаАдресИПорт" id="56">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа адрес и порт</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа адрес и порт</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ГруппаАдресИПортРасширеннаяПодсказка" id="57"/>
+					<ChildItems>
+						<InputField name="АдресСервера" id="13">
+							<DataPath>Объект.АдресСервера</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="АдресСервераКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="АдресСервераРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<InputField name="ПортСервера" id="16">
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПортСервераКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПортСервераРасширеннаяПодсказка" id="18"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПользовательИПароль" id="58">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользователь и пароль</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользователь и пароль</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ГруппаПользовательИПарольРасширеннаяПодсказка" id="59"/>
+					<ChildItems>
+						<InputField name="ИмяПользователя" id="19">
+							<DataPath>Объект.ИмяПользователя</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ИмяПользователяКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ИмяПользователяРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<UsualGroup name="ГруппаПароль" id="48">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пароль</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пароль</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="49"/>
+							<ChildItems>
+								<InputField name="Пароль" id="43">
+									<DataPath>Пароль</DataPath>
+									<PasswordMode>true</PasswordMode>
+									<ContextMenu name="ПарольКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="45"/>
+								</InputField>
+								<Button name="ПоказатьПароль" id="46">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПоказатьПароль</CommandName>
+									<ExtendedTooltip name="ПоказатьПарольРасширеннаяПодсказка" id="47"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРегламентноеЗадание" id="76">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регламентное задание</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа регламентное задание</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="ГруппаРегламентноеЗаданиеРасширеннаяПодсказка" id="77"/>
+			<ChildItems>
+				<CheckBoxField name="ИспользованиеРегламентногоЗадания" id="81">
+					<DataPath>ИспользованиеРегламентногоЗадания</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании регламентного задания синхронизация с АИС Диспетчер будет проходить автоматически по заданному расписанию. Для настройки расписания нажмите на команду &lt;Настроить расписание&gt;</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ИспользованиеРегламентногоЗаданияКонтекстноеМеню" id="82"/>
+					<ExtendedTooltip name="ИспользованиеРегламентногоЗаданияРасширеннаяПодсказка" id="83"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметрыИнтеграции" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры интеграции</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры интеграции</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаПараметрыИнтеграцииРасширеннаяПодсказка" id="53"/>
+			<ChildItems>
+				<CheckBoxField name="ВыгружатьПодразделения" id="22">
+					<DataPath>Объект.ВыгружатьПодразделения</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании интеграции с АИС Диспетчер нельзя использовать обмен с 1С:ERP, 1С:ЗУП и 1С:УТ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыгружатьПодразделенияКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ВыгружатьПодразделенияРасширеннаяПодсказка" id="24"/>
+				</CheckBoxField>
+				<CheckBoxField name="ВыгружатьСотрудников" id="25">
+					<DataPath>Объект.ВыгружатьСотрудников</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании интеграции с АИС Диспетчер нельзя использовать обмен с 1С:ERP, 1С:ЗУП и 1С:УТ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыгружатьСотрудниковКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ВыгружатьСотрудниковРасширеннаяПодсказка" id="27"/>
+				</CheckBoxField>
+				<CheckBoxField name="ВыгружатьОбъектыРемонта" id="28">
+					<DataPath>Объект.ВыгружатьОбъектыРемонта</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании интеграции с АИС Диспетчер нельзя использовать обмен с 1С:ERP</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыгружатьОбъектыРемонтаКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ВыгружатьОбъектыРемонтаРасширеннаяПодсказка" id="30"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗагружатьВыявленныеДефекты" id="37">
+					<DataPath>Объект.ЗагружатьВыявленныеДефекты</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗагружатьВыявленныеДефектыКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ЗагружатьВыявленныеДефектыРасширеннаяПодсказка" id="39"/>
+					<Events>
+						<Event name="OnChange">ЗагружатьВыявленныеДефектыПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<UsualGroup name="ГруппаИнициаторыВД" id="124">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа инициаторы ВД</v8:content>
+						</v8:item>
+					</Title>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаИнициаторыВДРасширеннаяПодсказка" id="125"/>
+					<ChildItems>
+						<LabelDecoration name="Отступ1" id="121">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>   </v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Отступ1КонтекстноеМеню" id="122"/>
+							<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="123"/>
+						</LabelDecoration>
+						<CheckBoxField name="ЗагружатьИнициатораВД" id="118">
+							<DataPath>Объект.ЗагружатьИнициатораВД</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЗагружатьИнициатораВДКонтекстноеМеню" id="119"/>
+							<ExtendedTooltip name="ЗагружатьИнициатораВДРасширеннаяПодсказка" id="120"/>
+							<Events>
+								<Event name="OnChange">ЗагружатьИнициатораВДПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСостояний" id="113">
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСостоянийРасширеннаяПодсказка" id="114"/>
+					<ChildItems>
+						<CheckBoxField name="ЗагружатьСостоянияОР" id="31">
+							<DataPath>Объект.ЗагружатьСостоянияОР</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЗагружатьСостоянияОРКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ЗагружатьСостоянияОРРасширеннаяПодсказка" id="33"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<CheckBoxField name="ЗагружатьКонтролируемыеПоказателиОР" id="34">
+					<DataPath>Объект.ЗагружатьКонтролируемыеПоказателиОР</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗагружатьКонтролируемыеПоказателиОРКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ЗагружатьКонтролируемыеПоказателиОРРасширеннаяПодсказка" id="36"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗагружатьНаработкуОР" id="86">
+					<DataPath>Объект.ЗагружатьНаработкуОР</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗагружатьНаработкуОРКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ЗагружатьНаработкуОРРасширеннаяПодсказка" id="88"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗагружатьЦеныНоменклатуры" id="99">
+					<DataPath>Объект.ЗагружатьЦеныНоменклатуры</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗагружатьЦеныНоменклатурыКонтекстноеМеню" id="100"/>
+					<ExtendedTooltip name="ЗагружатьЦеныНоменклатурыРасширеннаяПодсказка" id="101"/>
+					<Events>
+						<Event name="OnChange">ЗагружатьЦеныНоменклатурыПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ЗначенияПоУмолчанию" id="62">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения по умолчанию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения по умолчанию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="ЗначенияПоУмолчаниюРасширеннаяПодсказка" id="63"/>
+			<ChildItems>
+				<InputField name="ОрганизацияПоУмолчанию" id="7">
+					<DataPath>Объект.ОрганизацияПоУмолчанию</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОрганизацияПоУмолчаниюКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОрганизацияПоУмолчаниюРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="ГрафикРаботы" id="70">
+					<DataPath>Объект.ГрафикРаботы</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ГрафикРаботыКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ГрафикРаботыРасширеннаяПодсказка" id="72"/>
+				</InputField>
+				<InputField name="ВидПускаПоУмолчанию" id="10">
+					<DataPath>Объект.ВидПускаПоУмолчанию</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ВидПускаПоУмолчаниюКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ВидПускаПоУмолчаниюРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="УсловияВыявленияДефектаПоУмолчанию" id="73">
+					<DataPath>Объект.УсловияВыявленияДефектаПоУмолчанию</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="УсловияВыявленияДефектаПоУмолчаниюКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="УсловияВыявленияДефектаПоУмолчаниюРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<InputField name="ВидДефекта" id="115">
+					<DataPath>Объект.ВидДефекта</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ВидДефектаКонтекстноеМеню" id="116"/>
+					<ExtendedTooltip name="ВидДефектаРасширеннаяПодсказка" id="117"/>
+				</InputField>
+				<UsualGroup name="ГруппаДатаОтсчета" id="105">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата отсчета</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата отсчета</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ГруппаДатаОтсчетаРасширеннаяПодсказка" id="106"/>
+					<ChildItems>
+						<InputField name="ДатаОтсчетаДляЗагрузкиДокументов" id="40">
+							<DataPath>Объект.ДатаОтсчетаДляЗагрузкиДокументов</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаОтсчетаДляЗагрузкиДокументовКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ДатаОтсчетаДляЗагрузкиДокументовРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<PictureDecoration name="Декорация1" id="110">
+							<Picture>
+								<xr:Ref>CommonPicture.торо_Важно</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<ContextMenu name="Декорация1КонтекстноеМеню" id="111"/>
+							<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="112"/>
+						</PictureDecoration>
+						<InputField name="ДетализацияПериодаЗагрузкиДанных" id="107">
+							<DataPath>Объект.ДетализацияПериодаЗагрузкиДанных</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Данная настройка позволяет разбить период, за который загружаются и обрабатываются данные мониторинга, на порции заданной детализации. Чем быстрее увеличивается объем данных в АИС Диспетчер, тем меньшую детализацию следуюет выбирать</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ДетализацияПериодаЗагрузкиДанныхКонтекстноеМеню" id="108"/>
+							<ExtendedTooltip name="ДетализацияПериодаЗагрузкиДанныхРасширеннаяПодсказка" id="109"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="ВидНоменклатурыКомплектующее" id="93">
+					<DataPath>Объект.ВидНоменклатурыКомплектующее</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ВидНоменклатурыКомплектующееКонтекстноеМеню" id="94"/>
+					<ExtendedTooltip name="ВидНоменклатурыКомплектующееРасширеннаяПодсказка" id="95"/>
+				</InputField>
+				<InputField name="ВидНоменклатурыРасходныйМатериал" id="96">
+					<DataPath>Объект.ВидНоменклатурыРасходныйМатериал</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ВидНоменклатурыРасходныйМатериалКонтекстноеМеню" id="97"/>
+					<ExtendedTooltip name="ВидНоменклатурыРасходныйМатериалРасширеннаяПодсказка" id="98"/>
+				</InputField>
+				<InputField name="ВидЦеныДляНоменклатуры" id="102">
+					<DataPath>Объект.ВидЦеныДляНоменклатуры</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ВидЦеныДляНоменклатурыКонтекстноеМеню" id="103"/>
+					<ExtendedTooltip name="ВидЦеныДляНоменклатурыРасширеннаяПодсказка" id="104"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ExchangePlanObject.торо_ИнтеграцияСАИСДиспетчер</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="Пароль" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Расписание" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расписание</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ИспользованиеРегламентногоЗадания" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использование регламентного задания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="IDЗадания" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>IDЗадания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПоказатьПароль" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать пароль</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать пароль</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.торо_ПоказатьПароль</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПоказатьПароль</Action>
+			<Representation>Picture</Representation>
+		</Command>
+		<Command name="НастроитьРасписание" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить расписание</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить расписание</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастроитьРасписание</Action>
+		</Command>
+		<Command name="ОткрытьФормуПервичногоСопоставленияСправочников" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть форму первичного сопоставления справочников</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть форму первичного сопоставления справочников</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьФормуПервичногоСопоставленияСправочников</Action>
+		</Command>
+		<Command name="ВыполнитьОбмен" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить обмен</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить обмен</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьОбмен</Action>
+		</Command>
+		<Command name="ОткрытьФормуЗагрузкиДанныхПоОР" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть форму загрузки данных по ОР</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть форму загрузки данных по ОР</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьФормуЗагрузкиДанныхПоОР</Action>
+		</Command>
+		<Command name="СоставОтправляемыхДанных" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состав отправляемых данных</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состав отправляемых данных</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.InputFieldOpen</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СоставОтправляемыхДанных</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
+</Form>

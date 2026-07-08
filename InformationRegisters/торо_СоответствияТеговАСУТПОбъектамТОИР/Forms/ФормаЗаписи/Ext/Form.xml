@@ -1,0 +1,380 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="Отключить" id="25">
+			<DataPath>Запись.Отключить</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ОтключитьКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ОтключитьРасширеннаяПодсказка" id="27"/>
+		</CheckBoxField>
+		<UsualGroup name="ГруппаВходныеПараметры" id="95">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Входные параметры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа входные параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаВходныеПараметрыРасширеннаяПодсказка" id="96"/>
+			<ChildItems>
+				<InputField name="НаименованиеОР" id="1">
+					<DataPath>Запись.НаименованиеОР</DataPath>
+					<ContextMenu name="НаименованиеОРКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НаименованиеОРРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Тег" id="4">
+					<DataPath>Запись.Тег</DataPath>
+					<ContextMenu name="ТегКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ТегРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Подключение" id="7">
+					<DataPath>Запись.Подключение</DataPath>
+					<ContextMenu name="ПодключениеКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ПодключениеРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВыходныеПараметры" id="97">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры создания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа выходные параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаВыходныеПараметрыРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<InputField name="ОбъектРемонта" id="10">
+					<DataPath>Запись.ОбъектРемонта</DataPath>
+					<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">ОбъектРемонтаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТипСигнала" id="13">
+					<DataPath>Запись.ТипСигнала</DataPath>
+					<ContextMenu name="ТипСигналаКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ТипСигналаРасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">ТипСигналаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Ответственный" id="28">
+					<DataPath>Запись.Ответственный</DataPath>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="Подразделение" id="31">
+					<DataPath>Запись.Подразделение</DataPath>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<InputField name="Организация" id="34">
+					<DataPath>Запись.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<Pages name="Настройки" id="46">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<PagesRepresentation>None</PagesRepresentation>
+					<ExtendedTooltip name="НастройкиРасширеннаяПодсказка" id="47"/>
+					<ChildItems>
+						<Page name="стрСостояние" id="48">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Состояние</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки сигнала "Состояние"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<ExtendedTooltip name="стрСостояниеРасширеннаяПодсказка" id="49"/>
+							<ChildItems>
+								<InputField name="Состояние" id="22">
+									<DataPath>Запись.Состояние</DataPath>
+									<ContextMenu name="СостояниеКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="СостояниеРасширеннаяПодсказка" id="24"/>
+								</InputField>
+								<InputField name="ПричинаПростоя" id="37">
+									<DataPath>Запись.ПричинаПростоя</DataPath>
+									<ContextMenu name="ПричинаПростояКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ПричинаПростояРасширеннаяПодсказка" id="39"/>
+								</InputField>
+								<CheckBoxField name="РаспространятьСостояниеНаПодчиненных" id="89">
+									<DataPath>Запись.РаспространятьСостояниеНаПодчиненных</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Распространять на подчиненных</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РаспространятьСостояниеНаПодчиненныхКонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="РаспространятьСостояниеНаПодчиненныхРасширеннаяПодсказка" id="91"/>
+								</CheckBoxField>
+								<LabelDecoration name="Декорация4" id="77">
+									<ContextMenu name="Декорация4КонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="79"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="стрПоказатель" id="50">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Показатель</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки сигнала "Показатель"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<ExtendedTooltip name="стрПоказательРасширеннаяПодсказка" id="51"/>
+							<ChildItems>
+								<InputField name="Показатель" id="16">
+									<DataPath>Запись.Показатель</DataPath>
+									<ClearButton>false</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>false</OpenButton>
+									<CreateButton>false</CreateButton>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="ПоказательКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ПоказательРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<LabelDecoration name="Декорация5" id="80">
+									<ContextMenu name="Декорация5КонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="82"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="стрНаработка" id="52">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Наработка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки сигнала "Наработка"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<ExtendedTooltip name="стрНаработкаРасширеннаяПодсказка" id="53"/>
+							<ChildItems>
+								<InputField name="ПараметрНаработки" id="19">
+									<DataPath>Запись.ПараметрНаработки</DataPath>
+									<ClearButton>false</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>false</OpenButton>
+									<CreateButton>false</CreateButton>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="ПараметрНаработкиКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ПараметрНаработкиРасширеннаяПодсказка" id="21"/>
+									<Events>
+										<Event name="StartChoice">ПараметрНаработкиНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<InputField name="НаработкаНакопительнымИтогом" id="92">
+									<DataPath>Запись.НаработкаНакопительнымИтогом</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Значение наработки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Если выбрано "Оборотное значение", то значение будет помещаться в документе учета наработки в колонку "Наработка", а если "Накопительный итог" - в колонку "Новое значение"</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChooseType>false</ChooseType>
+									<TextEdit>false</TextEdit>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Оборотное значение</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">false</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Накопительный итог</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">true</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="НаработкаНакопительнымИтогомКонтекстноеМеню" id="93"/>
+									<ExtendedTooltip name="НаработкаНакопительнымИтогомРасширеннаяПодсказка" id="94"/>
+								</InputField>
+								<CheckBoxField name="РаспространятьНаработкуНаПодчиненных" id="86">
+									<DataPath>Запись.РаспространятьНаработкуНаПодчиненных</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Распространять на подчиненных</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РаспространятьНаработкуНаПодчиненныхКонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="РаспространятьНаработкуНаПодчиненныхРасширеннаяПодсказка" id="88"/>
+								</CheckBoxField>
+								<LabelDecoration name="Декорация2" id="71">
+									<ContextMenu name="Декорация2КонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="73"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="стрДефект" id="54">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дефект</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки сигнала "Дефект"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<ExtendedTooltip name="стрДефектРасширеннаяПодсказка" id="55"/>
+							<ChildItems>
+								<InputField name="ВидДефекта1" id="56">
+									<DataPath>Запись.ВидДефекта</DataPath>
+									<ClearButton>false</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>false</OpenButton>
+									<CreateButton>false</CreateButton>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="ВидДефекта1КонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ВидДефекта1РасширеннаяПодсказка" id="58"/>
+									<Events>
+										<Event name="StartChoice">ВидДефекта1НачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<LabelDecoration name="Декорация6" id="83">
+									<ContextMenu name="Декорация6КонтекстноеМеню" id="84"/>
+									<ExtendedTooltip name="Декорация6РасширеннаяПодсказка" id="85"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="стрКПИ" id="59">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>KPI</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки сигнала "KPI"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<ExtendedTooltip name="стрКПИРасширеннаяПодсказка" id="60"/>
+							<ChildItems>
+								<InputField name="ПоказательKPI" id="43">
+									<DataPath>Запись.ПоказательKPI</DataPath>
+									<ContextMenu name="ПоказательKPIКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ПоказательKPIРасширеннаяПодсказка" id="45"/>
+								</InputField>
+								<LabelDecoration name="Декорация3" id="74">
+									<ContextMenu name="Декорация3КонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="76"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+						<Page name="стрПустая" id="61">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пустая</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пустая</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="стрПустаяРасширеннаяПодсказка" id="62"/>
+							<ChildItems>
+								<LabelDecoration name="Декорация1" id="63">
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="65"/>
+								</LabelDecoration>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.торо_СоответствияТеговАСУТПОбъектамТОИР</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

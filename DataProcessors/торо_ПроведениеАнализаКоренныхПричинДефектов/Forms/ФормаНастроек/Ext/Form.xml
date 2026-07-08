@@ -1,0 +1,440 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Проведение анализа причин дефектов</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаПрименить" id="10">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.Применить</CommandName>
+				<ExtendedTooltip name="ФормаПрименитьРасширеннаяПодсказка" id="11"/>
+			</Button>
+			<Button name="ФормаЗакрыть" id="12">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.ЗакрытьФорму</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.Close</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаЗакрытьРасширеннаяПодсказка" id="13"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраниц" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страниц</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страниц</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницРасширеннаяПодсказка" id="18"/>
+			<ChildItems>
+				<Page name="ОсновныеНастройки" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОсновныеНастройкиРасширеннаяПодсказка" id="20"/>
+					<ChildItems>
+						<InputField name="ДатаНачала" id="4">
+							<DataPath>НачалоПериода</DataPath>
+							<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="ДатаОкончания" id="7">
+							<DataPath>КонецПериода</DataPath>
+							<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<CheckBoxField name="ПоказыватьРемонтыПодчиненных" id="14">
+							<DataPath>ПоказыватьРемонтыПодчиненных</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПоказыватьРемонтыПодчиненныхКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ПоказыватьРемонтыПодчиненныхРасширеннаяПодсказка" id="16"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Page>
+				<Page name="НастройкаПалитры" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка палитры</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка палитры</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="НастройкаПалитрыРасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<InputField name="ИспользоватьВыделениеПо" id="25">
+							<DataPath>ИспользоватьВыделениеПо</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выделение</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>true</DropListButton>
+							<ChoiceButton>false</ChoiceButton>
+							<SpinButton>false</SpinButton>
+							<OpenButton>false</OpenButton>
+							<CreateButton>false</CreateButton>
+							<ChooseType>false</ChooseType>
+							<ContextMenu name="ИспользоватьВыделениеПоКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ИспользоватьВыделениеПоРасширеннаяПодсказка" id="27"/>
+							<Events>
+								<Event name="OnChange">ИспользоватьВыделениеПоПриИзменении</Event>
+								<Event name="ChoiceProcessing">ИспользоватьВыделениеПоОбработкаВыбора</Event>
+							</Events>
+						</InputField>
+						<Pages name="ПанельУстановкаПалитры" id="28">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Установка палитры</v8:content>
+								</v8:item>
+							</Title>
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="ПанельУстановкаПалитрыРасширеннаяПодсказка" id="29"/>
+							<ChildItems>
+								<Page name="ПалитраПоКритичности" id="30">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Палитра по критичности</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Палитра по критичности</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ПалитраПоКритичностиРасширеннаяПодсказка" id="31"/>
+									<ChildItems>
+										<Table name="ТаблицаКритичности" id="112">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаКритичности</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаКритичностиКонтекстноеМеню" id="113"/>
+											<AutoCommandBar name="ТаблицаКритичностиКоманднаяПанель" id="114"/>
+											<ExtendedTooltip name="ТаблицаКритичностиРасширеннаяПодсказка" id="115"/>
+											<SearchStringAddition name="ТаблицаКритичностиСтрокаПоиска" id="116">
+												<AdditionSource>
+													<Item>ТаблицаКритичности</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаКритичностиСтрокаПоискаКонтекстноеМеню" id="117"/>
+												<ExtendedTooltip name="ТаблицаКритичностиСтрокаПоискаРасширеннаяПодсказка" id="118"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаКритичностиСостояниеПросмотра" id="119">
+												<AdditionSource>
+													<Item>ТаблицаКритичности</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаКритичностиСостояниеПросмотраКонтекстноеМеню" id="120"/>
+												<ExtendedTooltip name="ТаблицаКритичностиСостояниеПросмотраРасширеннаяПодсказка" id="121"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаКритичностиУправлениеПоиском" id="122">
+												<AdditionSource>
+													<Item>ТаблицаКритичности</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаКритичностиУправлениеПоискомКонтекстноеМеню" id="123"/>
+												<ExtendedTooltip name="ТаблицаКритичностиУправлениеПоискомРасширеннаяПодсказка" id="124"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаКритичностиКритичность" id="125">
+													<DataPath>ТаблицаКритичности.Критичность</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаКритичностиКритичностьКонтекстноеМеню" id="126"/>
+													<ExtendedTooltip name="ТаблицаКритичностиКритичностьРасширеннаяПодсказка" id="127"/>
+												</InputField>
+												<InputField name="ТаблицаКритичностиЦвет" id="128">
+													<DataPath>ТаблицаКритичности.Цвет</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаКритичностиЦветКонтекстноеМеню" id="129"/>
+													<ExtendedTooltip name="ТаблицаКритичностиЦветРасширеннаяПодсказка" id="130"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ПалитраПоПриоритетуОР" id="51">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Палитра по критичности ОР</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Палитра по критичности ОР</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ПалитраПоПриоритетуОРРасширеннаяПодсказка" id="52"/>
+									<ChildItems>
+										<Table name="ТаблицаПриоритетностиОР" id="93">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>ТаблицаПриоритетностиОР</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТаблицаПриоритетностиОРКонтекстноеМеню" id="94"/>
+											<AutoCommandBar name="ТаблицаПриоритетностиОРКоманднаяПанель" id="95"/>
+											<ExtendedTooltip name="ТаблицаПриоритетностиОРРасширеннаяПодсказка" id="96"/>
+											<SearchStringAddition name="ТаблицаПриоритетностиОРСтрокаПоиска" id="97">
+												<AdditionSource>
+													<Item>ТаблицаПриоритетностиОР</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаПриоритетностиОРСтрокаПоискаКонтекстноеМеню" id="98"/>
+												<ExtendedTooltip name="ТаблицаПриоритетностиОРСтрокаПоискаРасширеннаяПодсказка" id="99"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТаблицаПриоритетностиОРСостояниеПросмотра" id="100">
+												<AdditionSource>
+													<Item>ТаблицаПриоритетностиОР</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаПриоритетностиОРСостояниеПросмотраКонтекстноеМеню" id="101"/>
+												<ExtendedTooltip name="ТаблицаПриоритетностиОРСостояниеПросмотраРасширеннаяПодсказка" id="102"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТаблицаПриоритетностиОРУправлениеПоиском" id="103">
+												<AdditionSource>
+													<Item>ТаблицаПриоритетностиОР</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТаблицаПриоритетностиОРУправлениеПоискомКонтекстноеМеню" id="104"/>
+												<ExtendedTooltip name="ТаблицаПриоритетностиОРУправлениеПоискомРасширеннаяПодсказка" id="105"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ТаблицаПриоритетностиОРПриоритет" id="106">
+													<DataPath>ТаблицаПриоритетностиОР.Приоритет</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаПриоритетностиОРПриоритетКонтекстноеМеню" id="107"/>
+													<ExtendedTooltip name="ТаблицаПриоритетностиОРПриоритетРасширеннаяПодсказка" id="108"/>
+												</InputField>
+												<InputField name="ТаблицаПриоритетностиОРЦвет" id="109">
+													<DataPath>ТаблицаПриоритетностиОР.Цвет</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТаблицаПриоритетностиОРЦветКонтекстноеМеню" id="110"/>
+													<ExtendedTooltip name="ТаблицаПриоритетностиОРЦветРасширеннаяПодсказка" id="111"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_ПроведениеАнализаКоренныхПричинДефектов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="НачалоПериода" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Начало периода</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КонецПериода" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Конец периода</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Период" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказыватьРемонтыПодчиненных" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать ремонты подчиненных подразделений</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаКритичности" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица критичности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Критичность" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичность дефекта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_КритичностьДефекта</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Цвет" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цвет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8ui:Color</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ИспользоватьВыделениеПо" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать выделение по</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ТаблицаПриоритетностиОР" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица приоритетности ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Приоритет" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичность ОР</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ПриоритетыОбъектовРемонта</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Цвет" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Цвет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8ui:Color</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗакрытьФорму" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть форму</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗакрытьФорму</Action>
+		</Command>
+		<Command name="Применить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Применить</Action>
+		</Command>
+	</Commands>
+</Form>

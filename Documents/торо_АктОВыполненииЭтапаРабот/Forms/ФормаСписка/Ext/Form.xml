@@ -1,0 +1,859 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<ButtonGroup name="ГруппаУправлениеСписком" id="76">
+				<EnableContentChange>true</EnableContentChange>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа управление списком</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа управление списком</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаУправлениеСпискомРасширеннаяПодсказка" id="77"/>
+				<ChildItems>
+					<Button name="ФормаСоздать" id="78">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Список.StandardCommand.Create</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаСоздатьРасширеннаяПодсказка" id="79"/>
+					</Button>
+					<ButtonGroup name="СписокВЕще" id="80">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список в еще</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список в еще</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СписокВЕщеРасширеннаяПодсказка" id="81"/>
+						<ChildItems>
+							<Button name="ФормаИзменить" id="82">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Change</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаИзменитьРасширеннаяПодсказка" id="83"/>
+							</Button>
+							<Button name="ФормаСкопировать" id="84">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Copy</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаСкопироватьРасширеннаяПодсказка" id="85"/>
+							</Button>
+							<Button name="ФормаУстановитьПометкуУдаления" id="86">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.SetDeletionMark</CommandName>
+								<ExtendedTooltip name="ФормаУстановитьПометкуУдаленияРасширеннаяПодсказка" id="87"/>
+							</Button>
+							<Button name="ФормаПровести" id="88">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Post</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаПровестиРасширеннаяПодсказка" id="89"/>
+							</Button>
+							<Button name="ФормаОтменаПроведения" id="90">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.UndoPosting</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаОтменаПроведенияРасширеннаяПодсказка" id="91"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="ФормаНайти" id="92">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.Find</CommandName>
+						<ExtendedTooltip name="ФормаНайтиРасширеннаяПодсказка" id="93"/>
+					</Button>
+					<Button name="ФормаОтменитьПоиск" id="94">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.CancelSearch</CommandName>
+						<ExtendedTooltip name="ФормаОтменитьПоискРасширеннаяПодсказка" id="95"/>
+					</Button>
+					<Button name="ФормаОбновить" id="96">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.Item.Список.StandardCommand.Refresh</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="97"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<Popup name="ПодменюСоздатьНаОсновании" id="144">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Representation>Text</Representation>
+				<ExtendedTooltip name="ПодменюСоздатьНаОснованииРасширеннаяПодсказка" id="145"/>
+			</Popup>
+			<ButtonGroup name="ГруппаГлобальные" id="98">
+				<EnableContentChange>true</EnableContentChange>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа глобальные</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа глобальные</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+				<ExtendedTooltip name="ГруппаГлобальныеРасширеннаяПодсказка" id="99"/>
+			</ButtonGroup>
+			<ButtonGroup name="ТолькоВЕще" id="100">
+				<EnableContentChange>true</EnableContentChange>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Только в еще</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Только в еще</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ТолькоВЕщеРасширеннаяПодсказка" id="101"/>
+				<ChildItems>
+					<Button name="ФормаУстановитьИнтервал" id="102">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.SetDateInterval</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаУстановитьИнтервалРасширеннаяПодсказка" id="103"/>
+					</Button>
+					<Button name="ФормаНастройкаСписка" id="104">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.ListSettings</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаНастройкаСпискаРасширеннаяПодсказка" id="105"/>
+					</Button>
+					<Button name="ФормаСохранитьНастройкиДинамическогоСписка" id="106">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.SaveDynamicListSettings</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаСохранитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="107"/>
+					</Button>
+					<Button name="ФормаЗагрузитьНастройкиДинамическогоСписка" id="108">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.LoadDynamicListSettings</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаЗагрузитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="109"/>
+					</Button>
+					<Button name="ФормаВывестиСписок" id="110">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаВывестиСписокРасширеннаяПодсказка" id="111"/>
+					</Button>
+					<Button name="ФормаСтандартныеНастройкиДинамическогоСписка" id="112">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.DynamicListStandardSettings</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="113"/>
+					</Button>
+					<Button name="ФормаКопироватьВБуферОбмена" id="114">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.CopyToClipboard</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаКопироватьВБуферОбменаРасширеннаяПодсказка" id="115"/>
+					</Button>
+					<Button name="ФормаИзменитьФорму" id="118">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+						<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="119"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<SearchStringAddition name="ДополнениеСтрокаПоиска" id="126">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дополнение строка поиска</v8:content>
+					</v8:item>
+				</Title>
+				<ContextMenu name="ДополнениеСтрокаПоискаКонтекстноеМеню" id="127"/>
+				<ExtendedTooltip name="ДополнениеСтрокаПоискаРасширеннаяПодсказка" id="128"/>
+			</SearchStringAddition>
+			<SearchControlAddition name="ДополнениеУправлениеПоиском" id="129">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дополнение управление поиском</v8:content>
+					</v8:item>
+				</Title>
+				<ContextMenu name="ДополнениеУправлениеПоискомКонтекстноеМеню" id="130"/>
+				<ExtendedTooltip name="ДополнениеУправлениеПоискомРасширеннаяПодсказка" id="131"/>
+			</SearchControlAddition>
+			<Button name="ФормаСправка" id="116">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.Help</CommandName>
+				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="117"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>true</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="ОбщиеКоманды" id="32">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Общие команды</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Общие команды</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ОбщиеКомандыРасширеннаяПодсказка" id="33"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюСоздать" id="34">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Create</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюСоздатьРасширеннаяПодсказка" id="35"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюИзменить" id="36">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Change</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюИзменитьРасширеннаяПодсказка" id="37"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюСкопировать" id="38">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Copy</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюСкопироватьРасширеннаяПодсказка" id="39"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюУстановитьПометкуУдаления" id="40">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.SetDeletionMark</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюУстановитьПометкуУдаленияРасширеннаяПодсказка" id="41"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="Проведение" id="42">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Проведение</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Проведение</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ПроведениеРасширеннаяПодсказка" id="43"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюПровести" id="44">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Post</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюПровестиРасширеннаяПодсказка" id="45"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюОтменаПроведения" id="46">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.UndoPosting</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюОтменаПроведенияРасширеннаяПодсказка" id="47"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="ГлобальныеКоманды" id="146">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Глобальные команды</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Глобальные команды</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГлобальныеКомандыРасширеннаяПодсказка" id="147"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюОбщаяКомандаДополнительныеСведенияКоманднаяПанель" id="148">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ДополнительныеСведенияКоманднаяПанель</CommandName>
+								<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+								<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаДополнительныеСведенияКоманднаяПанельРасширеннаяПодсказка" id="149"/>
+							</Button>
+							<Popup name="СписокКонтекстноеМенюГлобальныеКомандыПодменюОрганайзер" id="150">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Органайзер</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Органайзер</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Picture>
+									<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ExtendedTooltip name="СписокКонтекстноеМенюГлобальныеКомандыПодменюОрганайзерРасширеннаяПодсказка" id="151"/>
+								<ChildItems>
+									<Button name="СписокКонтекстноеМенюСправочникторо_ОбъектыРемонтаУстановитьНапоминаниеПоПредмету" id="152">
+										<Type>CommandBarButton</Type>
+										<CommandName>Catalog.торо_ОбъектыРемонта.Command.УстановитьНапоминаниеПоПредмету</CommandName>
+										<ExtendedTooltip name="СписокКонтекстноеМенюСправочникторо_ОбъектыРемонтаУстановитьНапоминаниеПоПредметуРасширеннаяПодсказка" id="153"/>
+									</Button>
+								</ChildItems>
+							</Popup>
+							<Popup name="СписокКонтекстноеГлобальныеКомандыПодменюПерейти" id="154">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перейти</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перейти</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="СписокКонтекстноеГлобальныеКомандыПодменюПерейтиРасширеннаяПодсказка" id="155"/>
+								<ChildItems>
+									<Button name="СписокКонтекстноеМенюОбщаяКомандаторо_ДокументыМТОПоТОиР" id="156">
+										<Type>CommandBarButton</Type>
+										<CommandName>CommonCommand.торо_ДокументыМТОПоТОиР</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаторо_ДокументыМТОПоТОиРРасширеннаяПодсказка" id="157"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюОбщаяКомандаторо_ДокументыПоТОиР" id="158">
+										<Type>CommandBarButton</Type>
+										<CommandName>CommonCommand.торо_ДокументыПоТОиР</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаторо_ДокументыПоТОиРРасширеннаяПодсказка" id="159"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюОбщаяКомандаЗадачиПоПредмету" id="168">
+										<Type>CommandBarButton</Type>
+										<CommandName>CommonCommand.ЗадачиПоПредмету</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаЗадачиПоПредметуРасширеннаяПодсказка" id="169"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюОбработкаторо_РаботаСОбщимиПрисоединеннымиФайламиОбщиеПрисоединенныеФайлы" id="160">
+										<Type>CommandBarButton</Type>
+										<CommandName>DataProcessor.торо_РаботаСОбщимиПрисоединеннымиФайлами.Command.ОбщиеПрисоединенныеФайлы</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбработкаторо_РаботаСОбщимиПрисоединеннымиФайламиОбщиеПрисоединенныеФайлыРасширеннаяПодсказка" id="161"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюОбщаяКомандаПрисоединенныеФайлы" id="162">
+										<Type>CommandBarButton</Type>
+										<CommandName>CommonCommand.ПрисоединенныеФайлы</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаПрисоединенныеФайлыРасширеннаяПодсказка" id="163"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюОбщаяКомандаторо_ПрисоединенныеФайлыПоРемонтам" id="164">
+										<Type>CommandBarButton</Type>
+										<CommandName>CommonCommand.торо_ПрисоединенныеФайлыПоРемонтам</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаторо_ПрисоединенныеФайлыПоРемонтамРасширеннаяПодсказка" id="165"/>
+									</Button>
+									<Button name="СписокКонтекстноеМенюКритерийОтбораторо_СвязанныеДокументыПоРемонтуОткрыть" id="166">
+										<Type>CommandBarButton</Type>
+										<CommandName>FilterCriterion.торо_СвязанныеДокументыПоРемонту.Command.Открыть</CommandName>
+										<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+										<ExtendedTooltip name="СписокКонтекстноеМенюКритерийОтбораторо_СвязанныеДокументыПоРемонтуОткрытьРасширеннаяПодсказка" id="167"/>
+									</Button>
+								</ChildItems>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="УправлениеСписком" id="50">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Управление списком</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Управление списком</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="УправлениеСпискомРасширеннаяПодсказка" id="51"/>
+						<ChildItems>
+							<Button name="СписокКонтекстноеМенюНайти" id="52">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Find</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюНайтиРасширеннаяПодсказка" id="53"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюОтменитьПоиск" id="54">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.CancelSearch</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="55"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюНастройкаСписка" id="56">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.ListSettings</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюНастройкаСпискаРасширеннаяПодсказка" id="57"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюВывестиСписок" id="58">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="59"/>
+							</Button>
+							<Button name="СписокКонтекстноеМенюОбновить" id="60">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Item.Список.StandardCommand.Refresh</CommandName>
+								<ExtendedTooltip name="СписокКонтекстноеМенюОбновитьРасширеннаяПодсказка" id="61"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="64">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="65"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="66"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="67">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="68"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="69"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="70">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="71"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="72"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+			</Events>
+			<ChildItems>
+				<PictureField name="ЕстьФайлы" id="123">
+					<DataPath>Список.ЕстьФайлы</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть присоединенные файлы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HeaderPicture>
+						<xr:Ref>CommonPicture.Скрепка</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</HeaderPicture>
+					<Width>2</Width>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.Скрепка</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</ValuesPicture>
+					<FileDragMode>AsFile</FileDragMode>
+					<ContextMenu name="ЕстьФайлыКонтекстноеМеню" id="124"/>
+					<ExtendedTooltip name="ЕстьФайлыРасширеннаяПодсказка" id="125"/>
+				</PictureField>
+				<LabelField name="Ссылка" id="29">
+					<DataPath>Список.Ссылка</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+				<LabelField name="Дата" id="7">
+					<DataPath>Список.Дата</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="9"/>
+				</LabelField>
+				<LabelField name="Номер" id="10">
+					<DataPath>Список.Номер</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="12"/>
+				</LabelField>
+				<LabelField name="Организация" id="23">
+					<DataPath>Список.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<LabelField name="Подразделение" id="26">
+					<DataPath>Список.Подразделение</DataPath>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="28"/>
+				</LabelField>
+				<LabelField name="ОбъектыРемонтаСтрокой" id="138">
+					<DataPath>Список.ОбъектыРемонтаСтрокой</DataPath>
+					<ContextMenu name="ОбъектыРемонтаСтрокойКонтекстноеМеню" id="139"/>
+					<ExtendedTooltip name="ОбъектыРемонтаСтрокойРасширеннаяПодсказка" id="140"/>
+				</LabelField>
+				<LabelField name="ВидыРемонтаСтрокой" id="141">
+					<DataPath>Список.ВидыРемонтаСтрокой</DataPath>
+					<ContextMenu name="ВидыРемонтаСтрокойКонтекстноеМеню" id="142"/>
+					<ExtendedTooltip name="ВидыРемонтаСтрокойРасширеннаяПодсказка" id="143"/>
+				</LabelField>
+				<CheckBoxField name="ЗавершитьРемонтныеРаботы" id="17">
+					<DataPath>Список.ЗавершитьРемонтныеРаботы</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗавершитьРемонтныеРаботыКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ЗавершитьРемонтныеРаботыРасширеннаяПодсказка" id="19"/>
+				</CheckBoxField>
+				<LabelField name="Ответственный" id="73">
+					<DataPath>Список.Ответственный</DataPath>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="75"/>
+				</LabelField>
+				<CheckBoxField name="ИзМобильного" id="132">
+					<DataPath>Список.ИзМобильного</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Из мобильного</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ИзМобильногоКонтекстноеМеню" id="133"/>
+					<ExtendedTooltip name="ИзМобильногоРасширеннаяПодсказка" id="134"/>
+				</CheckBoxField>
+				<LabelField name="Комментарий" id="20">
+					<DataPath>Список.Комментарий</DataPath>
+					<Height>1</Height>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<CheckBoxField name="ДатыИзмененыВручную" id="135">
+					<DataPath>Список.ДатыИзмененыВручную</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ДатыИзмененыВручнуюКонтекстноеМеню" id="136"/>
+					<ExtendedTooltip name="ДатыИзмененыВручнуюРасширеннаяПодсказка" id="137"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>~Список.Ref</Field>
+				<Field>Список.Организация</Field>
+				<Field>Список.Ответственный</Field>
+				<Field>Список.Подразделение</Field>
+				<Field>Список.СпособСогласования</Field>
+				<Field>Список.Ссылка</Field>
+				<Field>Список.СтатусСогласования</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Документторо_АктОВыполненииЭтапаРабот.Ссылка КАК Ссылка,
+	Документторо_АктОВыполненииЭтапаРабот.ПометкаУдаления КАК ПометкаУдаления,
+	Документторо_АктОВыполненииЭтапаРабот.Номер КАК Номер,
+	Документторо_АктОВыполненииЭтапаРабот.Дата КАК Дата,
+	Документторо_АктОВыполненииЭтапаРабот.Проведен КАК Проведен,
+	Документторо_АктОВыполненииЭтапаРабот.ЗавершитьРемонтныеРаботы КАК ЗавершитьРемонтныеРаботы,
+	Документторо_АктОВыполненииЭтапаРабот.Комментарий КАК Комментарий,
+	Документторо_АктОВыполненииЭтапаРабот.Организация КАК Организация,
+	Документторо_АктОВыполненииЭтапаРабот.Подразделение КАК Подразделение,
+	Документторо_АктОВыполненииЭтапаРабот.ИзМобильного КАК ИзМобильного,
+	торо_ТекущиеСтатусыСогласования.СтатусСогласования КАК СтатусСогласования,
+	Документторо_АктОВыполненииЭтапаРабот.СпособСогласования КАК СпособСогласования,
+	Документторо_АктОВыполненииЭтапаРабот.Ответственный КАК Ответственный,
+	Документторо_АктОВыполненииЭтапаРабот.МоментВремени КАК МоментВремени,
+	Документторо_АктОВыполненииЭтапаРабот.ДатыИзмененыВручную КАК ДатыИзмененыВручную,
+	ВЫБОР
+		КОГДА НаличиеФайлов.ЕстьФайлы ЕСТЬ NULL
+			ТОГДА 1
+		КОГДА НаличиеФайлов.ЕстьФайлы
+			ТОГДА 0
+		ИНАЧЕ 1
+	КОНЕЦ КАК ЕстьФайлы,
+	Документторо_АктОВыполненииЭтапаРабот.ОбъектыРемонтаСтрокой КАК ОбъектыРемонтаСтрокой,
+	Документторо_АктОВыполненииЭтапаРабот.ВидыРемонтаСтрокой КАК ВидыРемонтаСтрокой
+ИЗ
+	Документ.торо_АктОВыполненииЭтапаРабот КАК Документторо_АктОВыполненииЭтапаРабот
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.НаличиеФайлов КАК НаличиеФайлов
+		ПО Документторо_АктОВыполненииЭтапаРабот.Ссылка = НаличиеФайлов.ОбъектСФайлами
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ТекущиеСтатусыСогласования КАК торо_ТекущиеСтатусыСогласования
+		ПО (торо_ТекущиеСтатусыСогласования.ОбъектСогласования = Документторо_АктОВыполненииЭтапаРабот.Ссылка)</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комиссия</dcssch:dataPath>
+					<dcssch:field>Комиссия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МатериальныеЗатраты</dcssch:dataPath>
+					<dcssch:field>МатериальныеЗатраты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МаксимальныйКодЗаменыЗапчастей</dcssch:dataPath>
+					<dcssch:field>МаксимальныйКодЗаменыЗапчастей</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОКПД2</dcssch:dataPath>
+					<dcssch:field>ОКПД2</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Автор</dcssch:dataPath>
+					<dcssch:field>Автор</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СоответствиеАналоговКодамЗамены</dcssch:dataPath>
+					<dcssch:field>СоответствиеАналоговКодамЗамены</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МаксимальныйКодСтрокиМатЗатрат</dcssch:dataPath>
+					<dcssch:field>МаксимальныйКодСтрокиМатЗатрат</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МаксимальныйКодЗаменыМатЗатрат</dcssch:dataPath>
+					<dcssch:field>МаксимальныйКодЗаменыМатЗатрат</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МаксимальныйКодСтрокиЗапчастей</dcssch:dataPath>
+					<dcssch:field>МаксимальныйКодСтрокиЗапчастей</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументыОснования</dcssch:dataPath>
+					<dcssch:field>ДокументыОснования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатыИзмененыВручную</dcssch:dataPath>
+					<dcssch:field>ДатыИзмененыВручную</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтыОборудования</dcssch:dataPath>
+					<dcssch:field>РемонтыОборудования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗакрываемыеПредписания</dcssch:dataPath>
+					<dcssch:field>ЗакрываемыеПредписания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СерийныеЗапчасти</dcssch:dataPath>
+					<dcssch:field>СерийныеЗапчасти</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗавершитьРемонтныеРаботы</dcssch:dataPath>
+					<dcssch:field>ЗавершитьРемонтныеРаботы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИсполнителиПоРемонтам</dcssch:dataPath>
+					<dcssch:field>ИсполнителиПоРемонтам</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗамененныеАналогамиМатериалы</dcssch:dataPath>
+					<dcssch:field>ЗамененныеАналогамиМатериалы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидыРемонтаСтрокой</dcssch:dataPath>
+					<dcssch:field>ВидыРемонтаСтрокой</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИзМобильного</dcssch:dataPath>
+					<dcssch:field>ИзМобильного</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусСогласования</dcssch:dataPath>
+					<dcssch:field>СтатусСогласования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СпособСогласования</dcssch:dataPath>
+					<dcssch:field>СпособСогласования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьФайлы</dcssch:dataPath>
+					<dcssch:field>ЕстьФайлы</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть файлы</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектыРемонтаСтрокой</dcssch:dataPath>
+					<dcssch:field>ОбъектыРемонтаСтрокой</dcssch:field>
+				</Field>
+				<MainTable>Document.торо_АктОВыполненииЭтапаРабот</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>0:9c883d4a-7142-4861-8547-cde4c09b9754</Command>
+				<Type>Auto</Type>
+				<CommandGroup>CommandGroup.торо_Перейти</CommandGroup>
+			</Item>
+			<Item>
+				<Command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

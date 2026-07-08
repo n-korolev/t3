@@ -1,0 +1,1033 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Объекты</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидМероприятия</dataPath>
+			<field>ВидМероприятия</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид мероприятия</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Вид</dataPath>
+			<field>Вид</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Значение</dataPath>
+			<field>Значение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отменен</dataPath>
+			<field>Отменен</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>МаршрутОбхода</dataPath>
+			<field>МаршрутОбхода</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Маршрут обхода</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	торо_АктуальныеПлановыеДатыРемонтов.IDРемонта КАК IDРемонта,
+	торо_АктуальныеПлановыеДатыРемонтов.ОбъектРемонта КАК МаршрутОбхода,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала КАК ДатаНачала,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания КАК ДатаОкончания
+ПОМЕСТИТЬ ВТ_ПлановыеДатыОтбор
+ИЗ
+	РегистрСведений.торо_АктуальныеПлановыеДатыРемонтов КАК торо_АктуальныеПлановыеДатыРемонтов
+ГДЕ
+	торо_АктуальныеПлановыеДатыРемонтов.ВидДокументаНачалаЦепочки = ЗНАЧЕНИЕ(Перечисление.торо_ВидыДокументовНачалаЦепочкиРемонтов.ГрафикРегламентныхМероприятий)
+{ГДЕ
+	(торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала &lt;= &amp;ДатаОкончания),
+	(торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания &gt;= &amp;ДатаНачала),
+	(торо_АктуальныеПлановыеДатыРемонтов.ДокументНачалаЦепочки В (&amp;ДокументыОтбора)),
+	торо_АктуальныеПлановыеДатыРемонтов.ОбъектРемонта.* КАК МаршрутОбхода}
+
+ИНДЕКСИРОВАТЬ ПО
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	торо_ОбщиеДанныеПоРемонтам.IDРемонта КАК IDРемонта,
+	торо_ОбщиеДанныеПоРемонтам.Завершен КАК Завершен,
+	торо_ОбщиеДанныеПоРемонтам.Организация КАК Организация,
+	торо_ОбщиеДанныеПоРемонтам.ПодразделениеИнициатор КАК Подразделение,
+	торо_АктуальныеПлановыеДатыРемонтов.МаршрутОбхода КАК МаршрутОбхода,
+	торо_ОбщиеДанныеПоРемонтам.ВидРемонта КАК ВидМероприятия,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала КАК ДатаНачала,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания КАК ДатаОкончания,
+	НАЧАЛОПЕРИОДА(торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала, ДЕНЬ) КАК НачалоДняДатаНачала,
+	КОНЕЦПЕРИОДА(торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания, ДЕНЬ) КАК КонецДняДатаОкончания,
+	НАЧАЛОПЕРИОДА(торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала, ЧАС) КАК НачалоЧасаДатаНачала,
+	КОНЕЦПЕРИОДА(торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания, ЧАС) КАК КонецЧасаДатаОкончания,
+	торо_ОбщиеДанныеПоРемонтам.Отменен КАК Отменен
+ПОМЕСТИТЬ ВТ_ПлановыеДаты
+ИЗ
+	ВТ_ПлановыеДатыОтбор КАК торо_АктуальныеПлановыеДатыРемонтов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.торо_ОбщиеДанныеПоРемонтам КАК торо_ОбщиеДанныеПоРемонтам
+		ПО торо_АктуальныеПлановыеДатыРемонтов.IDРемонта = торо_ОбщиеДанныеПоРемонтам.IDРемонта
+			И (&amp;ОтображатьОтмененныеМероприятия
+				ИЛИ НЕ торо_ОбщиеДанныеПоРемонтам.Отменен)
+{ГДЕ
+	торо_ОбщиеДанныеПоРемонтам.Организация.*,
+	торо_ОбщиеДанныеПоРемонтам.ПодразделениеИнициатор.* КАК Подразделение}
+
+ИНДЕКСИРОВАТЬ ПО
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ВТ_ПлановыеДаты.Организация КАК Организация,
+	ВТ_ПлановыеДаты.Подразделение КАК Подразделение,
+	ВТ_ПлановыеДаты.МаршрутОбхода КАК МаршрутОбхода,
+	ВТ_ПлановыеДаты.ВидМероприятия КАК ВидМероприятия,
+	торо_СвернутыеФактическиеДатыРемонтов.ДатаНачала КАК ДатаНачала,
+	торо_СвернутыеФактическиеДатыРемонтов.ДатаОкончания КАК ДатаОкончания,
+	НАЧАЛОПЕРИОДА(торо_СвернутыеФактическиеДатыРемонтов.ДатаНачала, ДЕНЬ) КАК НачалоДняДатаНачала,
+	КОНЕЦПЕРИОДА(торо_СвернутыеФактическиеДатыРемонтов.ДатаОкончания, ДЕНЬ) КАК КонецДняДатаОкончания,
+	НАЧАЛОПЕРИОДА(торо_СвернутыеФактическиеДатыРемонтов.ДатаНачала, ЧАС) КАК НачалоЧасаДатаНачала,
+	КОНЕЦПЕРИОДА(торо_СвернутыеФактическиеДатыРемонтов.ДатаОкончания, ЧАС) КАК КонецЧасаДатаОкончания,
+	ВТ_ПлановыеДаты.Отменен КАК Отменен
+ПОМЕСТИТЬ ВТ_Факт
+ИЗ
+	ВТ_ПлановыеДаты КАК ВТ_ПлановыеДаты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.торо_СвернутыеФактическиеДатыРемонтов КАК торо_СвернутыеФактическиеДатыРемонтов
+		ПО ВТ_ПлановыеДаты.IDРемонта = торо_СвернутыеФактическиеДатыРемонтов.IDРемонта
+ГДЕ
+	ВТ_ПлановыеДаты.Завершен
+{ГДЕ
+	(торо_СвернутыеФактическиеДатыРемонтов.ДатаНачала &lt;= &amp;ДатаОкончания),
+	(торо_СвернутыеФактическиеДатыРемонтов.ДатаОкончания &gt;= &amp;ДатаНачала)}
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ПлановыеДаты.Организация КАК Организация,
+	ВТ_ПлановыеДаты.Подразделение КАК Подразделение,
+	ВТ_ПлановыеДаты.МаршрутОбхода КАК МаршрутОбхода,
+	ВТ_ПлановыеДаты.ВидМероприятия КАК ВидМероприятия,
+	ВТ_ПлановыеДаты.ДатаНачала КАК ДатаНачала,
+	ВТ_ПлановыеДаты.ДатаОкончания КАК ДатаОкончания,
+	ВТ_ПлановыеДаты.НачалоДняДатаНачала КАК НачалоДняДатаНачала,
+	ВТ_ПлановыеДаты.КонецДняДатаОкончания КАК КонецДняДатаОкончания,
+	ВТ_ПлановыеДаты.НачалоЧасаДатаНачала КАК НачалоЧасаДатаНачала,
+	ВТ_ПлановыеДаты.КонецЧасаДатаОкончания КАК КонецЧасаДатаОкончания,
+	1 КАК Значение,
+	"План" КАК Вид,
+	ВТ_ПлановыеДаты.Отменен КАК Отменен
+ПОМЕСТИТЬ ВТ_ТабДат
+ИЗ
+	ВТ_ПлановыеДаты КАК ВТ_ПлановыеДаты
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_Факт.Организация,
+	ВТ_Факт.Подразделение,
+	ВТ_Факт.МаршрутОбхода,
+	ВТ_Факт.ВидМероприятия,
+	ВТ_Факт.ДатаНачала,
+	ВТ_Факт.ДатаОкончания,
+	ВТ_Факт.НачалоДняДатаНачала,
+	ВТ_Факт.КонецДняДатаОкончания,
+	ВТ_Факт.НачалоЧасаДатаНачала,
+	ВТ_Факт.КонецЧасаДатаОкончания,
+	1,
+	"Факт",
+	ВТ_Факт.Отменен
+ИЗ
+	ВТ_Факт КАК ВТ_Факт
+
+ИНДЕКСИРОВАТЬ ПО
+	ДатаНачала,
+	ДатаОкончания
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	0 * 3600 КАК ЧасВСекундах
+ПОМЕСТИТЬ ВТ_ТаблицаЧасов
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	1 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	2 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	3 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	4 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	5 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	6 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	7 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	8 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	9 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	10 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	11 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	12 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	13 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	14 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	15 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	16 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	17 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	18 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	19 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	20 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	21 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	22 * 3600
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	23 * 3600
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	КалендарныеГрафики.ДатаГрафика КАК ДатаГрафика
+ПОМЕСТИТЬ ВТ_КалендарныеДни
+ИЗ
+	РегистрСведений.КалендарныеГрафики КАК КалендарныеГрафики
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Константа.торо_ГрафикРемонтныхРабот КАК торо_ГрафикРемонтныхРабот
+		ПО КалендарныеГрафики.Календарь = торо_ГрафикРемонтныхРабот.Значение
+ГДЕ
+	НЕ &amp;ГрафикНезаполнен
+{ГДЕ
+	(КалендарныеГрафики.ДатаГрафика МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания)}
+
+ИНДЕКСИРОВАТЬ ПО
+	ДатаГрафика
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_КалендарныеДни.ДатаГрафика КАК ДатаГрафика,
+	ВТ_ТаблицаЧасов.ЧасВСекундах КАК ЧасВСекундах,
+	ДОБАВИТЬКДАТЕ(ВТ_КалендарныеДни.ДатаГрафика, СЕКУНДА, ЕСТЬNULL(ВТ_ТаблицаЧасов.ЧасВСекундах, 0)) КАК ДатаГрафикаСЧасами
+ПОМЕСТИТЬ ВТ_КалендарныеДниСЧасами
+ИЗ
+	ВТ_КалендарныеДни КАК ВТ_КалендарныеДни
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ТаблицаЧасов КАК ВТ_ТаблицаЧасов
+		ПО (&amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Час))
+
+ИНДЕКСИРОВАТЬ ПО
+	ДатаГрафикаСЧасами
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ТабДат.МаршрутОбхода КАК МаршрутОбхода,
+	ВТ_ТабДат.ВидМероприятия КАК ВидМероприятия,
+	ВЫБОР
+		КОГДА &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.День)
+			ТОГДА НАЧАЛОПЕРИОДА(ЕСТЬNULL(ВТ_КалендарныеДни.ДатаГрафика, ВТ_ТабДат.ДатаНачала), ДЕНЬ)
+		КОГДА &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Неделя)
+			ТОГДА НАЧАЛОПЕРИОДА(ЕСТЬNULL(ВТ_КалендарныеДни.ДатаГрафика, ВТ_ТабДат.ДатаНачала), НЕДЕЛЯ)
+		КОГДА &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Месяц)
+			ТОГДА НАЧАЛОПЕРИОДА(ЕСТЬNULL(ВТ_КалендарныеДни.ДатаГрафика, ВТ_ТабДат.ДатаНачала), МЕСЯЦ)
+		КОГДА &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Квартал)
+			ТОГДА НАЧАЛОПЕРИОДА(ЕСТЬNULL(ВТ_КалендарныеДни.ДатаГрафика, ВТ_ТабДат.ДатаНачала), КВАРТАЛ)
+		КОГДА &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Год)
+			ТОГДА НАЧАЛОПЕРИОДА(ЕСТЬNULL(ВТ_КалендарныеДни.ДатаГрафика, ВТ_ТабДат.ДатаНачала), ГОД)
+	КОНЕЦ КАК Дата,
+	ВТ_ТабДат.Вид КАК Вид,
+	ВТ_ТабДат.Значение КАК Значение,
+	ВТ_ТабДат.Отменен КАК Отменен
+ПОМЕСТИТЬ ВТ_ИтоговыеДанные
+ИЗ
+	ВТ_ТабДат КАК ВТ_ТабДат
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КалендарныеДни КАК ВТ_КалендарныеДни
+		ПО (ВТ_КалендарныеДни.ДатаГрафика &gt;= ВТ_ТабДат.НачалоДняДатаНачала)
+			И (ВТ_КалендарныеДни.ДатаГрафика &lt;= ВТ_ТабДат.КонецДняДатаОкончания)
+ГДЕ
+	&amp;Периодичность &lt;&gt; ЗНАЧЕНИЕ(Перечисление.Периодичность.Час)
+	И (&amp;ГрафикНезаполнен
+			ИЛИ НЕ ВТ_КалендарныеДни.ДатаГрафика ЕСТЬ NULL)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_ТабДат.МаршрутОбхода,
+	ВТ_ТабДат.ВидМероприятия,
+	ВЫБОР
+		КОГДА ВТ_КалендарныеДниСЧасами.ДатаГрафика ЕСТЬ NULL
+			ТОГДА НАЧАЛОПЕРИОДА(ВТ_ТабДат.ДатаНачала, ЧАС)
+		ИНАЧЕ ВТ_КалендарныеДниСЧасами.ДатаГрафикаСЧасами
+	КОНЕЦ,
+	ВТ_ТабДат.Вид,
+	ВТ_ТабДат.Значение,
+	ВТ_ТабДат.Отменен
+ИЗ
+	ВТ_ТабДат КАК ВТ_ТабДат
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КалендарныеДниСЧасами КАК ВТ_КалендарныеДниСЧасами
+		ПО ВТ_ТабДат.ДатаНачала &lt;= ВТ_КалендарныеДниСЧасами.ДатаГрафикаСЧасами
+			И ВТ_ТабДат.ДатаОкончания &gt;= ВТ_КалендарныеДниСЧасами.ДатаГрафикаСЧасами,
+	ВТ_ТаблицаЧасов КАК ВТ_ТаблицаЧасов,
+	ВТ_КалендарныеДни КАК ВТ_КалендарныеДни
+ГДЕ
+	&amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Час)
+	И (&amp;ГрафикНезаполнен
+			ИЛИ НЕ ВТ_КалендарныеДниСЧасами.ДатаГрафика ЕСТЬ NULL)
+
+ИНДЕКСИРОВАТЬ ПО
+	МаршрутОбхода
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ВТ_ИтоговыеДанные.МаршрутОбхода КАК МаршрутОбхода,
+	ВТ_ИтоговыеДанные.ВидМероприятия КАК ВидМероприятия,
+	ВТ_ИтоговыеДанные.Дата КАК Дата,
+	ВТ_ИтоговыеДанные.Вид КАК Вид,
+	ВТ_ИтоговыеДанные.Значение КАК Значение,
+	ВТ_ИтоговыеДанные.Отменен КАК Отменен
+ИЗ
+	ВТ_ИтоговыеДанные КАК ВТ_ИтоговыеДанные
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.торо_МаршрутыОбходов КАК торо_МаршрутыОбходов
+		ПО ВТ_ИтоговыеДанные.МаршрутОбхода = торо_МаршрутыОбходов.Ссылка</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>ПредставлениеПериода</dataPath>
+		<expression>Выбор Когда &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.День) ИЛИ &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Неделя) Тогда Формат(Дата, "ДФ='dd MMMM yyyy'")
+		  	Когда &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Месяц) Тогда Формат(Дата, "ДФ='MMMM yyyy'")
+			Когда &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Квартал) Тогда Формат(Дата, "ДФ='к ""квартал"" yyyy'")
+			Когда &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Год) Тогда Формат(Дата, "ДФ=yyyy")
+         Когда &amp;Периодичность = ЗНАЧЕНИЕ(Перечисление.Периодичность.Час) Тогда Формат(Дата, "ДЛФ=DT") Конец</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Представление периода</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<totalField>
+		<dataPath>Значение</dataPath>
+		<expression>Максимум(Значение)</expression>
+		<group>Вид</group>
+	</totalField>
+	<totalField>
+		<dataPath>Отменен</dataPath>
+		<expression>Максимум(Отменен)</expression>
+	</totalField>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>ПериодОтчета</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период отчета</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>Периодичность</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Периодичность</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:EnumRef.Периодичность</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Час</value>
+		</availableValue>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.День</value>
+		</availableValue>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Неделя</value>
+		</availableValue>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Месяц</value>
+		</availableValue>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Квартал</value>
+		</availableValue>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Год</value>
+		</availableValue>
+		<availableAsField>false</availableAsField>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ГрафикНезаполнен</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>График незаполнен</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">false</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ПоказыватьВидыМероприятий</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Показывать виды мероприятий</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">true</value>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ДокументыОтбора</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Документы отбора</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:DocumentRef.торо_ГрафикРегламентныхМероприятийТОиР</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ДокументСсылка</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>График регламентных мероприятий</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:DocumentRef.торо_ГрафикРегламентныхМероприятийТОиР</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ОтображатьОтмененныеМероприятия</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Отображать отмененные мероприятия</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">false</value>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<template>
+		<name>Макет1</name>
+		<template xsi:nil="true"/>
+	</template>
+	<template>
+		<name>Макет2</name>
+		<template xmlns:dcsat="http://v8.1c.ru/8.1/data-composition-system/area-template" xsi:type="dcsat:AreaTemplate">
+			<dcsat:item xsi:type="dcsat:TableRow">
+				<dcsat:tableCell>
+					<dcsat:item xsi:type="dcsat:Field">
+						<dcsat:value xsi:type="dcscor:Parameter">ПредставлениеПериода</dcsat:value>
+					</dcsat:item>
+					<dcsat:appearance>
+						<dcscor:item>
+							<dcscor:parameter>ОриентацияТекста</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">90</dcscor:value>
+						</dcscor:item>
+						<dcscor:item>
+							<dcscor:parameter>МинимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">2.25</dcscor:value>
+						</dcscor:item>
+						<dcscor:item>
+							<dcscor:parameter>МаксимальнаяШирина</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">2.25</dcscor:value>
+						</dcscor:item>
+					</dcsat:appearance>
+				</dcsat:tableCell>
+			</dcsat:item>
+		</template>
+		<parameter xmlns:dcsat="http://v8.1c.ru/8.1/data-composition-system/area-template" xsi:type="dcsat:ExpressionAreaTemplateParameter">
+			<dcsat:name>ПредставлениеПериода</dcsat:name>
+			<dcsat:expression>ПредставлениеПериода</dcsat:expression>
+		</parameter>
+	</template>
+	<template>
+		<name>Макет3</name>
+		<template xsi:nil="true"/>
+	</template>
+	<groupTemplate>
+		<groupField>Вид</groupField>
+		<templateType>Header</templateType>
+		<template>Макет1</template>
+	</groupTemplate>
+	<groupTemplate>
+		<groupField>Дата</groupField>
+		<templateType>Header</templateType>
+		<template>Макет2</template>
+	</groupTemplate>
+	<groupTemplate>
+		<groupField>ВидМероприятия</groupField>
+		<templateType>Header</templateType>
+		<template>Макет3</template>
+	</groupTemplate>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>План-фактный анализ регламентных мероприятий</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Вид</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВидМероприятия</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Дата</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>МаршрутОбхода</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Значение</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодОтчета</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisYear</v8:variant>
+					</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>b6548528-b5d2-4264-9785-502928c21c72</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Периодичность</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DesignTimeValue">Перечисление.Периодичность.Месяц</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>0abb91a2-001a-48d3-a69e-df7b08524076</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПоказыватьВидыМероприятий</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>4204fe1a-dab0-4272-8c0f-ebecfeee4a7e</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДокументыОтбора</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДокументСсылка</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>0bfb79ae-31b9-4c1f-8741-064d3a8ec36a</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ОтображатьОтмененныеМероприятия</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>f0d5059a-49ff-4db1-ae9f-cef58ceea63c</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>МаршрутОбхода</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Вид</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Вид</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">План</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#3366FF</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Вид</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Вид</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Факт</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Значение</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Значение</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">1</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Вид</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">План</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Отменен</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#3366FF</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#3366FF</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ОриентацияТекста</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">2</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:type="v8:LocalStringType"/>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Значение</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Значение</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">1</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Вид</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Факт</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:type="xs:string"/>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Значение</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Значение</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">1</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Вид</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">План</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Отменен</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#999999</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#3366FF</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ОриентацияТекста</dcscor:parameter>
+							<dcscor:value xsi:type="xs:decimal">2</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Текст</dcscor:parameter>
+							<dcscor:value xsi:type="v8:LocalStringType"/>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>РасположениеРесурсов</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionResourcesPlacement">Vertically</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ГоризонтальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Auto</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>План-фактный анализ регламентных мероприятий</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemTable">
+				<dcsset:name>ТаблицаВариантОсновной</dcsset:name>
+				<dcsset:column>
+					<dcsset:name>ДатаВариантОсновной</dcsset:name>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Дата</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>Month</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="dcscor:Field">ПараметрыДанных.ДатаНачала</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="dcscor:Field">ПараметрыДанных.ДатаОкончания</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:column>
+				<dcsset:row>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>МаршрутОбхода</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item>
+						<dcsset:name>ВидВариантОсновной</dcsset:name>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Вид</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:outputParameters>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:use>false</dcscor:use>
+								<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+								<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+							</dcscor:item>
+						</dcsset:outputParameters>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:name>ВидМероприятияВариантОсновной</dcsset:name>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>ВидМероприятия</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:item>
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>Вид</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							</dcsset:selection>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:row>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

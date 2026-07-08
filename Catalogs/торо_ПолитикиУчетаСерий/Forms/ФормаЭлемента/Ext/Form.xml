@@ -1,0 +1,351 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппШапка" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Групп шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппШапкаРасширеннаяПодсказка" id="99"/>
+			<ChildItems>
+				<InputField name="Наименование" id="1">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>36</Width>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НаименованиеExtendedTooltip" id="100"/>
+				</InputField>
+				<InputField name="ТипПолитики" id="72">
+					<DataPath>Объект.ТипПолитики</DataPath>
+					<Width>36</Width>
+					<ContextMenu name="ТипПолитикиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="ТипПолитикиExtendedTooltip" id="101"/>
+					<Events>
+						<Event name="OnChange">ТипПолитикиПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Описание" id="88">
+			<DataPath>Объект.Описание</DataPath>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="ОписаниеКонтекстноеМеню" id="89"/>
+			<ExtendedTooltip name="ОписаниеExtendedTooltip" id="102"/>
+		</InputField>
+		<UsualGroup name="ГруппаНастройкиУказанияСерий" id="189">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Указывать серии для документов:</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки указания серий</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаНастройкиУказанияСерийРасширеннаяПодсказка" id="190"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНастройкиУказанияСерийЛево" id="227">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки указания серий лево</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки указания серий лево</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкиУказанияСерийЛевоРасширеннаяПодсказка" id="228"/>
+					<ChildItems>
+						<CheckBoxField name="УказыватьДляВводаНачальныхДанных" id="237">
+							<DataPath>Объект.УказыватьДляВводаНачальныхДанных</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ввод начальных данных</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляВводаНачальныхДанныхКонтекстноеМеню" id="238"/>
+							<ExtendedTooltip name="УказыватьДляВводаНачальныхДанныхРасширеннаяПодсказка" id="239"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляПринятийОРКУчету" id="240">
+							<DataPath>Объект.УказыватьДляПринятийОРКУчету</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Принятие объекта ремонта к учету</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Действие распространяется на документы Принятие ОР к учету" и "Операция с запчастями" с видом операции "Принятие к учету"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляПринятийОРКУчетуКонтекстноеМеню" id="241"/>
+							<ExtendedTooltip name="УказыватьДляПринятийОРКУчетуРасширеннаяПодсказка" id="242"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляВыбытияОбъектовРемонта" id="215">
+							<DataPath>Объект.УказыватьДляВыбытияОбъектовРемонта</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выбытие объекта ремонта</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляВыбытияОбъектовРемонтаКонтекстноеМеню" id="216"/>
+							<ExtendedTooltip name="УказыватьДляВыбытияОбъектовРемонтаРасширеннаяПодсказка" id="217"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляПрочихОперацийСЗапчастями" id="243">
+							<DataPath>Объект.УказыватьДляПрочихОперацийСЗапчастями</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прочие операции с запчастями</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Действие распространяется на документ "Операция с запчастями" с видом операции "Прочие операции"</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляПрочихОперацийСЗапчастямиКонтекстноеМеню" id="244"/>
+							<ExtendedTooltip name="УказыватьДляПрочихОперацийСЗапчастямиРасширеннаяПодсказка" id="245"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляАктаОВыполненииЭтапаРабот" id="209">
+							<DataPath>Объект.УказыватьДляАктаОВыполненииЭтапаРабот</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Акт о выполнении этапа работ</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляАктаОВыполненииЭтапаРаботКонтекстноеМеню" id="210"/>
+							<ExtendedTooltip name="УказыватьДляАктаОВыполненииЭтапаРаботРасширеннаяПодсказка" id="211"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляАктаОВыполненииРегламентногоМероприятия" id="246">
+							<DataPath>Объект.УказыватьДляАктаОВыполненииРегламентногоМероприятия</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Акт о выполнении регламентного мероприятия</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляАктаОВыполненииРегламентногоМероприятияКонтекстноеМеню" id="247"/>
+							<ExtendedTooltip name="УказыватьДляАктаОВыполненииРегламентногоМероприятияРасширеннаяПодсказка" id="248"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляВнутреннегоПотребленияТоваров" id="191">
+							<DataPath>Объект.УказыватьДляВнутреннегоПотребленияТоваров</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Внутреннее потребление товаров</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляВнутреннегоПотребленияТоваровКонтекстноеМеню" id="192"/>
+							<ExtendedTooltip name="УказыватьДляВнутреннегоПотребленияТоваровРасширеннаяПодсказка" id="193"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляРезерваПодВнутреннийЗаказ" id="224">
+							<DataPath>Объект.УказыватьДляРезерваПодВнутреннийЗаказ</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Резерв под внутренний заказ</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляРезерваПодВнутреннийЗаказКонтекстноеМеню" id="225"/>
+							<ExtendedTooltip name="УказыватьДляРезерваПодВнутреннийЗаказРасширеннаяПодсказка" id="226"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаНастройкиУказанияСерийПраво" id="229">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки указания серий лево</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки указания серий лево</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкиУказанияСерийПравоРасширеннаяПодсказка" id="230"/>
+					<ChildItems>
+						<CheckBoxField name="УказыватьДляКорректировкиОстатковНаСкладах" id="231">
+							<DataPath>Объект.УказыватьДляКорректировкиОстатковНаСкладах</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Корректировка остатков на складах</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляКорректировкиОстатковНаСкладахКонтекстноеМеню" id="232"/>
+							<ExtendedTooltip name="УказыватьДляКорректировкиОстатковНаСкладахРасширеннаяПодсказка" id="233"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляОприходованияИзлишковТоваров" id="197">
+							<DataPath>Объект.УказыватьДляОприходованияИзлишковТоваров</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Оприходование излишков товаров</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляОприходованияИзлишковТоваровКонтекстноеМеню" id="198"/>
+							<ExtendedTooltip name="УказыватьДляОприходованияИзлишковТоваровРасширеннаяПодсказка" id="199"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляСписанияНедостачТоваров" id="206">
+							<DataPath>Объект.УказыватьДляСписанияНедостачТоваров</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Списания недостач товаров</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляСписанияНедостачТоваровКонтекстноеМеню" id="207"/>
+							<ExtendedTooltip name="УказыватьДляСписанияНедостачТоваровРасширеннаяПодсказка" id="208"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляПередачиТоваровНаРуки" id="221">
+							<DataPath>Объект.УказыватьДляПередачиТоваровНаРуки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Передача товаров на руки</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляПередачиТоваровНаРукиКонтекстноеМеню" id="222"/>
+							<ExtendedTooltip name="УказыватьДляПередачиТоваровНаРукиРасширеннаяПодсказка" id="223"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляПеремещенияТоваров" id="200">
+							<DataPath>Объект.УказыватьДляПеремещенияТоваров</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Перемещение товаров</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляПеремещенияТоваровКонтекстноеМеню" id="201"/>
+							<ExtendedTooltip name="УказыватьДляПеремещенияТоваровРасширеннаяПодсказка" id="202"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляВозвратаТоваровНаСклад" id="212">
+							<DataPath>Объект.УказыватьДляВозвратаТоваровНаСклад</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Возврат товаров на склад</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляВозвратаТоваровНаСкладКонтекстноеМеню" id="213"/>
+							<ExtendedTooltip name="УказыватьДляВозвратаТоваровНаСкладРасширеннаяПодсказка" id="214"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляИнвентаризации" id="234">
+							<DataPath>Объект.УказыватьДляИнвентаризации</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Инвентаризация</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляИнвентаризацииКонтекстноеМеню" id="235"/>
+							<ExtendedTooltip name="УказыватьДляИнвентаризацииРасширеннаяПодсказка" id="236"/>
+						</CheckBoxField>
+						<CheckBoxField name="УказыватьДляПоступленияТоваровИУслуг" id="203">
+							<DataPath>Объект.УказыватьДляПоступленияТоваровИУслуг</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Поступление товаров и услуг</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УказыватьДляПоступленияТоваровИУслугКонтекстноеМеню" id="204"/>
+							<ExtendedTooltip name="УказыватьДляПоступленияТоваровИУслугРасширеннаяПодсказка" id="205"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_ПолитикиУчетаСерий</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

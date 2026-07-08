@@ -1,0 +1,314 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНаименованиеКод" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование и код</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование код</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНаименованиеКодРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДействияСНовымДокументом" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа действия с новым документом</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа действия с новым документом</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДействияСНовымДокументомРасширеннаяПодсказка" id="10"/>
+			<ChildItems>
+				<CheckBoxField name="ОткрыватьФорму" id="11">
+					<DataPath>Объект.ОткрыватьФорму</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОткрыватьФормуКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ОткрыватьФормуРасширеннаяПодсказка" id="13"/>
+				</CheckBoxField>
+				<CheckBoxField name="ЗаписыватьДокумент" id="14">
+					<DataPath>Объект.ЗаписыватьДокумент</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗаписыватьДокументКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ЗаписыватьДокументРасширеннаяПодсказка" id="16"/>
+					<Events>
+						<Event name="OnChange">ЗаписыватьДокументПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<UsualGroup name="ГруппаПроводитьДокумент" id="20">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа проводить документ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа проводить документ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПроводитьДокументРасширеннаяПодсказка" id="21"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация1" id="22">
+							<ContextMenu name="Декорация1КонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="24"/>
+						</LabelDecoration>
+						<CheckBoxField name="ПроводитьДокумент" id="17">
+							<DataPath>Объект.ПроводитьДокумент</DataPath>
+							<Enabled>false</Enabled>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПроводитьДокументКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ПроводитьДокументРасширеннаяПодсказка" id="19"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ЗаполнениеШапки" id="120">
+			<TitleLocation>Top</TitleLocation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ЗаполнениеШапки</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнение шапки документа</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>style:ЦветРазделаПанелиФункций</TitleTextColor>
+			<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗаполнениеШапкиКонтекстноеМеню" id="121"/>
+			<AutoCommandBar name="ЗаполнениеШапкиКоманднаяПанель" id="122"/>
+			<ExtendedTooltip name="ЗаполнениеШапкиРасширеннаяПодсказка" id="123"/>
+			<SearchStringAddition name="ЗаполнениеШапкиСтрокаПоиска" id="124">
+				<AdditionSource>
+					<Item>ЗаполнениеШапки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеШапкиСтрокаПоискаКонтекстноеМеню" id="127"/>
+				<ExtendedTooltip name="ЗаполнениеШапкиСтрокаПоискаРасширеннаяПодсказка" id="128"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗаполнениеШапкиСостояниеПросмотра" id="129">
+				<AdditionSource>
+					<Item>ЗаполнениеШапки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеШапкиСостояниеПросмотраКонтекстноеМеню" id="132"/>
+				<ExtendedTooltip name="ЗаполнениеШапкиСостояниеПросмотраРасширеннаяПодсказка" id="133"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗаполнениеШапкиУправлениеПоиском" id="134">
+				<AdditionSource>
+					<Item>ЗаполнениеШапки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеШапкиУправлениеПоискомКонтекстноеМеню" id="137"/>
+				<ExtendedTooltip name="ЗаполнениеШапкиУправлениеПоискомРасширеннаяПодсказка" id="138"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="ChoiceProcessing">ЗаполнениеШапкиОбработкаВыбора</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="ЗаполнениеШапкиШапкаИмяПоля" id="142">
+					<DataPath>Объект.ЗаполнениеШапки.ШапкаИмяПоля</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<ContextMenu name="ЗаполнениеШапкиШапкаИмяПоляКонтекстноеМеню" id="143"/>
+					<ExtendedTooltip name="ЗаполнениеШапкиШапкаИмяПоляРасширеннаяПодсказка" id="144"/>
+				</InputField>
+				<InputField name="ЗаполнениеШапкиШапкаСинонимПоля" id="203">
+					<DataPath>Объект.ЗаполнениеШапки.ШапкаСинонимПоля</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<ContextMenu name="ЗаполнениеШапкиШапкаСинонимПоляКонтекстноеМеню" id="204"/>
+					<ExtendedTooltip name="ЗаполнениеШапкиШапкаСинонимПоляРасширеннаяПодсказка" id="205"/>
+				</InputField>
+				<InputField name="ЗаполнениеШапкиШапкаЗначениеПоля" id="145">
+					<DataPath>Объект.ЗаполнениеШапки.ШапкаЗначениеПоля</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<AutoMarkIncomplete>false</AutoMarkIncomplete>
+					<ChooseType>false</ChooseType>
+					<ContextMenu name="ЗаполнениеШапкиШапкаЗначениеПоляКонтекстноеМеню" id="146"/>
+					<ExtendedTooltip name="ЗаполнениеШапкиШапкаЗначениеПоляРасширеннаяПодсказка" id="147"/>
+					<Events>
+						<Event name="StartChoice">ЗаполнениеШапкиШапкаЗначениеПоляНачалоВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="ЗаполнениеТабличнойЧасти" id="148">
+			<TitleLocation>Top</TitleLocation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ЗаполнениеТабличнойЧасти</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнение табличной части документа</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>style:ЦветРазделаПанелиФункций</TitleTextColor>
+			<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗаполнениеТабличнойЧастиКонтекстноеМеню" id="149"/>
+			<AutoCommandBar name="ЗаполнениеТабличнойЧастиКоманднаяПанель" id="150"/>
+			<ExtendedTooltip name="ЗаполнениеТабличнойЧастиРасширеннаяПодсказка" id="151"/>
+			<SearchStringAddition name="ЗаполнениеТабличнойЧастиСтрокаПоиска" id="152">
+				<AdditionSource>
+					<Item>ЗаполнениеТабличнойЧасти</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеТабличнойЧастиСтрокаПоискаКонтекстноеМеню" id="155"/>
+				<ExtendedTooltip name="ЗаполнениеТабличнойЧастиСтрокаПоискаРасширеннаяПодсказка" id="156"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗаполнениеТабличнойЧастиСостояниеПросмотра" id="157">
+				<AdditionSource>
+					<Item>ЗаполнениеТабличнойЧасти</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеТабличнойЧастиСостояниеПросмотраКонтекстноеМеню" id="160"/>
+				<ExtendedTooltip name="ЗаполнениеТабличнойЧастиСостояниеПросмотраРасширеннаяПодсказка" id="161"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗаполнениеТабличнойЧастиУправлениеПоиском" id="162">
+				<AdditionSource>
+					<Item>ЗаполнениеТабличнойЧасти</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗаполнениеТабличнойЧастиУправлениеПоискомКонтекстноеМеню" id="165"/>
+				<ExtendedTooltip name="ЗаполнениеТабличнойЧастиУправлениеПоискомРасширеннаяПодсказка" id="166"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ЗаполнениеТабличнойЧастиТаблицаИмяПоля" id="194">
+					<DataPath>Объект.ЗаполнениеТабличнойЧасти.ТаблицаИмяПоля</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<ContextMenu name="ЗаполнениеТабличнойЧастиТаблицаИмяПоляКонтекстноеМеню" id="195"/>
+					<ExtendedTooltip name="ЗаполнениеТабличнойЧастиТаблицаИмяПоляРасширеннаяПодсказка" id="196"/>
+				</InputField>
+				<InputField name="ЗаполнениеТабличнойЧастиТаблицаСинонимПоля" id="200">
+					<DataPath>Объект.ЗаполнениеТабличнойЧасти.ТаблицаСинонимПоля</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<ContextMenu name="ЗаполнениеТабличнойЧастиТаблицаСинонимПоляКонтекстноеМеню" id="201"/>
+					<ExtendedTooltip name="ЗаполнениеТабличнойЧастиТаблицаСинонимПоляРасширеннаяПодсказка" id="202"/>
+				</InputField>
+				<InputField name="ЗаполнениеТабличнойЧастиТаблицаЗначениеПоля" id="197">
+					<DataPath>Объект.ЗаполнениеТабличнойЧасти.ТаблицаЗначениеПоля</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение поля</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<AutoMarkIncomplete>false</AutoMarkIncomplete>
+					<ChooseType>false</ChooseType>
+					<ContextMenu name="ЗаполнениеТабличнойЧастиТаблицаЗначениеПоляКонтекстноеМеню" id="198"/>
+					<ExtendedTooltip name="ЗаполнениеТабличнойЧастиТаблицаЗначениеПоляРасширеннаяПодсказка" id="199"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_ПараметрыАвтоматическойФиксацииДефектов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

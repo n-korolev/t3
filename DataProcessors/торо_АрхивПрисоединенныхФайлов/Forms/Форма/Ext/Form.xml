@@ -1,0 +1,465 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбновитьСписокФайлов" id="20">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОбновитьСписокФайлов</CommandName>
+				<Picture>
+					<xr:Ref>StdPicture.Refresh</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<ExtendedTooltip name="ФормаОбновитьСписокФайловРасширеннаяПодсказка" id="21"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаСпискиДокументации" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа списки документации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа списки документации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСпискиДокументацииРасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<Table name="ДеревоДокументации" id="1">
+					<Representation>Tree</Representation>
+					<ReadOnly>true</ReadOnly>
+					<InitialTreeView>ExpandTopLevel</InitialTreeView>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>ДеревоДокументации</DataPath>
+					<CommandSet>
+						<ExcludedCommand>Add</ExcludedCommand>
+						<ExcludedCommand>Change</ExcludedCommand>
+						<ExcludedCommand>Copy</ExcludedCommand>
+						<ExcludedCommand>Delete</ExcludedCommand>
+						<ExcludedCommand>EndEdit</ExcludedCommand>
+						<ExcludedCommand>HierarchicalList</ExcludedCommand>
+						<ExcludedCommand>List</ExcludedCommand>
+						<ExcludedCommand>MoveDown</ExcludedCommand>
+						<ExcludedCommand>MoveUp</ExcludedCommand>
+						<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+						<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+						<ExcludedCommand>Tree</ExcludedCommand>
+					</CommandSet>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<ContextMenu name="ДеревоДокументацииКонтекстноеМеню" id="2"/>
+					<AutoCommandBar name="ДеревоДокументацииКоманднаяПанель" id="3">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ДеревоДокументацииРасширеннаяПодсказка" id="4"/>
+					<SearchStringAddition name="ДеревоДокументацииСтрокаПоиска" id="22">
+						<AdditionSource>
+							<Item>ДеревоДокументации</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоДокументацииСтрокаПоискаКонтекстноеМеню" id="23"/>
+						<ExtendedTooltip name="ДеревоДокументацииСтрокаПоискаРасширеннаяПодсказка" id="24"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ДеревоДокументацииСостояниеПросмотра" id="25">
+						<AdditionSource>
+							<Item>ДеревоДокументации</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоДокументацииСостояниеПросмотраКонтекстноеМеню" id="26"/>
+						<ExtendedTooltip name="ДеревоДокументацииСостояниеПросмотраРасширеннаяПодсказка" id="27"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ДеревоДокументацииУправлениеПоиском" id="28">
+						<AdditionSource>
+							<Item>ДеревоДокументации</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоДокументацииУправлениеПоискомКонтекстноеМеню" id="29"/>
+						<ExtendedTooltip name="ДеревоДокументацииУправлениеПоискомРасширеннаяПодсказка" id="30"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="Selection">ДеревоДокументацииВыбор</Event>
+						<Event name="OnActivateRow">ДеревоДокументацииПриАктивизацииСтроки</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="ДеревоДокументацииПрикрепленныйФайл" id="5">
+							<DataPath>ДеревоДокументации.ПрисоединенныйФайл</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоДокументацииПрикрепленныйФайлКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ДеревоДокументацииПрикрепленныйФайлРасширеннаяПодсказка" id="7"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+				<Table name="СписокДокументации" id="8">
+					<ReadOnly>true</ReadOnly>
+					<InitialTreeView>ExpandTopLevel</InitialTreeView>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>СписокДокументации</DataPath>
+					<RowPictureDataPath>СписокДокументации.Картинка</RowPictureDataPath>
+					<RowsPicture>
+						<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</RowsPicture>
+					<CommandSet>
+						<ExcludedCommand>Add</ExcludedCommand>
+						<ExcludedCommand>Change</ExcludedCommand>
+						<ExcludedCommand>Copy</ExcludedCommand>
+						<ExcludedCommand>Delete</ExcludedCommand>
+						<ExcludedCommand>EndEdit</ExcludedCommand>
+						<ExcludedCommand>HierarchicalList</ExcludedCommand>
+						<ExcludedCommand>List</ExcludedCommand>
+						<ExcludedCommand>MoveDown</ExcludedCommand>
+						<ExcludedCommand>MoveUp</ExcludedCommand>
+						<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+						<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+						<ExcludedCommand>Tree</ExcludedCommand>
+					</CommandSet>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<ContextMenu name="СписокДокументацииКонтекстноеМеню" id="9"/>
+					<AutoCommandBar name="СписокДокументацииКоманднаяПанель" id="10">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокДокументацииРасширеннаяПодсказка" id="11"/>
+					<SearchStringAddition name="СписокДокументацииСтрокаПоиска" id="31">
+						<AdditionSource>
+							<Item>СписокДокументации</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокДокументацииСтрокаПоискаКонтекстноеМеню" id="32"/>
+						<ExtendedTooltip name="СписокДокументацииСтрокаПоискаРасширеннаяПодсказка" id="33"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокДокументацииСостояниеПросмотра" id="34">
+						<AdditionSource>
+							<Item>СписокДокументации</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокДокументацииСостояниеПросмотраКонтекстноеМеню" id="35"/>
+						<ExtendedTooltip name="СписокДокументацииСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокДокументацииУправлениеПоиском" id="37">
+						<AdditionSource>
+							<Item>СписокДокументации</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокДокументацииУправлениеПоискомКонтекстноеМеню" id="38"/>
+						<ExtendedTooltip name="СписокДокументацииУправлениеПоискомРасширеннаяПодсказка" id="39"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="Selection">СписокДокументацииВыбор</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="СписокДокументацииПрисоединенныйФайл" id="17">
+							<DataPath>СписокДокументации.ПрисоединенныйФайл</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокДокументацииПрисоединенныйФайлКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="СписокДокументацииПрисоединенныйФайлРасширеннаяПодсказка" id="19"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_АрхивПрисоединенныхФайлов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ДеревоДокументации" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дерево документации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ПрисоединенныйФайл" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Присоединенный файл</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_МерыБезопасности</v8:Type>
+						<v8:Type>cfg:BusinessProcessRef.Задание</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВнешнееОснованиеДляРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехКартыПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_УчетКонтролируемыхПоказателей</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктОВыполненииРегламентногоМероприятияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТиповыеОР</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВыявленныеДефектыПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктОВыполненииЭтапаРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_НарядНаРегламентноеМероприятие</v8:Type>
+						<v8:Type>cfg:CatalogRef.ЗаданиеПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ПланГрафикРемонта</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_НарядНаВыполнениеРемонтныхРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АнализКоренныхПричинПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_МерыБезопасностиПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ГрафикРегламентныхМероприятийТОиР</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ПринятиеОРКУчету</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТиповыеОРПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехКарты</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_НарядНаРегламентноеМероприятиеПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВыбытиеОбъектаРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктПриемкиОборудованияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ПринятиеОРКУчетуПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктОВыполненииРегламентногоМероприятия</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВыявленныеДефекты</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВыбытиеОбъектаРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентовПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_УчетКонтролируемыхПоказателейПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктОВыполненииЭтапаРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ЗаявкаНаРемонтПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_СостоянияОбъектовРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_НарядНаВыполнениеРемонтныхРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_УчетНаработкиОборудования</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АнализКоренныхПричин</v8:Type>
+						<v8:Type>cfg:CatalogRef.ШаблоныСообщений</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_СостоянияОбъектовРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВнешнееОснованиеДляРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВнеплановыйОбходПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВнеплановыйОбход</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ГрафикРегламентныхМероприятийТОиРПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ПланГрафикРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.НоменклатураПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_УчетНаработкиОборудованияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктПриемкиОборудования</v8:Type>
+						<v8:Type>cfg:CatalogRef.ШаблоныСообщенийПрисоединенныеФайлы</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СписокДокументации" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список документации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ПрисоединенныйФайл" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Присоединенный файл</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_МерыБезопасности</v8:Type>
+						<v8:Type>cfg:BusinessProcessRef.Задание</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВнешнееОснованиеДляРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехКартыПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_УчетКонтролируемыхПоказателей</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктОВыполненииРегламентногоМероприятияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТиповыеОР</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВыявленныеДефектыПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктОВыполненииЭтапаРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_НарядНаРегламентноеМероприятие</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ПланГрафикРемонта</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_НарядНаВыполнениеРемонтныхРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АнализКоренныхПричинПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_МерыБезопасностиПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ГрафикРегламентныхМероприятийТОиР</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТиповыеОРПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехКарты</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_НарядНаРегламентноеМероприятиеПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВыбытиеОбъектаРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_АктПриемкиОборудованияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ПринятиеОРКУчетуПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктОВыполненииРегламентногоМероприятия</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВыявленныеДефекты</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВыбытиеОбъектаРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентовПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_УчетКонтролируемыхПоказателейПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктОВыполненииЭтапаРабот</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ЗаявкаНаРемонтПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_СостоянияОбъектовРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_НарядНаВыполнениеРемонтныхРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_УчетНаработкиОборудования</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АнализКоренныхПричин</v8:Type>
+						<v8:Type>cfg:CatalogRef.ШаблоныСообщений</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_СостоянияОбъектовРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВнешнееОснованиеДляРаботПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ВнеплановыйОбходПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ВнеплановыйОбход</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ГрафикРегламентныхМероприятийТОиРПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_ПланГрафикРемонтаПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.НоменклатураПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_УчетНаработкиОборудованияПрисоединенныеФайлы</v8:Type>
+						<v8:Type>cfg:DocumentRef.торо_АктПриемкиОборудования</v8:Type>
+						<v8:Type>cfg:CatalogRef.ШаблоныСообщенийПрисоединенныеФайлы</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="тзПрисоединенныеФайлы" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тз присоединенные файлы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ПрисоединенныйФайл" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Присоединенный файл</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ПрисоединенныйФайл</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ВладелецФайла" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Владелец файла</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.ВладелецПрисоединенныхФайлов</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="МетаданныеФайла" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Метаданные файла</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ФОИспользоватьТиповыеОР" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать типовые ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОУчетВыявленныхДефектов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОУчет выявленных дефектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОИспользоватьСметыРемонта" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать сметы ремонта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОИспользоватьНарядыНаВыполнениеРабот" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать наряды на выполнение работ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбновитьСписокФайлов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список файлов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список файлов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСписокФайлов</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

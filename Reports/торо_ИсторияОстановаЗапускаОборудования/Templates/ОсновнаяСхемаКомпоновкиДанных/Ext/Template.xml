@@ -1,0 +1,593 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Объекты</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектРемонта</dataPath>
+			<field>ОбъектРемонта</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПричинаПростоя</dataPath>
+			<field>ПричинаПростоя</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Причина простоя</v8:content>
+				</v8:item>
+			</title>
+			<presentationExpression>ВЫБОР КОГДА ПричинаПростоя = ЗНАЧЕНИЕ(Справочник.торо_ПричиныПростояОборудования.ПустаяССылка) ТОГДА "&lt;не простой&gt;" ИНАЧЕ ПричинаПростоя КОНЕЦ</presentationExpression>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидОперации</dataPath>
+			<field>ВидОперации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Порядок</dataPath>
+			<field>Порядок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порядок</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектИерархии</dataPath>
+			<field>ОбъектИерархии</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект иерархии</v8:content>
+				</v8:item>
+			</title>
+			<inHierarchyDataSet>Контроль</inHierarchyDataSet>
+			<inHierarchyDataSetParameter>Родитель</inHierarchyDataSetParameter>
+			<inputParameters>
+				<dcscor:item>
+					<dcscor:parameter>СвязиПараметровВыбора</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:ChoiceParameterLinks">
+						<dcscor:item>
+							<dcscor:choiceParameter>СтруктураИерархии</dcscor:choiceParameter>
+							<dcscor:value>ПараметрыДанных.ИерархияТип</dcscor:value>
+							<dcscor:mode xmlns:d8p1="http://v8.1c.ru/8.1/data/enterprise" xsi:type="d8p1:LinkedValueChangeMode">Clear</dcscor:mode>
+						</dcscor:item>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item>
+					<dcscor:parameter>СвязьПоТипу</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:TypeLink">
+						<dcscor:field>ПараметрыДанных.ИерархияТип</dcscor:field>
+					</dcscor:value>
+				</dcscor:item>
+			</inputParameters>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОстановки</dataPath>
+			<field>ДатаОстановки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата остановки</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаЗапуска</dataPath>
+			<field>ДатаЗапуска</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата запуска</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ДАТАВРЕМЯ(1, 1, 1) КАК ДатаЗапуска,
+	торо_ОстановленноеОборудование.Регистратор КАК Регистратор,
+	торо_ОстановленноеОборудование.ОбъектРемонта КАК ОбъектРемонта,
+	торо_ОстановленноеОборудование.ПричинаПростоя КАК ПричинаПростоя,
+	торо_ОстановленноеОборудование.Период КАК ДатаОстановки,
+	ВЫБОР
+		КОГДА торо_ОстановленноеОборудование.Регистратор ССЫЛКА Документ.торо_СостоянияОбъектовРемонта
+			ТОГДА ВЫРАЗИТЬ(торо_ОстановленноеОборудование.Регистратор КАК Документ.торо_СостоянияОбъектовРемонта).ВидОперации
+		ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.торо_ВидыОперацийОтклоненияВРаботеОборудования.ВидЭксплуатации)
+	КОНЕЦ КАК ВидОперации,
+	1 КАК Порядок
+ПОМЕСТИТЬ ТаблицаИспытанийНачало
+ИЗ
+	РегистрНакопления.торо_ОстановленноеОборудование КАК торо_ОстановленноеОборудование
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_ВремяПростояОборудования КАК торо_ВремяПростояОборудования
+		ПО торо_ОстановленноеОборудование.Период = торо_ВремяПростояОборудования.Период
+			И торо_ОстановленноеОборудование.Регистратор = торо_ВремяПростояОборудования.Регистратор
+			И торо_ОстановленноеОборудование.ОбъектРемонта = торо_ВремяПростояОборудования.ОбъектРемонта
+ГДЕ
+	торо_ОстановленноеОборудование.ВидДвижения = ЗНАЧЕНИЕ(ВидДвиженияНакопления.Приход)
+{ГДЕ
+	(торо_ОстановленноеОборудование.Период &gt;= &amp;ДатаНачала),
+	(торо_ОстановленноеОборудование.Период &lt;= &amp;ДатаОкончания),
+	торо_ОстановленноеОборудование.ОбъектРемонта.* КАК ОбъектРемонта}
+
+ИНДЕКСИРОВАТЬ ПО
+	ОбъектРемонта,
+	ДатаЗапуска,
+	Регистратор
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДАТАВРЕМЯ(1, 1, 1) КАК ДатаОстановки,
+	торо_ОстановленноеОборудование.Регистратор КАК Регистратор,
+	торо_ОстановленноеОборудование.ОбъектРемонта КАК ОбъектРемонта,
+	торо_ОстановленноеОборудование.ПричинаПростоя КАК ПричинаПростоя,
+	торо_ОстановленноеОборудование.Период КАК ДатаЗапуска,
+	ВЫБОР
+		КОГДА торо_ОстановленноеОборудование.Регистратор ССЫЛКА Документ.торо_СостоянияОбъектовРемонта
+			ТОГДА ВЫРАЗИТЬ(торо_ОстановленноеОборудование.Регистратор КАК Документ.торо_СостоянияОбъектовРемонта).ВидОперации
+		ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.торо_ВидыОперацийОтклоненияВРаботеОборудования.ВидЭксплуатации)
+	КОНЕЦ КАК ВидОперации,
+	0 КАК Порядок
+ПОМЕСТИТЬ ТаблицаИспытанийКонец
+ИЗ
+	РегистрНакопления.торо_ОстановленноеОборудование КАК торо_ОстановленноеОборудование
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_ВремяПростояОборудования КАК торо_ВремяПростояОборудования
+		ПО торо_ОстановленноеОборудование.Период = торо_ВремяПростояОборудования.ДатаЗапуска
+			И торо_ОстановленноеОборудование.Регистратор = торо_ВремяПростояОборудования.Регистратор
+			И торо_ОстановленноеОборудование.ОбъектРемонта = торо_ВремяПростояОборудования.ОбъектРемонта
+ГДЕ
+	торо_ОстановленноеОборудование.ВидДвижения = ЗНАЧЕНИЕ(ВидДвиженияНакопления.Расход)
+{ГДЕ
+	(торо_ОстановленноеОборудование.Период &gt;= &amp;ДатаНачала),
+	(торо_ОстановленноеОборудование.Период &lt;= &amp;ДатаОкончания),
+	торо_ОстановленноеОборудование.ОбъектРемонта.* КАК ОбъектРемонта}
+
+ИНДЕКСИРОВАТЬ ПО
+	ОбъектРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ТаблицаИспытанийНачало.Регистратор КАК Регистратор,
+	ТаблицаИспытанийНачало.ОбъектРемонта КАК ОбъектРемонта,
+	ТаблицаИспытанийНачало.ПричинаПростоя КАК ПричинаПростоя,
+	ТаблицаИспытанийНачало.ДатаОстановки КАК ДатаОстановки,
+	ТаблицаИспытанийНачало.ВидОперации КАК ВидОперации,
+	ТаблицаИспытанийНачало.Порядок КАК Порядок,
+	МИНИМУМ(ТаблицаИспытанийКонец.ДатаЗапуска) КАК ДатаЗапуска
+ПОМЕСТИТЬ ТаблицаИспытанийДатаОкончания
+ИЗ
+	ТаблицаИспытанийНачало КАК ТаблицаИспытанийНачало
+		ЛЕВОЕ СОЕДИНЕНИЕ ТаблицаИспытанийКонец КАК ТаблицаИспытанийКонец
+		ПО ТаблицаИспытанийНачало.ОбъектРемонта = ТаблицаИспытанийКонец.ОбъектРемонта
+			И ТаблицаИспытанийНачало.ДатаОстановки &lt; ТаблицаИспытанийКонец.ДатаЗапуска
+
+СГРУППИРОВАТЬ ПО
+	ТаблицаИспытанийНачало.ОбъектРемонта,
+	ТаблицаИспытанийНачало.ПричинаПростоя,
+	ТаблицаИспытанийНачало.Регистратор,
+	ТаблицаИспытанийНачало.ДатаОстановки,
+	ТаблицаИспытанийНачало.ВидОперации,
+	ТаблицаИспытанийНачало.Порядок
+
+ИНДЕКСИРОВАТЬ ПО
+	ОбъектРемонта,
+	ДатаЗапуска,
+	Регистратор
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЕСТЬNULL(ТаблицаИспытанийДатаОкончания.Регистратор, ТаблицаИспытанийКонец.Регистратор) КАК Регистратор,
+	ЕСТЬNULL(ТаблицаИспытанийДатаОкончания.ОбъектРемонта, ТаблицаИспытанийКонец.ОбъектРемонта) КАК ОбъектРемонта,
+	ЕСТЬNULL(ТаблицаИспытанийДатаОкончания.ПричинаПростоя, ТаблицаИспытанийКонец.ПричинаПростоя) КАК ПричинаПростоя,
+	ТаблицаИспытанийДатаОкончания.ДатаОстановки КАК ДатаОстановки,
+	ТаблицаИспытанийКонец.ДатаЗапуска КАК ДатаЗапуска,
+	ЕСТЬNULL(ТаблицаИспытанийДатаОкончания.ВидОперации, ТаблицаИспытанийКонец.ВидОперации) КАК ВидОперации,
+	ЕСТЬNULL(ТаблицаИспытанийДатаОкончания.Порядок, ТаблицаИспытанийКонец.Порядок) КАК Порядок
+ПОМЕСТИТЬ ТаблицаБезПричинЗапуска
+ИЗ
+	ТаблицаИспытанийДатаОкончания КАК ТаблицаИспытанийДатаОкончания
+		ПОЛНОЕ СОЕДИНЕНИЕ ТаблицаИспытанийКонец КАК ТаблицаИспытанийКонец
+		ПО ТаблицаИспытанийДатаОкончания.ОбъектРемонта = ТаблицаИспытанийКонец.ОбъектРемонта
+			И ТаблицаИспытанийДатаОкончания.ДатаЗапуска = ТаблицаИспытанийКонец.ДатаЗапуска
+			И ТаблицаИспытанийДатаОкончания.Регистратор = ТаблицаИспытанийКонец.Регистратор
+
+ИНДЕКСИРОВАТЬ ПО
+	ОбъектРемонта,
+	ДатаЗапуска
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ТаблицаБезПричинЗапуска.Регистратор КАК Регистратор,
+	ТаблицаБезПричинЗапуска.ОбъектРемонта КАК ОбъектРемонта,
+	ТаблицаБезПричинЗапуска.ОбъектРемонта КАК ОбъектИерархии,
+	ТаблицаБезПричинЗапуска.ДатаОстановки КАК ДатаОстановки,
+	ТаблицаБезПричинЗапуска.ДатаЗапуска КАК ДатаЗапуска,
+	ТаблицаБезПричинЗапуска.ВидОперации КАК ВидОперации,
+	ТаблицаБезПричинЗапуска.Порядок КАК Порядок,
+	ВЫБОР
+		КОГДА ТаблицаБезПричинЗапуска.ДатаЗапуска = ТаблицаИспытанийДатаОкончания.ДатаЗапуска
+			ТОГДА ТаблицаИспытанийДатаОкончания.ПричинаПростоя
+		ИНАЧЕ ТаблицаБезПричинЗапуска.ПричинаПростоя
+	КОНЕЦ КАК ПричинаПростоя
+ИЗ
+	ТаблицаБезПричинЗапуска КАК ТаблицаБезПричинЗапуска
+		ЛЕВОЕ СОЕДИНЕНИЕ ТаблицаИспытанийДатаОкончания КАК ТаблицаИспытанийДатаОкончания
+		ПО ТаблицаБезПричинЗапуска.ОбъектРемонта = ТаблицаИспытанийДатаОкончания.ОбъектРемонта
+			И ТаблицаБезПричинЗапуска.ДатаЗапуска = ТаблицаИспытанийДатаОкончания.ДатаЗапуска</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Иерархия</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектИерархии</dataPath>
+			<field>ОбъектИерархии</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительИерархии</dataPath>
+			<field>РодительИерархии</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	Документами.ОбъектИерархии КАК ОбъектИерархии,
+	Документами.РодительИерархии КАК РодительИерархии
+ИЗ
+	РегистрСведений.торо_РасположениеОРВСтруктуреИерархии КАК Документами
+ГДЕ
+	Документами.ОбъектИерархии В(&amp;Элемент)</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>Контроль</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РодительКонтроль</dataPath>
+			<field>РодительКонтроль</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Родитель контроль</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЭлементКонтроль</dataPath>
+			<field>ЭлементКонтроль</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Элемент контроль</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</useRestriction>
+			<attributeUseRestriction>
+				<field>true</field>
+				<condition>true</condition>
+				<group>true</group>
+				<order>true</order>
+			</attributeUseRestriction>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	Документами.ОбъектИерархии КАК ЭлементКонтроль,
+	Документами.РодительИерархии КАК РодительКонтроль
+ИЗ
+	РегистрСведений.торо_РасположениеОРВСтруктуреИерархии КАК Документами
+ГДЕ
+	Документами.РодительИерархии В(&amp;Родитель)</query>
+	</dataSet>
+	<dataSetLink>
+		<sourceDataSet>Иерархия</sourceDataSet>
+		<destinationDataSet>Иерархия</destinationDataSet>
+		<sourceExpression>РодительИерархии</sourceExpression>
+		<destinationExpression>ОбъектИерархии</destinationExpression>
+		<parameter>Элемент</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>Объекты</sourceDataSet>
+		<destinationDataSet>Иерархия</destinationDataSet>
+		<sourceExpression>ОбъектИерархии</sourceExpression>
+		<destinationExpression>ОбъектИерархии</destinationExpression>
+		<parameter>Элемент</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>Контроль</sourceDataSet>
+		<destinationDataSet>Контроль</destinationDataSet>
+		<sourceExpression>ЭлементКонтроль</sourceExpression>
+		<destinationExpression>РодительКонтроль</destinationExpression>
+		<parameter>Родитель</parameter>
+		<parameterListAllowed>true</parameterListAllowed>
+	</dataSetLink>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>Элемент</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Элемент</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Родитель</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Родитель</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ИерархияТип</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Структура иерархии</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.торо_СтруктурыОР</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<inputParameters>
+			<dcscor:item>
+				<dcscor:parameter>ВыборГруппИЭлементов</dcscor:parameter>
+				<dcscor:value xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise" xsi:type="d5p1:FoldersAndItemsUse">Items</dcscor:value>
+			</dcscor:item>
+		</inputParameters>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Останов / запуск оборудования</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Регистратор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВидОперации</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПричинаПростоя</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаОстановки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаЗапуска</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisYear</v8:variant>
+					</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>5f820e44-e387-45ea-b1b6-76ed91f83ab5</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период отчета</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ИерархияТип</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>610eb5ae-339a-4e41-ba43-2dbcf79d70be</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Основной</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Output</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Останов / запуск оборудования</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Auto</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Auto</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ОбъектРемонта</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Регистратор</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Порядок</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+								<dcsset:viewMode>Inaccessible</dcsset:viewMode>
+							</dcsset:item>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ВидОперации</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ПричинаПростоя</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ДатаОстановки</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ДатаЗапуска</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

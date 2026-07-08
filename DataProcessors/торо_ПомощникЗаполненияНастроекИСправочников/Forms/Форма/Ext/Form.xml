@@ -1,0 +1,3233 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Помощник заполнения настроек и справочников</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<Customizable>false</Customizable>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ПерейтиНаГлавнуюСтраницу" id="2911">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+				<CommandName>Form.Command.ПерейтиНаГлавнуюСтраницу</CommandName>
+				<ExtendedTooltip name="ПерейтиНаГлавнуюСтраницуРасширеннаяПодсказка" id="4552"/>
+			</Button>
+			<Button name="ФормаСнятьВсеОтметки" id="7345">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СнятьВсеОтметки</CommandName>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаСнятьВсеОтметкиРасширеннаяПодсказка" id="7346"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="КоманднаяПанель" id="2912">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="КоманднаяПанельExtendedTooltip" id="4545"/>
+			<ChildItems>
+				<Page name="СтраницаКоманднаяПанельОсновная" id="2913">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница командная панель основная</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница командная панель основная</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаКоманднаяПанельОсновнаяExtendedTooltip" id="4546"/>
+					<ChildItems>
+						<CommandBar name="ГруппаКоманднаяПанель1" id="2915">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа командная панель</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа командная панель</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Height>2</Height>
+							<ExtendedTooltip name="ГруппаКоманднаяПанель1ExtendedTooltip" id="4547"/>
+							<ChildItems>
+								<Button name="ФормаУдалитьОтметки1" id="2917">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СнятьВсеОтметки</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="ФормаУдалитьОтметки1ExtendedTooltip" id="4548"/>
+								</Button>
+								<Button name="Справка1" id="2918">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.StandardCommand.Help</CommandName>
+									<ExtendedTooltip name="Справка1ExtendedTooltip" id="4549"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаКоманднаяПанельОстальные" id="2914">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница командная панель остальные</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница командная панель остальные</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаКоманднаяПанельОстальныеExtendedTooltip" id="4550"/>
+					<ChildItems>
+						<CommandBar name="ГруппаКоманднаяПанель" id="1543">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа командная панель</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа командная панель</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Height>2</Height>
+							<ExtendedTooltip name="ГруппаКоманднаяПанельExtendedTooltip" id="4551"/>
+							<ChildItems>
+								<Button name="ФормаУдалитьОтметки" id="1161">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СнятьВсеОтметки</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="ФормаУдалитьОтметкиExtendedTooltip" id="4553"/>
+								</Button>
+								<Button name="Справка" id="1545">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.StandardCommand.Help</CommandName>
+									<ExtendedTooltip name="СправкаExtendedTooltip" id="4554"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<Pages name="ОсновнаяПанель" id="1606">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основная панель</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основная панель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<VerticalStretch>true</VerticalStretch>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ОсновнаяПанельExtendedTooltip" id="4555"/>
+			<ChildItems>
+				<Page name="СтраницаОсновныеНастройки" id="1607">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОсновныеНастройкиExtendedTooltip" id="4556"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОписаниеКПомощнику" id="2919">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа описание к помощнику</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа описание к помощнику</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОписаниеКПомощникуExtendedTooltip" id="4557"/>
+							<ChildItems>
+								<LabelDecoration name="ОписаниеКПомощнику" id="2920">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Помощник позволяет выполнить начальное заполнение информационной базы и настроить параметры учета ТОИР предприятия. Рекомендуется последовательно выполнить указания, устанавливая отметки на завершенных пунктах.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОписаниеКПомощникуКонтекстноеМеню" id="2921"/>
+									<ExtendedTooltip name="ОписаниеКПомощникуExtendedTooltip" id="4558"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастройкаПараметровПодсистемыТОиР" id="7216">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>1. Настройка параметров системы</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа запасы и закупки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаНастройкаПараметровПодсистемыТОиРРасширеннаяПодсказка" id="7217"/>
+							<ChildItems>
+								<UsualGroup name="ЭлементНастройкаПараметровПодсистемыТОиР" id="7218">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент группы доступа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементНастройкаПараметровПодсистемыТОиРРасширеннаяПодсказка" id="7219"/>
+									<ChildItems>
+										<UsualGroup name="НастройкаПараметровПодсистемыТОиРОписание2" id="7220">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НастройкаПараметровПодсистемыТОиРОписание2РасширеннаяПодсказка" id="7221"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаНастройкаПараметровПодсистемыТОиР" id="7283">
+													<DataPath>ОтметкаНастройкаПараметровПодсистемыТОиР</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаНастройкаПараметровПодсистемыТОиРКонтекстноеМеню" id="7284"/>
+													<ExtendedTooltip name="ОтметкаНастройкаПараметровПодсистемыТОиРРасширеннаяПодсказка" id="7285"/>
+												</CheckBoxField>
+												<Button name="ОткрытьНастройкуПараметровПодсистемыТОиР" id="7225">
+													<Type>Hyperlink</Type>
+													<CommandName>DataProcessor.торо_ПанельАдминистрированияТОИР.Command.НастройкаПараметровСистемы</CommandName>
+													<ExtendedTooltip name="ОткрытьНастройкуПараметровПодсистемыТОиРРасширеннаяПодсказка" id="7226"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="НастройкаПараметровПодсистемыТОиРОписание5" id="7227">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НастройкаПараметровПодсистемыТОиРОписание5РасширеннаяПодсказка" id="7228"/>
+											<ChildItems>
+												<UsualGroup name="НастройкаПараметровПодсистемыТОиРОписание6" id="7229">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ввод начальных остатков описание3</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ввод начальных остатков описание3</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="НастройкаПараметровПодсистемыТОиРОписание6РасширеннаяПодсказка" id="7230"/>
+													<ChildItems>
+														<LabelDecoration name="ОписаниеНастройкаПараметровПодсистемыТОиР" id="7231">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<TextColor>style:ПоясняющийТекст</TextColor>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Заполните общие настройки системы, настройки интерфейса и используемого функционала, настройки бизнес-процессов (цепочек документов), настройки напоминаний и уведомлений, другие настройки.</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ОписаниеНастройкаПараметровПодсистемыТОиРКонтекстноеМеню" id="7232"/>
+															<ExtendedTooltip name="ОписаниеНастройкаПараметровПодсистемыТОиРРасширеннаяПодсказка" id="7233"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОсновные" id="766">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>2. Основные настройки</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основные</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаОсновныеExtendedTooltip" id="4562"/>
+							<ChildItems>
+								<LabelDecoration name="Описание" id="1541">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройки и аналитика, используемые во всех подсистемах программы.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОписаниеКонтекстноеМеню" id="1542"/>
+									<ExtendedTooltip name="ОписаниеExtendedTooltip" id="4563"/>
+								</LabelDecoration>
+								<UsualGroup name="ЭлементОрганизации" id="6431">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура предприятия</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элмент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементОрганизацииРасширеннаяПодсказка" id="6432"/>
+									<ChildItems>
+										<UsualGroup name="ОрганизацииОписание1" id="6433">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ОрганизацииОписание1РасширеннаяПодсказка" id="6434"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаОрганизации" id="7265">
+													<DataPath>ОтметкаОрганизации</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаОрганизацииКонтекстноеМеню" id="7266"/>
+													<ExtendedTooltip name="ОтметкаОрганизацииРасширеннаяПодсказка" id="7267"/>
+												</CheckBoxField>
+												<Button name="ОткрытьОрганизации" id="6524">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.Организации.Command.Организации</CommandName>
+													<ExtendedTooltip name="ОткрытьОрганизацииРасширеннаяПодсказка" id="6525"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ОрганизацииОписание2" id="6440">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ОрганизацииОписание2РасширеннаяПодсказка" id="6441"/>
+											<ChildItems>
+												<LabelDecoration name="ОрганизацииОписаниеОбщее" id="6442">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните данные организации: наименование, адреса, регистрационные данные.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ОрганизацииОписаниеОбщееКонтекстноеМеню" id="6443"/>
+													<ExtendedTooltip name="ОрганизацииОписаниеОбщееРасширеннаяПодсказка" id="6444"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементСтруктураПредприятия" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура предприятия</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элмент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементСтруктураПредприятияExtendedTooltip" id="4575"/>
+									<ChildItems>
+										<UsualGroup name="СтруктураПредприятияОписание1" id="298">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СтруктураПредприятияОписание1ExtendedTooltip" id="4576"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаСтруктураПредприятия" id="7268">
+													<DataPath>ОтметкаСтруктураПредприятия</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаСтруктураПредприятияКонтекстноеМеню" id="7269"/>
+													<ExtendedTooltip name="ОтметкаСтруктураПредприятияРасширеннаяПодсказка" id="7270"/>
+												</CheckBoxField>
+												<Button name="ОткрытьСтруктуруПредприятия" id="133">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.СтруктураПредприятия.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьСтруктуруПредприятияExtendedTooltip" id="4578"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="СтруктураПредприятияОписание2" id="299">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СтруктураПредприятияОписание2ExtendedTooltip" id="4579"/>
+											<ChildItems>
+												<LabelDecoration name="СтруктураПредприятияОписаниеОбщее" id="1476">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Опишите структуру предприятия.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="СтруктураПредприятияОписаниеОбщееКонтекстноеМеню" id="1477"/>
+													<ExtendedTooltip name="СтруктураПредприятияОписаниеОбщееExtendedTooltip" id="4580"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементГрафикиРаботы" id="6457">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура предприятия</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элмент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементГрафикиРаботыРасширеннаяПодсказка" id="6458"/>
+									<ChildItems>
+										<UsualGroup name="ГрафикиРаботыОписание1" id="6459">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГрафикиРаботыОписание1РасширеннаяПодсказка" id="6460"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаГрафикиРаботы" id="7271">
+													<DataPath>ОтметкаГрафикиРаботы</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаГрафикиРаботыКонтекстноеМеню" id="7272"/>
+													<ExtendedTooltip name="ОтметкаГрафикиРаботыРасширеннаяПодсказка" id="7273"/>
+												</CheckBoxField>
+												<Button name="ОткрытьГрафикиРаботы" id="6526">
+													<Type>Hyperlink</Type>
+													<CommandName>Form.Command.ОткрытьГрафикиРаботы</CommandName>
+													<ExtendedTooltip name="ОткрытьГрафикиРаботыРасширеннаяПодсказка" id="6527"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГрафикиРаботыОписание2" id="6466">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Структура предприятия описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГрафикиРаботыОписание2РасширеннаяПодсказка" id="6467"/>
+											<ChildItems>
+												<LabelDecoration name="ГрафикиРаботыОписаниеОбщее" id="6468">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые графики работы оборудования, ремонтного персонала.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ГрафикиРаботыОписаниеОбщееКонтекстноеМеню" id="6469"/>
+													<ExtendedTooltip name="ГрафикиРаботыОписаниеОбщееРасширеннаяПодсказка" id="6470"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементНастройкиПользователейИПрав" id="1546">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент настройки пользователей и прав</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементНастройкиПользователейИПравExtendedTooltip" id="4586"/>
+									<ChildItems>
+										<UsualGroup name="НастройкиПользователейИПравОписание1" id="1547">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Виды номенклатуры описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Виды номенклатуры описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НастройкиПользователейИПравОписание1ExtendedTooltip" id="4587"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаНастройкиПользователейИПрав" id="7274">
+													<DataPath>ОтметкаНастройкиПользователейИПрав</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаНастройкиПользователейИПравКонтекстноеМеню" id="7275"/>
+													<ExtendedTooltip name="ОтметкаНастройкиПользователейИПравРасширеннаяПодсказка" id="7276"/>
+												</CheckBoxField>
+												<Button name="ОткрытьНастройкиПользователейИПрав" id="6563">
+													<Type>Hyperlink</Type>
+													<CommandName>Form.Command.ОткрытьНастройкиПользователейИПрав</CommandName>
+													<ExtendedTooltip name="ОткрытьНастройкиПользователейИПравРасширеннаяПодсказка" id="6564"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="НастройкиПользователейИПравОписание2" id="1551">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Настройки пользователей и прав описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Виды номенклатуры описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НастройкиПользователейИПравОписание2ExtendedTooltip" id="4590"/>
+											<ChildItems>
+												<LabelDecoration name="НастройкиПользователейИПравОписаниеОбщее" id="1552">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Введите данные о пользователях информационной базы. Включите ограничение доступа на уровне записей, если требуется.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НастройкиПользователейИПравОписаниеОбщееКонтекстноеМеню" id="1553"/>
+													<ExtendedTooltip name="НастройкиПользователейИПравОписаниеОбщееExtendedTooltip" id="4591"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКонтурыУчета" id="2190">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>3. Настройка справочников бизнес-процессов</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа контуры учета</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаКонтурыУчетаExtendedTooltip" id="4599"/>
+							<ChildItems>
+								<LabelDecoration name="ОписаниеКонтурыУчета" id="2191">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Функционал по учету оборудования и нормативов, показателей эксплуатации.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОписаниеКонтурыУчетаКонтекстноеМеню" id="2192"/>
+									<ExtendedTooltip name="ОписаниеКонтурыУчетаExtendedTooltip" id="4600"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаОборудованиеИНормативы" id="1609">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>2.1. Оборудование и нормативы</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа оборудование и нормативы</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОборудованиеИНормативыРасширеннаяПодсказка" id="4601"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаОборудованиеИНормативыПереходИПредупреждение" id="2157">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа оборудование и нормативы переход и предупреждение</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа оборудование и нормативы переход и предупреждение</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаОборудованиеИНормативыПереходИПредупреждениеРасширеннаяПодсказка" id="4602"/>
+											<ChildItems>
+												<UsualGroup name="ГруппаОборудованиеНормативыОсновное" id="7292">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа оборудование нормативы основное</v8:content>
+														</v8:item>
+													</Title>
+													<Group>AlwaysHorizontal</Group>
+													<Behavior>Usual</Behavior>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаОборудованиеНормативыОсновноеРасширеннаяПодсказка" id="7293"/>
+													<ChildItems>
+														<CheckBoxField name="ОтметкаГруппаОборудованиеИНормативы" id="7289">
+															<DataPath>ОтметкаГруппаОборудованиеИНормативы</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ОтметкаГруппаОборудованиеИНормативыКонтекстноеМеню" id="7290"/>
+															<ExtendedTooltip name="ОтметкаГруппаОборудованиеИНормативыРасширеннаяПодсказка" id="7291"/>
+														</CheckBoxField>
+														<Button name="ПерейтиВПомощникЗаполненияОборудованияИНормативов" id="6565">
+															<Type>Hyperlink</Type>
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<HorizontalStretch>true</HorizontalStretch>
+															<CommandName>Form.Command.ПерейтиВПомощникЗаполненияОборудованияИНормативов</CommandName>
+															<ExtendedTooltip name="ПерейтиВПомощникЗаполненияОборудованияИНормативовРасширеннаяПодсказка" id="6566"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<LabelDecoration name="НастройкиОборудованиеИНормативыОписаниеОбщее1" id="7262">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Справочники по учету оборудования и нормативов.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НастройкиОборудованиеИНормативыОписаниеОбщее1КонтекстноеМеню" id="7263"/>
+													<ExtendedTooltip name="НастройкиОборудованиеИНормативыОписаниеОбщее1РасширеннаяПодсказка" id="7264"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПоказателиЭксплуатации" id="1613">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>2.2. Показатели эксплуатации</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа показатели эксплуатации</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>86</Width>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПоказателиЭксплуатацииРасширеннаяПодсказка" id="4615"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаПоказателиЭксплуатацииПереходИПредупреждение" id="2251">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа показатели эксплуатации переход и предупреждение</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа показатели эксплуатации переход и предупреждение</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПоказателиЭксплуатацииПереходИПредупреждениеРасширеннаяПодсказка" id="4616"/>
+											<ChildItems>
+												<UsualGroup name="ГруппаПоказателиЭксплуатацииОписание" id="2262">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа номенклатура описание</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа номенклатура описание</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>AlwaysHorizontal</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаПоказателиЭксплуатацииОписаниеРасширеннаяПодсказка" id="4618"/>
+													<ChildItems>
+														<CheckBoxField name="ОтметкаГруппаПоказателиЭксплуатации" id="7286">
+															<DataPath>ОтметкаГруппаПоказателиЭксплуатации</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ОтметкаГруппаПоказателиЭксплуатацииКонтекстноеМеню" id="7287"/>
+															<ExtendedTooltip name="ОтметкаГруппаПоказателиЭксплуатацииРасширеннаяПодсказка" id="7288"/>
+														</CheckBoxField>
+														<Button name="ПерейтиВПомощникЗаполненияПоказателейЭксплуатации" id="6567">
+															<Type>Hyperlink</Type>
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<HorizontalStretch>true</HorizontalStretch>
+															<CommandName>Form.Command.ПерейтиВПомощникЗаполненияПоказателейЭксплуатации</CommandName>
+															<ExtendedTooltip name="ПерейтиВПомощникЗаполненияПоказателейЭксплуатацииРасширеннаяПодсказка" id="6568"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<LabelDecoration name="ГруппаПоказателиЭксплуатацииКартинка" id="2265">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Справочники по учету показателей эксплуатации.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ГруппаПоказателиЭксплуатацииКартинкаКонтекстноеМеню" id="2266"/>
+													<ExtendedTooltip name="ГруппаПоказателиЭксплуатацииКартинкаРасширеннаяПодсказка" id="4620"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаГруппыДоступа" id="2133">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>4. Ограничения доступа</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа запасы и закупки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаГруппыДоступаExtendedTooltip" id="4671"/>
+							<ChildItems>
+								<UsualGroup name="ЭлементГруппыДоступа" id="2136">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент группы доступа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементГруппыДоступаExtendedTooltip" id="4672"/>
+									<ChildItems>
+										<UsualGroup name="ГруппыДоступаОписание" id="2137">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппыДоступаОписаниеExtendedTooltip" id="4673"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаГруппыДоступа" id="7277">
+													<DataPath>ОтметкаГруппыДоступа</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаГруппыДоступаКонтекстноеМеню" id="7278"/>
+													<ExtendedTooltip name="ОтметкаГруппыДоступаРасширеннаяПодсказка" id="7279"/>
+												</CheckBoxField>
+												<Button name="ОткрытьГруппыДоступа" id="7214">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.ГруппыДоступа.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьГруппыДоступаExtendedTooltip" id="7215"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппыДоступаОписание1" id="2141">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппыДоступаОписание1ExtendedTooltip" id="4676"/>
+											<ChildItems>
+												<UsualGroup name="ГруппыДоступаОписание3" id="2889">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группы доступа описание3</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группы доступа описание3</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппыДоступаОписание3ExtendedTooltip" id="4677"/>
+													<ChildItems>
+														<LabelDecoration name="ГруппыДоступаОписание2" id="2155">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<HorizontalStretch>true</HorizontalStretch>
+															<TextColor>style:ПоясняющийТекст</TextColor>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>При использовании ограничений доступа на уровне записей требуется назначить ограничения по видам доступа (организации, подразделения, группы доступа физических лиц и другие).</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ГруппыДоступаОписание2КонтекстноеМеню" id="2156"/>
+															<ExtendedTooltip name="ГруппыДоступаОписание2ExtendedTooltip" id="4678"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаВводНачальныхДанных" id="2168">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>5. Ввод начальных данных</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа запасы и закупки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаВводНачальныхДанныхРасширеннаяПодсказка" id="4690"/>
+							<ChildItems>
+								<UsualGroup name="ЭлементВводНачальныхОстатков" id="2171">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент группы доступа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент структура компании</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементВводНачальныхОстатковExtendedTooltip" id="4691"/>
+									<ChildItems>
+										<UsualGroup name="ВводНачальныхОстатковОписание" id="2172">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Организации и финансы описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВводНачальныхОстатковОписаниеExtendedTooltip" id="4692"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаВводНачальныхДанных" id="7280">
+													<DataPath>ОтметкаВводНачальныхДанных</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаВводНачальныхДанныхКонтекстноеМеню" id="7281"/>
+													<ExtendedTooltip name="ОтметкаВводНачальныхДанныхРасширеннаяПодсказка" id="7282"/>
+												</CheckBoxField>
+												<Button name="ОткрытьВводНачальныхОстатков" id="2175">
+													<Type>Hyperlink</Type>
+													<CommandName>Document.торо_ВводНачальныхДанных.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьВводНачальныхОстатковExtendedTooltip" id="4694"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ВводНачальныхОстатковОписание1" id="2176">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Элемент2 строка1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВводНачальныхОстатковОписание1ExtendedTooltip" id="4695"/>
+											<ChildItems>
+												<UsualGroup name="ВводНачальныхОстатковОписание3" id="2904">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ввод начальных остатков описание3</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ввод начальных остатков описание3</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ВводНачальныхОстатковОписание3ExtendedTooltip" id="4696"/>
+													<ChildItems>
+														<LabelDecoration name="ОписаниеВводНачальныхОстатков" id="2169">
+															<AutoMaxWidth>false</AutoMaxWidth>
+															<TextColor>style:ПоясняющийТекст</TextColor>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Ввод начальных данных по ранее выполненным ремонтам и ТО, значения фактической наработки, значения контролируемых показателей.</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ОписаниеВводНачальныхОстатковКонтекстноеМеню" id="2170"/>
+															<ExtendedTooltip name="ОписаниеВводНачальныхОстатковExtendedTooltip" id="4697"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОсновныеНастройкиОборудованияИНормативов" id="1608">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки оборудования и нормативов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки оборудования и нормативов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОсновныеНастройкиОборудованияИНормативовРасширеннаяПодсказка" id="4709"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОсновныеНастройкиОборудованияИНормативов" id="1573">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки учета оборудования и нормативов</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основные настройки оборудования и нормативов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаОсновныеНастройкиОборудованияИНормативовРасширеннаяПодсказка" id="4710"/>
+							<ChildItems>
+								<LabelDecoration name="ОсновныеНастройкиОборудованияИНормативовОписание" id="1574">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Задание параметров позволяет вести базу ремонтных нормативов и объектов ремонта с иерархией и классификаторами</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОсновныеНастройкиОборудованияИНормативовОписаниеКонтекстноеМеню" id="1575"/>
+									<ExtendedTooltip name="ОсновныеНастройкиОборудованияИНормативовОписаниеРасширеннаяПодсказка" id="4711"/>
+								</LabelDecoration>
+								<UsualGroup name="ЭлементСтруктураИерархииОР" id="6763">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементСтруктураИерархииОРРасширеннаяПодсказка" id="6764"/>
+									<ChildItems>
+										<UsualGroup name="СтруктураИерархииОРОписание1" id="6765">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СтруктураИерархииОРОписание1РасширеннаяПодсказка" id="6766"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаСтруктураИерархииОР" id="7294">
+													<DataPath>ОтметкаСтруктураИерархииОР</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаСтруктураИерархииОРКонтекстноеМеню" id="7295"/>
+													<ExtendedTooltip name="ОтметкаСтруктураИерархииОРРасширеннаяПодсказка" id="7296"/>
+												</CheckBoxField>
+												<Button name="ОткрытьСтруктураИерархииОР" id="6770">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_СтруктурыОР.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьСтруктураИерархииОРРасширеннаяПодсказка" id="6771"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="СтруктураИерархииОРОписание2" id="6772">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СтруктураИерархииОРОписание2РасширеннаяПодсказка" id="6773"/>
+											<ChildItems>
+												<LabelDecoration name="СтруктураИерархииОРОписаниеОбщее1" id="6774">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните перечень планируемых к использованию структур иерархии - списков объектов ремонта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="СтруктураИерархииОРОписаниеОбщее1КонтекстноеМеню" id="6775"/>
+													<ExtendedTooltip name="СтруктураИерархииОРОписаниеОбщее1РасширеннаяПодсказка" id="6776"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементОбъектыРемонта" id="6789">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементОбъектыРемонтаРасширеннаяПодсказка" id="6790"/>
+									<ChildItems>
+										<UsualGroup name="ОбъектыРемонтаОписание1" id="6791">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ОбъектыРемонтаОписание1РасширеннаяПодсказка" id="6792"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаОбъектыРемонта" id="7297">
+													<DataPath>ОтметкаОбъектыРемонта</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаОбъектыРемонтаКонтекстноеМеню" id="7298"/>
+													<ExtendedTooltip name="ОтметкаОбъектыРемонтаРасширеннаяПодсказка" id="7299"/>
+												</CheckBoxField>
+												<Button name="ОткрытьОбъектыРемонта" id="6796">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ОбъектыРемонта.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьОбъектыРемонтаРасширеннаяПодсказка" id="6797"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ОбъектыРемонтаОписание2" id="6798">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ОбъектыРемонтаОписание2РасширеннаяПодсказка" id="6799"/>
+											<ChildItems>
+												<LabelDecoration name="ОбъектыРемонтаОписаниеОбщее" id="6800">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните объекты ремонта, планируемые к учету в программе.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ОбъектыРемонтаОписаниеОбщееКонтекстноеМеню" id="6801"/>
+													<ExtendedTooltip name="ОбъектыРемонтаОписаниеОбщееРасширеннаяПодсказка" id="6802"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементТиповыеОР" id="6815">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементТиповыеОРРасширеннаяПодсказка" id="6816"/>
+									<ChildItems>
+										<UsualGroup name="ТиповыеОРОписание1" id="6817">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТиповыеОРОписание1РасширеннаяПодсказка" id="6818"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаТиповыеОР" id="7300">
+													<DataPath>ОтметкаТиповыеОР</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаТиповыеОРКонтекстноеМеню" id="7301"/>
+													<ExtendedTooltip name="ОтметкаТиповыеОРРасширеннаяПодсказка" id="7302"/>
+												</CheckBoxField>
+												<Button name="ОткрытьТиповыеОР" id="6822">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ТиповыеОР.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьТиповыеОРРасширеннаяПодсказка" id="6823"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ТиповыеОРОписание2" id="6824">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТиповыеОРОписание2РасширеннаяПодсказка" id="6825"/>
+											<ChildItems>
+												<LabelDecoration name="ТиповыеОРОписаниеОбщее" id="6826">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните типовые объекты ремонта – объединение объектов ремонта по типам, для упрощения последующего учета.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ТиповыеОРОписаниеОбщееКонтекстноеМеню" id="6827"/>
+													<ExtendedTooltip name="ТиповыеОРОписаниеОбщееРасширеннаяПодсказка" id="6828"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементСпискиОбъектовРегламентныхМероприятий" id="6737">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементСпискиОбъектовРегламентныхМероприятийРасширеннаяПодсказка" id="6738"/>
+									<ChildItems>
+										<UsualGroup name="СпискиОбъектовРегламентныхМероприятийОписание1" id="6739">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СпискиОбъектовРегламентныхМероприятийОписание1РасширеннаяПодсказка" id="6740"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаСпискиОбъектовРегламентныхМероприятий" id="7303">
+													<DataPath>ОтметкаСпискиОбъектовРегламентныхМероприятий</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаСпискиОбъектовРегламентныхМероприятийКонтекстноеМеню" id="7304"/>
+													<ExtendedTooltip name="ОтметкаСпискиОбъектовРегламентныхМероприятийРасширеннаяПодсказка" id="7305"/>
+												</CheckBoxField>
+												<Button name="ОткрытьСпискиОбъектовРегламентныхМероприятий" id="6744">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_МаршрутыОбходов.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьСпискиОбъектовРегламентныхМероприятийРасширеннаяПодсказка" id="6745"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="СпискиОбъектовРегламентныхМероприятийОписание2" id="6746">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СпискиОбъектовРегламентныхМероприятийОписание2РасширеннаяПодсказка" id="6747"/>
+											<ChildItems>
+												<LabelDecoration name="СпискиОбъектовРегламентныхМероприятийОписаниеОбщее1" id="6748">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните списки объектов ремонта, для планирования регламентных мероприятий.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="СпискиОбъектовРегламентныхМероприятийОписаниеОбщее1КонтекстноеМеню" id="6749"/>
+													<ExtendedTooltip name="СпискиОбъектовРегламентныхМероприятийОписаниеОбщее1РасширеннаяПодсказка" id="6750"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементТехнологическиеОперации" id="6659">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементТехнологическиеОперацииРасширеннаяПодсказка" id="6660"/>
+									<ChildItems>
+										<UsualGroup name="ТехнологическиеОперацииОписание1" id="6661">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТехнологическиеОперацииОписание1РасширеннаяПодсказка" id="6662"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаТехнологическиеОперации" id="7306">
+													<DataPath>ОтметкаТехнологическиеОперации</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаТехнологическиеОперацииКонтекстноеМеню" id="7307"/>
+													<ExtendedTooltip name="ОтметкаТехнологическиеОперацииРасширеннаяПодсказка" id="7308"/>
+												</CheckBoxField>
+												<Button name="ОткрытьТехнологическиеОперации" id="6666">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ТехнологическиеОперации.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьТехнологическиеОперацииРасширеннаяПодсказка" id="6667"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ТехнологическиеОперацииОписание2" id="6668">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТехнологическиеОперацииОписание2РасширеннаяПодсказка" id="6669"/>
+											<ChildItems>
+												<LabelDecoration name="ТехнологическиеОперацииОписаниеОбщее1" id="6670">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните технологические операции, используемые при выполнении ТО и ремонтов.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ТехнологическиеОперацииОписаниеОбщее1КонтекстноеМеню" id="6671"/>
+													<ExtendedTooltip name="ТехнологическиеОперацииОписаниеОбщее1РасширеннаяПодсказка" id="6672"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементТехнологическиеКарты" id="6685">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементТехнологическиеКартыРасширеннаяПодсказка" id="6686"/>
+									<ChildItems>
+										<UsualGroup name="ТехнологическиеКартыОписание1" id="6687">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТехнологическиеКартыОписание1РасширеннаяПодсказка" id="6688"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаТехнологическиеКарты" id="7309">
+													<DataPath>ОтметкаТехнологическиеКарты</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаТехнологическиеКартыКонтекстноеМеню" id="7310"/>
+													<ExtendedTooltip name="ОтметкаТехнологическиеКартыРасширеннаяПодсказка" id="7311"/>
+												</CheckBoxField>
+												<Button name="ОткрытьТехнологическиеКарты" id="6692">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ИдентификаторыТехКарт.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьТехнологическиеКартыРасширеннаяПодсказка" id="6693"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ТехнологическиеКартыОписание2" id="6694">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТехнологическиеКартыОписание2РасширеннаяПодсказка" id="6695"/>
+											<ChildItems>
+												<LabelDecoration name="ТехнологическиеКартыОписаниеОбщее1" id="6696">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните технологические карты ремонтов, используемые при выполнении ТО и ремонтов.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ТехнологическиеКартыОписаниеОбщее1КонтекстноеМеню" id="6697"/>
+													<ExtendedTooltip name="ТехнологическиеКартыОписаниеОбщее1РасширеннаяПодсказка" id="6698"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементНаправления" id="81">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементНаправленияРасширеннаяПодсказка" id="4712"/>
+									<ChildItems>
+										<UsualGroup name="НаправленияОписание1" id="609">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НаправленияОписание1РасширеннаяПодсказка" id="4713"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаНаправления" id="7312">
+													<DataPath>ОтметкаНаправления</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаНаправленияКонтекстноеМеню" id="7313"/>
+													<ExtendedTooltip name="ОтметкаНаправленияРасширеннаяПодсказка" id="7314"/>
+												</CheckBoxField>
+												<Button name="ОткрытьНаправленияОР" id="6573">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_НаправленияОбъектовРемонтныхРабот.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьНаправленияОРРасширеннаяПодсказка" id="6574"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="НаправленияОписание2" id="610">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="НаправленияОписание2РасширеннаяПодсказка" id="4716"/>
+											<ChildItems>
+												<LabelDecoration name="НаправленияОписаниеОбщее" id="1428">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые направления объектов ремонта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НаправленияОписаниеОбщееКонтекстноеМеню" id="1429"/>
+													<ExtendedTooltip name="НаправленияОписаниеОбщееРасширеннаяПодсказка" id="4717"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементВидыРемонтов" id="6607">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент измеряемые показатели</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементВидыРемонтовРасширеннаяПодсказка" id="6608"/>
+									<ChildItems>
+										<UsualGroup name="ВидыРемонтовОписание2" id="6609">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыРемонтовОписание2РасширеннаяПодсказка" id="6610"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаВидыРемонтов" id="7315">
+													<DataPath>ОтметкаВидыРемонтов</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаВидыРемонтовКонтекстноеМеню" id="7316"/>
+													<ExtendedTooltip name="ОтметкаВидыРемонтовРасширеннаяПодсказка" id="7317"/>
+												</CheckBoxField>
+												<Button name="ОткрытьВидыРемонтов" id="7160">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ВидыРемонтов.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьВидыРемонтовРасширеннаяПодсказка" id="7161"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ВидыРемонтовОписание3" id="6616">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыРемонтовОписание3РасширеннаяПодсказка" id="6617"/>
+											<ChildItems>
+												<LabelDecoration name="ВидыРемонтовОписаниеОбщее1" id="6618">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые виды ремонтов и ТО.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ВидыРемонтовОписаниеОбщее1КонтекстноеМеню" id="6619"/>
+													<ExtendedTooltip name="ВидыРемонтовОписаниеОбщее1РасширеннаяПодсказка" id="6620"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементСпособыПланированияРемонтныхРабот" id="6711">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементСпособыПланированияРемонтныхРаботРасширеннаяПодсказка" id="6712"/>
+									<ChildItems>
+										<UsualGroup name="СпособыПланированияРемонтныхРаботОписание1" id="6713">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СпособыПланированияРемонтныхРаботОписание1РасширеннаяПодсказка" id="6714"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаСпособыПланированияРемонтныхРабот" id="7318">
+													<DataPath>ОтметкаСпособыПланированияРемонтныхРабот</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаСпособыПланированияРемонтныхРаботКонтекстноеМеню" id="7319"/>
+													<ExtendedTooltip name="ОтметкаСпособыПланированияРемонтныхРаботРасширеннаяПодсказка" id="7320"/>
+												</CheckBoxField>
+												<Button name="ОткрытьСпособыПланированияРемонтныхРабот" id="6718">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_СпособыПланированияРемонтныхРабот.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьСпособыПланированияРемонтныхРаботРасширеннаяПодсказка" id="6719"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="СпособыПланированияРемонтныхРаботОписание2" id="6720">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СпособыПланированияРемонтныхРаботОписание2РасширеннаяПодсказка" id="6721"/>
+											<ChildItems>
+												<LabelDecoration name="СпособыПланированияРемонтныхРаботОписаниеОбщее1" id="6722">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые при планировании способы планирования ремонтных работ.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="СпособыПланированияРемонтныхРаботОписаниеОбщее1КонтекстноеМеню" id="6723"/>
+													<ExtendedTooltip name="СпособыПланированияРемонтныхРаботОписаниеОбщее1РасширеннаяПодсказка" id="6724"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОсновныеНастройкиПоказателейЭксплуатации" id="6841">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки оборудования и нормативов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основные настройки оборудования и нормативов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОсновныеНастройкиПоказателейЭксплуатацииРасширеннаяПодсказка" id="6842"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОсновныеНастройкиПоказателейЭксплуатации" id="6843">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки учета показателей эксплуатации</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основные настройки оборудования и нормативов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>NormalSeparation</Representation>
+							<ExtendedTooltip name="ГруппаОсновныеНастройкиПоказателейЭксплуатацииРасширеннаяПодсказка" id="6844"/>
+							<ChildItems>
+								<LabelDecoration name="ОсновныеНастройкиПоказателейЭксплуатации" id="6845">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Задание параметров позволяет регистрировать сведения о состоянии объектов ремонта, его показателях, наработке и наличии дефектов</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОсновныеНастройкиПоказателейЭксплуатацииКонтекстноеМеню" id="6846"/>
+									<ExtendedTooltip name="ОсновныеНастройкиПоказателейЭксплуатацииРасширеннаяПодсказка" id="6847"/>
+								</LabelDecoration>
+								<UsualGroup name="ЭлементИзмеряемыеПоказатели" id="7162">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент измеряемые показатели</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементИзмеряемыеПоказателиРасширеннаяПодсказка" id="7163"/>
+									<ChildItems>
+										<UsualGroup name="ИзмеряемыеПоказателиОписание1" id="7164">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ИзмеряемыеПоказателиОписание1РасширеннаяПодсказка" id="7165"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаИзмеряемыеПоказатели" id="7321">
+													<DataPath>ОтметкаИзмеряемыеПоказатели</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаИзмеряемыеПоказателиКонтекстноеМеню" id="7322"/>
+													<ExtendedTooltip name="ОтметкаИзмеряемыеПоказателиРасширеннаяПодсказка" id="7323"/>
+												</CheckBoxField>
+												<Button name="ОткрытьИзмеряемыеПоказателиОР" id="7169">
+													<Type>Hyperlink</Type>
+													<CommandName>ChartOfCharacteristicTypes.торо_ИзмеряемыеПоказателиОбъектовРемонта.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьИзмеряемыеПоказателиОРРасширеннаяПодсказка" id="7170"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ИзмеряемыеПоказателиОписание2" id="7171">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ИзмеряемыеПоказателиОписание2РасширеннаяПодсказка" id="7172"/>
+											<ChildItems>
+												<LabelDecoration name="ИзмеряемыеПоказателиОписаниеОбщее" id="7173">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните измеряемые показатели, которые необходимо контролировать.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ИзмеряемыеПоказателиОписаниеОбщееКонтекстноеМеню" id="7174"/>
+													<ExtendedTooltip name="ИзмеряемыеПоказателиОписаниеОбщееРасширеннаяПодсказка" id="7175"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементПараметрыНаработки" id="7188">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент измеряемые показатели</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементПараметрыНаработкиРасширеннаяПодсказка" id="7189"/>
+									<ChildItems>
+										<UsualGroup name="ПараметрыНаработкиОписание3" id="7190">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПараметрыНаработкиОписание3РасширеннаяПодсказка" id="7191"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаПараметрыНаработки" id="7324">
+													<DataPath>ОтметкаПараметрыНаработки</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаПараметрыНаработкиКонтекстноеМеню" id="7325"/>
+													<ExtendedTooltip name="ОтметкаПараметрыНаработкиРасширеннаяПодсказка" id="7326"/>
+												</CheckBoxField>
+												<Button name="ОткрытьПараметрыНаработки" id="7195">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.ПараметрыВыработкиОС.StandardCommand.OpenList</CommandName>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Параметры наработки</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ОткрытьПараметрыНаработкиРасширеннаяПодсказка" id="7196"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ПараметрыНаработкиОписание4" id="7197">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПараметрыНаработкиОписание4РасширеннаяПодсказка" id="7198"/>
+											<ChildItems>
+												<LabelDecoration name="ПараметрыНаработкиОписаниеОбщее" id="7199">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните параметры наработки, которые используются при планировании по наработке. </v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПараметрыНаработкиОписаниеОбщееКонтекстноеМеню" id="7200"/>
+													<ExtendedTooltip name="ПараметрыНаработкиОписаниеОбщееРасширеннаяПодсказка" id="7201"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементВидыЭксплуатации" id="6978">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент измеряемые показатели</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементВидыЭксплуатацииРасширеннаяПодсказка" id="6979"/>
+									<ChildItems>
+										<UsualGroup name="ВидыЭксплуатацииОписание1" id="6980">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыЭксплуатацииОписание1РасширеннаяПодсказка" id="6981"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаВидыЭксплуатации" id="7327">
+													<DataPath>ОтметкаВидыЭксплуатации</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаВидыЭксплуатацииКонтекстноеМеню" id="7328"/>
+													<ExtendedTooltip name="ОтметкаВидыЭксплуатацииРасширеннаяПодсказка" id="7329"/>
+												</CheckBoxField>
+												<Button name="ОткрытьВидыЭксплуатации" id="6985">
+													<Type>Hyperlink</Type>
+													<CommandName>Form.Command.ОткрытьВидыЭксплуатации</CommandName>
+													<ExtendedTooltip name="ОткрытьВидыЭксплуатацииРасширеннаяПодсказка" id="6986"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ВидыЭксплуатацииОписание2" id="6987">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыЭксплуатацииОписание2РасширеннаяПодсказка" id="6988"/>
+											<ChildItems>
+												<LabelDecoration name="ВидыЭксплуатацииОписаниеОбщее1" id="6989">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые виды эксплуатации – состояния объектов ремонта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ВидыЭксплуатацииОписаниеОбщее1КонтекстноеМеню" id="6990"/>
+													<ExtendedTooltip name="ВидыЭксплуатацииОписаниеОбщее1РасширеннаяПодсказка" id="6991"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементВидыДефектов" id="6874">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементВидыДефектовРасширеннаяПодсказка" id="6875"/>
+									<ChildItems>
+										<UsualGroup name="ВидыДефектовОписание1" id="6876">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыДефектовОписание1РасширеннаяПодсказка" id="6877"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаВидыДефектов" id="7330">
+													<DataPath>ОтметкаВидыДефектов</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаВидыДефектовКонтекстноеМеню" id="7331"/>
+													<ExtendedTooltip name="ОтметкаВидыДефектовРасширеннаяПодсказка" id="7332"/>
+												</CheckBoxField>
+												<Button name="ОткрытьВидыДефектов" id="6881">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ВидыДефектов.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьВидыДефектовРасширеннаяПодсказка" id="6882"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ВидыДефектовОписание2" id="6883">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВидыДефектовОписание2РасширеннаяПодсказка" id="6884"/>
+											<ChildItems>
+												<LabelDecoration name="ВидыДефектовОписаниеОбщее1" id="6885">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые виды дефектов, указываемые при регистрации выявленного дефекта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ВидыДефектовОписаниеОбщее1КонтекстноеМеню" id="6886"/>
+													<ExtendedTooltip name="ВидыДефектовОписаниеОбщее1РасширеннаяПодсказка" id="6887"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементПричиныДефектов" id="6900">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементПричиныДефектовРасширеннаяПодсказка" id="6901"/>
+									<ChildItems>
+										<UsualGroup name="ПричиныДефектовОписание1" id="6902">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПричиныДефектовОписание1РасширеннаяПодсказка" id="6903"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаПричиныДефектов" id="7333">
+													<DataPath>ОтметкаПричиныДефектов</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаПричиныДефектовКонтекстноеМеню" id="7334"/>
+													<ExtendedTooltip name="ОтметкаПричиныДефектовРасширеннаяПодсказка" id="7335"/>
+												</CheckBoxField>
+												<Button name="ОткрытьПричиныДефектов" id="6907">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ПричиныДефектов.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьПричиныДефектовРасширеннаяПодсказка" id="6908"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ПричиныДефектовОписание2" id="6909">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПричиныДефектовОписание2РасширеннаяПодсказка" id="6910"/>
+											<ChildItems>
+												<LabelDecoration name="ПричиныДефектовОписаниеОбщее1" id="6911">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните используемые причины дефектов, указываемые при регистрации выявленного дефекта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПричиныДефектовОписаниеОбщее1КонтекстноеМеню" id="6912"/>
+													<ExtendedTooltip name="ПричиныДефектовОписаниеОбщее1РасширеннаяПодсказка" id="6913"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементКритичностьДефектов" id="6926">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементКритичностьДефектовРасширеннаяПодсказка" id="6927"/>
+									<ChildItems>
+										<UsualGroup name="КритичностьДефектовОписание1" id="6928">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="КритичностьДефектовОписание1РасширеннаяПодсказка" id="6929"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаКритичностьДефектов" id="7336">
+													<DataPath>ОтметкаКритичностьДефектов</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаКритичностьДефектовКонтекстноеМеню" id="7337"/>
+													<ExtendedTooltip name="ОтметкаКритичностьДефектовРасширеннаяПодсказка" id="7338"/>
+												</CheckBoxField>
+												<Button name="ОткрытьКритичностьДефектов" id="6933">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_КритичностьДефекта.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьКритичностьДефектовРасширеннаяПодсказка" id="6934"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="КритичностьДефектовОписание2" id="6935">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="КритичностьДефектовОписание2РасширеннаяПодсказка" id="6936"/>
+											<ChildItems>
+												<LabelDecoration name="КритичностьДефектовОписаниеОбщее1" id="6937">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните критичность дефекта, которую указывают при регистрации выявленного дефекта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="КритичностьДефектовОписаниеОбщее1КонтекстноеМеню" id="6938"/>
+													<ExtendedTooltip name="КритичностьДефектовОписаниеОбщее1РасширеннаяПодсказка" id="6939"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементУсловияВыявленияДефектов" id="6848">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент направления</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа распорядки дня</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементУсловияВыявленияДефектовРасширеннаяПодсказка" id="6849"/>
+									<ChildItems>
+										<UsualGroup name="УсловияВыявленияДефектовОписание1" id="6850">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="УсловияВыявленияДефектовОписание1РасширеннаяПодсказка" id="6851"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаУсловияВыявленияДефектов" id="7339">
+													<DataPath>ОтметкаУсловияВыявленияДефектов</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаУсловияВыявленияДефектовКонтекстноеМеню" id="7340"/>
+													<ExtendedTooltip name="ОтметкаУсловияВыявленияДефектовРасширеннаяПодсказка" id="7341"/>
+												</CheckBoxField>
+												<Button name="ОткрытьУсловияВыявленияДефеков" id="6855">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_УсловияВыявленияДефекта.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьУсловияВыявленияДефековРасширеннаяПодсказка" id="6856"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="УсловияВыявленияДефектовОписание2" id="6857">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направления описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="УсловияВыявленияДефектовОписание2РасширеннаяПодсказка" id="6858"/>
+											<ChildItems>
+												<LabelDecoration name="УсловияВыявленияДефековОписаниеОбщее1" id="6859">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните условия выявления дефекта, которые указывают при регистрации выявленного дефекта.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="УсловияВыявленияДефековОписаниеОбщее1КонтекстноеМеню" id="6860"/>
+													<ExtendedTooltip name="УсловияВыявленияДефековОписаниеОбщее1РасширеннаяПодсказка" id="6861"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ЭлементТиповыеДефектыОборудования" id="6952">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Элемент измеряемые показатели</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настроек причины отмены заказов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ЭлементТиповыеДефектыОборудованияРасширеннаяПодсказка" id="6953"/>
+									<ChildItems>
+										<UsualGroup name="ТиповыеДефектыОборудованияОписание1" id="6954">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание1</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТиповыеДефектыОборудованияОписание1РасширеннаяПодсказка" id="6955"/>
+											<ChildItems>
+												<CheckBoxField name="ОтметкаТиповыеДефектыОборудования" id="7342">
+													<DataPath>ОтметкаТиповыеДефектыОборудования</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ОтметкаТиповыеДефектыОборудованияКонтекстноеМеню" id="7343"/>
+													<ExtendedTooltip name="ОтметкаТиповыеДефектыОборудованияРасширеннаяПодсказка" id="7344"/>
+												</CheckBoxField>
+												<Button name="ОткрытьТиповыеДефектыОборудования" id="6959">
+													<Type>Hyperlink</Type>
+													<CommandName>Catalog.торо_ТиповыеДефектыОборудования.StandardCommand.OpenList</CommandName>
+													<ExtendedTooltip name="ОткрытьТиповыеДефектыОборудованияРасширеннаяПодсказка" id="6960"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ТиповыеДефектыОборудованияОписание2" id="6961">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Измеряемые показатели описание2</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ТиповыеДефектыОборудованияОписание2РасширеннаяПодсказка" id="6962"/>
+											<ChildItems>
+												<LabelDecoration name="ТиповыеДефектыОборудованияОписаниеОбщее1" id="6963">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HorizontalStretch>true</HorizontalStretch>
+													<TextColor>style:ПоясняющийТекст</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполните типовые дефекты оборудования, часто повторяющиеся дефекты.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ТиповыеДефектыОборудованияОписаниеОбщее1КонтекстноеМеню" id="6964"/>
+													<ExtendedTooltip name="ТиповыеДефектыОборудованияОписаниеОбщее1РасширеннаяПодсказка" id="6965"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ПредустановленныеОписания" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предустановленные описания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="СтатусГруппаУправлениеПерсоналом" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус группа управление персоналом</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаНастройкиПользователейИПрав" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка настройки пользователей и прав</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаГрафикиРаботы" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка графики работы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаОрганизации" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка организации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаСтруктураПредприятия" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка структура предприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаНаправления" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка направления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаИзмеряемыеПоказатели" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка измеряемые показатели</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаПараметрыНаработки" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка параметры наработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаВидыРемонтов" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка виды ремонтов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаТехнологическиеОперации" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка технологические операции</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаТехнологическиеКарты" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка технологические карты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаСпособыПланированияРемонтныхРабот" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка способы планирования ремонтных работ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаСпискиОбъектовРегламентныхМероприятий" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка списки объектов регламентных мероприятий</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаСтруктураИерархииОР" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка структура иерархии ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаОбъектыРемонта" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка объекты ремонта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаТиповыеОР" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка типовые ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаУсловияВыявленияДефектов" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка условия выявления дефектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаВидыДефектов" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка виды дефектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаПричиныДефектов" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка причины дефектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаКритичностьДефектов" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка критичность дефектов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаТиповыеДефектыОборудования" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка типовые дефекты оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаВидыЭксплуатации" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка виды эксплуатации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаГруппаОборудованиеИНормативы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка группа оборудование и нормативы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаГруппаПоказателиЭксплуатации" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка группа показатели эксплуатации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаГруппыДоступа" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка группы доступа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаВводНачальныхДанных" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка ввод начальных данных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтметкаНастройкаПараметровПодсистемыТОиР" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отметка настройка параметров подсистемы т ои Р</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СнятьВсеОтметки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все отметки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять все отметки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СнятьВсеОтметки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПерейтиНаГлавнуюСтраницу" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;&lt; Вернуться к списку помощников</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти на главную страницу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерейтиНаГлавнуюСтраницу</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьГрафикиРаботы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Графики работы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть графики работы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьГрафикиРаботы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьНастройкиПользователейИПрав" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки пользователей и прав</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть настройки пользователей и прав</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьНастройкиПользователейИПрав</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПерейтиВПомощникЗаполненияОборудованияИНормативов" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в помощник заполнения оборудования и нормативов &gt;&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в помощник заполнения оборудования и нормативов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерейтиВПомощникЗаполненияОборудованияИНормативов</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПерейтиВПомощникЗаполненияПоказателейЭксплуатации" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в помощник заполнения показателей эксплуатации &gt;&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти в помощник заполнения оборудования и нормативов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПерейтиВПомощникЗаполненияПоказателейЭксплуатации</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьВидыЭксплуатации" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды эксплуатации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть виды эксплуатации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьВидыЭксплуатации</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

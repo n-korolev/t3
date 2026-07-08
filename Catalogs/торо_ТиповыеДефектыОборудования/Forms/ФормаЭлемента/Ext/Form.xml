@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Родитель" id="13">
+			<DataPath>Объект.Parent</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="РодительКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<UsualGroup name="КодИНаименование" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Код и наименование</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Код и наименование</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КодИНаименованиеРасширеннаяПодсказка" id="39"/>
+			<ChildItems>
+				<InputField name="Наименование" id="7">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="Код" id="4">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ссылка" id="1">
+			<DataPath>Объект.Ref</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СсылкаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Владелец" id="10">
+			<DataPath>Объект.Owner</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ВидДефекта" id="16">
+			<DataPath>Объект.ВидДефекта</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидДефектаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ВидДефектаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="КритичностьДефекта" id="22">
+			<DataPath>Объект.КритичностьДефекта</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КритичностьДефектаКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КритичностьДефектаРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="ПоследствиеДефекта" id="55">
+			<DataPath>Объект.ПоследствиеДефекта</DataPath>
+			<ContextMenu name="ПоследствиеДефектаКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="ПоследствиеДефектаРасширеннаяПодсказка" id="57"/>
+		</InputField>
+		<InputField name="НаправлениеНаУстранение" id="58">
+			<DataPath>Объект.НаправлениеНаУстранение</DataPath>
+			<ContextMenu name="НаправлениеНаУстранениеКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="НаправлениеНаУстранениеРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="ТехнологическаяКарта" id="61">
+			<DataPath>Объект.ТехнологическаяКарта</DataPath>
+			<TextEdit>false</TextEdit>
+			<ChoiceParameters>
+				<app:item name="Отбор.Статус">
+					<app:value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation/>
+						<Value xsi:type="xr:DesignTimeRef">Enum.торо_СтатусыНормативныхРемонтовИТехКарт.EnumValue.Действует</Value>
+					</app:value>
+				</app:item>
+			</ChoiceParameters>
+			<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+			<ContextMenu name="ТехнологическаяКартаКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ТехнологическаяКартаРасширеннаяПодсказка" id="63"/>
+		</InputField>
+		<Pages name="Страницы" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="41"/>
+			<Events>
+				<Event name="OnCurrentPageChange">СтраницыПриСменеСтраницы</Event>
+			</Events>
+			<ChildItems>
+				<Page name="СтарницаОписаниеДефекта" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание дефекта</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Старница описание дефекта</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтарницаОписаниеДефектаРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<InputField name="ОписаниеДефекта" id="25">
+							<DataPath>Объект.ОписаниеДефекта</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="ОписаниеДефектаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ОписаниеДефектаРасширеннаяПодсказка" id="27"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПричиныДефектов" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Непосредственные причины дефекта</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница причины дефектов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаПричиныДефектовРасширеннаяПодсказка" id="45"/>
+					<ChildItems>
+						<Table name="ПричиныВозникновенияДефекта" id="28">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ПричиныВозникновенияДефекта</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПричиныВозникновенияДефектаКонтекстноеМеню" id="29"/>
+							<AutoCommandBar name="ПричиныВозникновенияДефектаКоманднаяПанель" id="30"/>
+							<ExtendedTooltip name="ПричиныВозникновенияДефектаРасширеннаяПодсказка" id="31"/>
+							<SearchStringAddition name="ПричиныВозникновенияДефектаСтрокаПоиска" id="46">
+								<AdditionSource>
+									<Item>ПричиныВозникновенияДефекта</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПричиныВозникновенияДефектаСтрокаПоискаКонтекстноеМеню" id="47"/>
+								<ExtendedTooltip name="ПричиныВозникновенияДефектаСтрокаПоискаРасширеннаяПодсказка" id="48"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПричиныВозникновенияДефектаСостояниеПросмотра" id="49">
+								<AdditionSource>
+									<Item>ПричиныВозникновенияДефекта</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПричиныВозникновенияДефектаСостояниеПросмотраКонтекстноеМеню" id="50"/>
+								<ExtendedTooltip name="ПричиныВозникновенияДефектаСостояниеПросмотраРасширеннаяПодсказка" id="51"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПричиныВозникновенияДефектаУправлениеПоиском" id="52">
+								<AdditionSource>
+									<Item>ПричиныВозникновенияДефекта</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПричиныВозникновенияДефектаУправлениеПоискомКонтекстноеМеню" id="53"/>
+								<ExtendedTooltip name="ПричиныВозникновенияДефектаУправлениеПоискомРасширеннаяПодсказка" id="54"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПричиныВозникновенияДефектаНомерСтроки" id="32">
+									<DataPath>Объект.ПричиныВозникновенияДефекта.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПричиныВозникновенияДефектаНомерСтрокиКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ПричиныВозникновенияДефектаНомерСтрокиРасширеннаяПодсказка" id="34"/>
+								</LabelField>
+								<InputField name="ПричиныВозникновенияДефектаПричина" id="35">
+									<DataPath>Объект.ПричиныВозникновенияДефекта.Причина</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ПричиныВозникновенияДефектаПричинаКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="ПричиныВозникновенияДефектаПричинаРасширеннаяПодсказка" id="37"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительныеРеквизиты" id="64">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительные реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="65"/>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="19">
+			<DataPath>Объект.Комментарий</DataPath>
+			<TitleLocation>Left</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<AutoMaxHeight>false</AutoMaxHeight>
+			<MaxHeight>5</MaxHeight>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="21"/>
+			<Events>
+				<Event name="StartChoice">КомментарийНачалоВыбора</Event>
+			</Events>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_ТиповыеДефектыОборудования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

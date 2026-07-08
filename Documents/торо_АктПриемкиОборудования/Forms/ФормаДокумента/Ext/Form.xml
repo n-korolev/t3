@@ -1,0 +1,1037 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<AutoTime>DontUse</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Popup name="ПодменюСоздатьНаОсновании" id="342">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Representation>Text</Representation>
+				<ExtendedTooltip name="ПодменюСоздатьНаОснованииРасширеннаяПодсказка" id="343"/>
+			</Popup>
+			<ButtonGroup name="ФормаГлобальныеКоманды" id="344">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма глобальные команды</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма глобальные команды</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+				<ExtendedTooltip name="ФормаГлобальныеКомандыРасширеннаяПодсказка" id="345"/>
+			</ButtonGroup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="НомерДата" id="80">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер / Дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="НомерДатаРасширеннаяПодсказка" id="81"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ОрганизацияПодразделение" id="78">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация / Подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация подразделение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОрганизацияПодразделениеРасширеннаяПодсказка" id="79"/>
+			<ChildItems>
+				<InputField name="Организация" id="7">
+					<DataPath>Объект.Организация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="Подразделение" id="10">
+					<DataPath>Объект.Подразделение</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСтатусСогласования" id="304">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа статус согласования</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа статус согласования</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСтатусСогласованияРасширеннаяПодсказка" id="305"/>
+		</UsualGroup>
+		<Pages name="Страницы" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="20"/>
+			<ChildItems>
+				<Page name="ГруппаРемонтыОборудования" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонты оборудования</v8:content>
+						</v8:item>
+					</Title>
+					<Group>AlwaysHorizontal</Group>
+					<TitleDataPath>Объект.РемонтыОборудования.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаРемонтыОборудованияРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<Table name="РемонтыОборудования" id="50">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.РемонтыОборудования</DataPath>
+							<CommandSet>
+								<ExcludedCommand>Add</ExcludedCommand>
+								<ExcludedCommand>CancelSearch</ExcludedCommand>
+								<ExcludedCommand>Change</ExcludedCommand>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>Find</ExcludedCommand>
+								<ExcludedCommand>SelectAll</ExcludedCommand>
+							</CommandSet>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РемонтыОборудованияКонтекстноеМеню" id="51"/>
+							<AutoCommandBar name="РемонтыОборудованияКоманднаяПанель" id="52">
+								<ChildItems>
+									<Button name="РемонтыОборудованияПодборРемонтов" id="115">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборРемонтов</CommandName>
+										<ExtendedTooltip name="РемонтыОборудованияПодборРемонтовРасширеннаяПодсказка" id="116"/>
+									</Button>
+									<Button name="РемонтыОборудованияУдалить" id="207">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>Form.Item.РемонтыОборудования.StandardCommand.Delete</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="РемонтыОборудованияУдалитьРасширеннаяПодсказка" id="208"/>
+									</Button>
+									<ButtonGroup name="РемонтыОборудованияГруппаКнопкиПереместить" id="221">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Ремонты оборудования группа кнопки переместить</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Ремонты оборудования группа кнопки переместить</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="РемонтыОборудованияГруппаКнопкиПереместитьРасширеннаяПодсказка" id="222"/>
+										<ChildItems>
+											<Button name="РемонтыОборудованияПереместитьВверх" id="209">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.РемонтыОборудования.StandardCommand.MoveUp</CommandName>
+												<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="РемонтыОборудованияПереместитьВверхРасширеннаяПодсказка" id="210"/>
+											</Button>
+											<Button name="РемонтыОборудованияПереместитьВниз" id="211">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.РемонтыОборудования.StandardCommand.MoveDown</CommandName>
+												<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="РемонтыОборудованияПереместитьВнизРасширеннаяПодсказка" id="212"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="РемонтыОборудованияГруппаКнопкиСортировать" id="223">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Ремонты оборудования группа кнопки сортировать</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Ремонты оборудования группа кнопки сортировать</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="РемонтыОборудованияГруппаКнопкиСортироватьРасширеннаяПодсказка" id="224"/>
+										<ChildItems>
+											<Button name="РемонтыОборудованияСортироватьСписокПоВозрастанию" id="213">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.РемонтыОборудования.StandardCommand.SortListAsc</CommandName>
+												<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="РемонтыОборудованияСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="214"/>
+											</Button>
+											<Button name="РемонтыОборудованияСортироватьСписокПоУбыванию" id="215">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.РемонтыОборудования.StandardCommand.SortListDesc</CommandName>
+												<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="РемонтыОборудованияСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="216"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<Button name="РемонтыОборудованияВывестиСписок" id="217">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.РемонтыОборудования.StandardCommand.OutputList</CommandName>
+										<ExtendedTooltip name="РемонтыОборудованияВывестиСписокРасширеннаяПодсказка" id="218"/>
+									</Button>
+									<Button name="РемонтыОборудованияОбновитьВсеЗакрываемыеАкты" id="219">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьВсеЗакрываемыеАкты</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="РемонтыОборудованияОбновитьВсеЗакрываемыеАктыРасширеннаяПодсказка" id="220"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РемонтыОборудованияРасширеннаяПодсказка" id="53"/>
+							<SearchStringAddition name="РемонтыОборудованияСтрокаПоиска" id="54">
+								<AdditionSource>
+									<Item>РемонтыОборудования</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РемонтыОборудованияСтрокаПоискаКонтекстноеМеню" id="57"/>
+								<ExtendedTooltip name="РемонтыОборудованияСтрокаПоискаРасширеннаяПодсказка" id="58"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РемонтыОборудованияСостояниеПросмотра" id="59">
+								<AdditionSource>
+									<Item>РемонтыОборудования</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РемонтыОборудованияСостояниеПросмотраКонтекстноеМеню" id="62"/>
+								<ExtendedTooltip name="РемонтыОборудованияСостояниеПросмотраРасширеннаяПодсказка" id="63"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РемонтыОборудованияУправлениеПоиском" id="64">
+								<AdditionSource>
+									<Item>РемонтыОборудования</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РемонтыОборудованияУправлениеПоискомКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="РемонтыОборудованияУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">РемонтыОборудованияВыбор</Event>
+								<Event name="BeforeAddRow">РемонтыОборудованияПередНачаломДобавления</Event>
+								<Event name="BeforeDeleteRow">РемонтыОборудованияПередУдалением</Event>
+								<Event name="OnActivateRow">РемонтыОборудованияПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="РемонтыОборудованияНомерСтроки" id="69">
+									<DataPath>Объект.РемонтыОборудования.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РемонтыОборудованияНомерСтрокиКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="РемонтыОборудованияНомерСтрокиРасширеннаяПодсказка" id="71"/>
+								</LabelField>
+								<InputField name="РемонтыОборудованияДокументИсточник" id="120">
+									<DataPath>Объект.РемонтыОборудования.ДокументИсточник</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ-основание</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ClearButton>false</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>true</OpenButton>
+									<CreateButton>false</CreateButton>
+									<TextEdit>false</TextEdit>
+									<ContextMenu name="РемонтыОборудованияДокументИсточникКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="РемонтыОборудованияДокументИсточникРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<ColumnGroup name="РемонтыОборудованияГруппаОбъектИВидРемонта" id="123">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Объект и вид ремонта</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Объект и вид ремонта</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="РемонтыОборудованияГруппаОбъектИВидРемонтаРасширеннаяПодсказка" id="124"/>
+									<ChildItems>
+										<InputField name="РемонтыОборудованияОбъектРемонта" id="72">
+											<DataPath>Объект.РемонтыОборудования.ОбъектРемонта</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="РемонтыОборудованияОбъектРемонтаКонтекстноеМеню" id="73"/>
+											<ExtendedTooltip name="РемонтыОборудованияОбъектРемонтаРасширеннаяПодсказка" id="74"/>
+										</InputField>
+										<InputField name="РемонтыОборудованияВидРемонтныхРабот" id="75">
+											<DataPath>Объект.РемонтыОборудования.ВидРемонтныхРабот</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="РемонтыОборудованияВидРемонтныхРаботКонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="РемонтыОборудованияВидРемонтныхРаботРасширеннаяПодсказка" id="77"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="РемонтыОборудованияГруппаДатыНачалаИОкончания" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Даты начала и окончания из документа основания</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Даты начала и окончания из документа основания</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="РемонтыОборудованияГруппаДатыНачалаИОкончанияРасширеннаяПодсказка" id="126"/>
+									<ChildItems>
+										<InputField name="РемонтыОборудованияДатаНачала" id="127">
+											<DataPath>Объект.РемонтыОборудования.ДатаНачала</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="РемонтыОборудованияДатаНачалаКонтекстноеМеню" id="128"/>
+											<ExtendedTooltip name="РемонтыОборудованияДатаНачалаРасширеннаяПодсказка" id="129"/>
+										</InputField>
+										<InputField name="РемонтыОборудованияДатаОкончания" id="130">
+											<DataPath>Объект.РемонтыОборудования.ДатаОкончания</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="РемонтыОборудованияДатаОкончанияКонтекстноеМеню" id="131"/>
+											<ExtendedTooltip name="РемонтыОборудованияДатаОкончанияРасширеннаяПодсказка" id="132"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+						<Table name="ЗакрываемыеАкты" id="136">
+							<TitleLocation>Top</TitleLocation>
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ЗакрываемыеАкты</DataPath>
+							<RowPictureDataPath>Объект.ЗакрываемыеАкты.ИндексКартинкиСтатусДокумента</RowPictureDataPath>
+							<RowsPicture>
+								<xr:Ref>CommonPicture.СтатусыДокумента</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</RowsPicture>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Данные по закрываемым документам "Акт о выполнении этапа работ"</v8:content>
+								</v8:item>
+							</Title>
+							<CommandSet>
+								<ExcludedCommand>Add</ExcludedCommand>
+								<ExcludedCommand>CancelSearch</ExcludedCommand>
+								<ExcludedCommand>Change</ExcludedCommand>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+								<ExcludedCommand>Delete</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>Find</ExcludedCommand>
+								<ExcludedCommand>OutputList</ExcludedCommand>
+								<ExcludedCommand>SelectAll</ExcludedCommand>
+							</CommandSet>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗакрываемыеАктыКонтекстноеМеню" id="137">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ЗакрываемыеАктыКонтекстноеМенюОбновитьЗакрываемыеАкты" id="185">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьЗакрываемыеАктыПоРемонту</CommandName>
+										<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюОбновитьЗакрываемыеАктыРасширеннаяПодсказка" id="186"/>
+									</Button>
+									<ButtonGroup name="ЗакрываемыеАктыКонтекстноеМенюГруппаКнопкиПереместить" id="195">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты контекстное меню группа кнопки переместить</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты контекстное меню группа кнопки переместить</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюГруппаКнопкиПереместитьРасширеннаяПодсказка" id="196"/>
+										<ChildItems>
+											<Button name="ЗакрываемыеАктыКонтекстноеМенюПереместитьАктВверх" id="199">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПереместитьАктВверх</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюПереместитьАктВверхРасширеннаяПодсказка" id="200"/>
+											</Button>
+											<Button name="ЗакрываемыеАктыКонтекстноеМенюПереместитьАктВниз" id="201">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПереместитьАктВниз</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюПереместитьАктВнизРасширеннаяПодсказка" id="202"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="ЗакрываемыеАктыКонтекстноеМенюГруппаКнопкиСортировать" id="197">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты контекстное меню группа кнопки сортировать</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты контекстное меню группа кнопки сортировать</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюГруппаКнопкиСортироватьРасширеннаяПодсказка" id="198"/>
+										<ChildItems>
+											<Button name="ЗакрываемыеАктыКонтекстноеМенюСортироватьАктыПоВозрастанию" id="203">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СортироватьАктыПоВозрастанию</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюСортироватьАктыПоВозрастаниюРасширеннаяПодсказка" id="204"/>
+											</Button>
+											<Button name="ЗакрываемыеАктыКонтекстноеМенюСортироватьАктыПоУбыванию" id="205">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СортироватьАктыПоУбыванию</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыКонтекстноеМенюСортироватьАктыПоУбываниюРасширеннаяПодсказка" id="206"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+								</ChildItems>
+							</ContextMenu>
+							<AutoCommandBar name="ЗакрываемыеАктыКоманднаяПанель" id="138">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ОбновитьЗакрываемыеАкты" id="175">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьЗакрываемыеАктыПоРемонту</CommandName>
+										<ExtendedTooltip name="ОбновитьЗакрываемыеАктыРасширеннаяПодсказка" id="176"/>
+									</Button>
+									<ButtonGroup name="ЗакрываемыеАктыГруппаКнопкиПереместить" id="177">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты группа кнопки переместить</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты группа кнопки переместить</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗакрываемыеАктыГруппаКнопкиПереместитьРасширеннаяПодсказка" id="178"/>
+										<ChildItems>
+											<Button name="ЗакрываемыеАктыПереместитьАктВверх" id="187">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПереместитьАктВверх</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыПереместитьАктВверхРасширеннаяПодсказка" id="188"/>
+											</Button>
+											<Button name="ЗакрываемыеАктыПереместитьАктВниз" id="189">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПереместитьАктВниз</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыПереместитьАктВнизРасширеннаяПодсказка" id="190"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="ЗакрываемыеАктыГруппаКнопкиСортировать" id="183">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты группа кнопки сортировать</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Закрываемые акты группа кнопки сортировать</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗакрываемыеАктыГруппаКнопкиСортироватьРасширеннаяПодсказка" id="184"/>
+										<ChildItems>
+											<Button name="ЗакрываемыеАктыСортироватьАктыПоВозрастанию" id="191">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СортироватьАктыПоВозрастанию</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыСортироватьАктыПоВозрастаниюРасширеннаяПодсказка" id="192"/>
+											</Button>
+											<Button name="ЗакрываемыеАктыСортироватьАктыПоУбыванию" id="193">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СортироватьАктыПоУбыванию</CommandName>
+												<ExtendedTooltip name="ЗакрываемыеАктыСортироватьАктыПоУбываниюРасширеннаяПодсказка" id="194"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ЗакрываемыеАктыРасширеннаяПодсказка" id="139"/>
+							<SearchStringAddition name="ЗакрываемыеАктыСтрокаПоиска" id="140">
+								<AdditionSource>
+									<Item>ЗакрываемыеАкты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеАктыСтрокаПоискаКонтекстноеМеню" id="143"/>
+								<ExtendedTooltip name="ЗакрываемыеАктыСтрокаПоискаРасширеннаяПодсказка" id="144"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗакрываемыеАктыСостояниеПросмотра" id="145">
+								<AdditionSource>
+									<Item>ЗакрываемыеАкты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеАктыСостояниеПросмотраКонтекстноеМеню" id="148"/>
+								<ExtendedTooltip name="ЗакрываемыеАктыСостояниеПросмотраРасширеннаяПодсказка" id="149"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗакрываемыеАктыУправлениеПоиском" id="150">
+								<AdditionSource>
+									<Item>ЗакрываемыеАкты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеАктыУправлениеПоискомКонтекстноеМеню" id="153"/>
+								<ExtendedTooltip name="ЗакрываемыеАктыУправлениеПоискомРасширеннаяПодсказка" id="154"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ЗакрываемыеАктыВыбор</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ЗакрываемыеАктыДокументАкт" id="161">
+									<DataPath>Объект.ЗакрываемыеАкты.ДокументАкт</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеАктыДокументАктКонтекстноеМеню" id="162"/>
+									<ExtendedTooltip name="ЗакрываемыеАктыДокументАктРасширеннаяПодсказка" id="163"/>
+								</InputField>
+								<ColumnGroup name="ГруппаКолонокДатаНачалаДатаОкончания" id="170">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа колонок дата начала дата окончания</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа колонок дата начала дата окончания</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаКолонокДатаНачалаДатаОкончанияРасширеннаяПодсказка" id="171"/>
+									<ChildItems>
+										<InputField name="ЗакрываемыеАктыДатаНачала" id="164">
+											<DataPath>Объект.ЗакрываемыеАкты.ДатаНачала</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ЗакрываемыеАктыДатаНачалаКонтекстноеМеню" id="165"/>
+											<ExtendedTooltip name="ЗакрываемыеАктыДатаНачалаРасширеннаяПодсказка" id="166"/>
+										</InputField>
+										<InputField name="ЗакрываемыеАктыДатаОкончания" id="167">
+											<DataPath>Объект.ЗакрываемыеАкты.ДатаОкончания</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ЗакрываемыеАктыДатаОкончанияКонтекстноеМеню" id="168"/>
+											<ExtendedTooltip name="ЗакрываемыеАктыДатаОкончанияРасширеннаяПодсказка" id="169"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<PictureField name="ЗакрываемыеАктыИндексКартинкиРаботыЗавершены" id="172">
+									<DataPath>Объект.ЗакрываемыеАкты.ИндексКартинкиРаботыЗавершены</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Работы завершены</v8:content>
+										</v8:item>
+									</ToolTip>
+									<EditMode>EnterOnInput</EditMode>
+									<HeaderPicture>
+										<xr:Ref>CommonPicture.Успешно</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</HeaderPicture>
+									<Width>2</Width>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.Успешно</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="ЗакрываемыеАктыИндексКартинкиРаботыЗавершеныКонтекстноеМеню" id="173"/>
+									<ExtendedTooltip name="ЗакрываемыеАктыИндексКартинкиРаботыЗавершеныРасширеннаяПодсказка" id="174"/>
+								</PictureField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДокументыОснования" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документы-основания</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.ДокументыОснования.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаДокументыОснованияРасширеннаяПодсказка" id="22"/>
+					<ChildItems>
+						<Table name="ДокументыОснования" id="23">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ДокументыОснования</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДокументыОснованияКонтекстноеМеню" id="24"/>
+							<AutoCommandBar name="ДокументыОснованияКоманднаяПанель" id="25"/>
+							<ExtendedTooltip name="ДокументыОснованияРасширеннаяПодсказка" id="26"/>
+							<SearchStringAddition name="ДокументыОснованияСтрокаПоиска" id="27">
+								<AdditionSource>
+									<Item>ДокументыОснования</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДокументыОснованияСтрокаПоискаКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ДокументыОснованияСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДокументыОснованияСостояниеПросмотра" id="32">
+								<AdditionSource>
+									<Item>ДокументыОснования</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДокументыОснованияСостояниеПросмотраКонтекстноеМеню" id="35"/>
+								<ExtendedTooltip name="ДокументыОснованияСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДокументыОснованияУправлениеПоиском" id="37">
+								<AdditionSource>
+									<Item>ДокументыОснования</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДокументыОснованияУправлениеПоискомКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="ДокументыОснованияУправлениеПоискомРасширеннаяПодсказка" id="41"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeAddRow">ДокументыОснованияПередНачаломДобавления</Event>
+								<Event name="BeforeDeleteRow">ДокументыОснованияПередУдалением</Event>
+								<Event name="BeforeEditEnd">ДокументыОснованияПередОкончаниемРедактирования</Event>
+								<Event name="OnStartEdit">ДокументыОснованияПриНачалеРедактирования</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ДокументыОснованияНомерСтроки" id="42">
+									<DataPath>Объект.ДокументыОснования.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДокументыОснованияНомерСтрокиКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ДокументыОснованияНомерСтрокиРасширеннаяПодсказка" id="44"/>
+								</LabelField>
+								<InputField name="ДокументыОснованияДокументОснование" id="45">
+									<DataPath>Объект.ДокументыОснования.ДокументОснование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДокументыОснованияДокументОснованиеКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ДокументыОснованияДокументОснованиеРасширеннаяПодсказка" id="47"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСогласование" id="225">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<ExtendedTooltip name="ГруппаСогласованиеРасширеннаяПодсказка" id="226"/>
+				</Page>
+				<Page name="ГруппаДополнительныеРеквизиты" id="330">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="331"/>
+				</Page>
+				<Page name="ГруппаДополнительно" id="332">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительно</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>HorizontalIfPossible</Group>
+					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="333"/>
+					<ChildItems>
+						<InputField name="Комиссия" id="334">
+							<DataPath>Объект.Комиссия</DataPath>
+							<ContextMenu name="КомиссияКонтекстноеМеню" id="335"/>
+							<ExtendedTooltip name="КомиссияРасширеннаяПодсказка" id="336"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="КомментарийИОтветственный" id="337">
+			<Height>1</Height>
+			<GroupVerticalAlign>Center</GroupVerticalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<VerticalAlign>Center</VerticalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КомментарийИОтветственныйРасширеннаяПодсказка" id="338"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="16">
+					<DataPath>Объект.Комментарий</DataPath>
+					<TitleLocation>Left</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>1</Height>
+					<AutoMaxHeight>false</AutoMaxHeight>
+					<MaxHeight>1</MaxHeight>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="18"/>
+					<Events>
+						<Event name="StartChoice">КомментарийНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Ответственный" id="13">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Автор" id="339">
+					<DataPath>Объект.Автор</DataPath>
+					<Enabled>false</Enabled>
+					<ContextMenu name="АвторКонтекстноеМеню" id="340"/>
+					<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="341"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.торо_АктПриемкиОборудования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.ЗакрываемыеАкты">
+					<Column name="ИндексКартинкиСтатусДокумента" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Индекс картинки статус документа</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>10</v8:Digits>
+								<v8:FractionDigits>0</v8:FractionDigits>
+								<v8:AllowedSign>Any</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
+					<Column name="ИндексКартинкиРаботыЗавершены" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Работы завершены</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:decimal</v8:Type>
+							<v8:NumberQualifiers>
+								<v8:Digits>10</v8:Digits>
+								<v8:FractionDigits>0</v8:FractionDigits>
+								<v8:AllowedSign>Any</v8:AllowedSign>
+							</v8:NumberQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="СтруктураДанныхДоРедактирования" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура данных до редактирования</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПодборРемонтов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор ремонтов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборРемонтов</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьЗакрываемыеАктыПоРемонту" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>F5</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьЗакрываемыеАктыПоРемонту</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПереместитьАктВверх" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить вверх</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить вверх</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveUp</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереместитьАктВверх</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПереместитьАктВниз" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить вниз</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить вниз</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveDown</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереместитьАктВниз</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СортироватьАктыПоВозрастанию" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать по возрастанию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Производит сортировку по возрастанию по текущей выделенной колонке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListAsc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СортироватьАктыПоВозрастанию</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СортироватьАктыПоУбыванию" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сортировать по убыванию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Производит сортировку по убыванию по текущей выделенной колонке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SortListDesc</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СортироватьАктыПоУбыванию</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьВсеЗакрываемыеАкты" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить все закрываемые акты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить всю таблицу закрываемых актов о выполнении этапов работ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>Ctrl+F5</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьВсеЗакрываемыеАкты</Action>
+			<Representation>Picture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>CommonCommand.ЗадачиПоПредмету</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+		<CommandBar>
+			<Item>
+				<Command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

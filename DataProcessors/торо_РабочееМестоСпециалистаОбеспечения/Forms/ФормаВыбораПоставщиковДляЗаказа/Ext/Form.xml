@@ -1,0 +1,733 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Выбор поставщиков для заказов</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСоздатьЗаказы" id="1">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.СоздатьЗаказы</CommandName>
+				<ExtendedTooltip name="ФормаСоздатьЗаказыРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Поставщики" id="3">
+			<Representation>List</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Поставщики</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>CancelSearch</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>Find</ExcludedCommand>
+				<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
+				<ExcludedCommand>SearchEverywhere</ExcludedCommand>
+				<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+				<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПоставщикиКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="ПоставщикиКоманднаяПанель" id="5"/>
+			<ExtendedTooltip name="ПоставщикиРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="ПоставщикиСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="ПоставщикиСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПоставщикиСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="ПоставщикиСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПоставщикиУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Поставщики</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоставщикиУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ПоставщикиУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">ПоставщикиВыбор</Event>
+				<Event name="OnActivateRow">ПоставщикиПриАктивизацииСтроки</Event>
+				<Event name="BeforeRowChange">ПоставщикиПередНачаломИзменения</Event>
+				<Event name="OnStartEdit">ПоставщикиПриНачалеРедактирования</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="ПоставщикиПоставщик" id="16">
+					<DataPath>Поставщики.Поставщик</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПоставщикиПоставщикКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ПоставщикиПоставщикРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="ПоставщикиДатаПоставки" id="19">
+					<DataPath>Поставщики.ДатаПоставки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПоставщикиДатаПоставкиКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ПоставщикиДатаПоставкиРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="НоменклатураЗаказовПоставщикам" id="25">
+			<Representation>List</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>НоменклатураЗаказовПоставщикам</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>CancelSearch</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>Find</ExcludedCommand>
+				<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
+				<ExcludedCommand>SearchEverywhere</ExcludedCommand>
+				<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="НоменклатураЗаказовПоставщикамКонтекстноеМеню" id="26"/>
+			<AutoCommandBar name="НоменклатураЗаказовПоставщикамКоманднаяПанель" id="27">
+				<ChildItems>
+					<Button name="НоменклатураЗаказовПоставщикамИзменитьПоставщика" id="50">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ИзменитьПоставщика</CommandName>
+						<ExtendedTooltip name="НоменклатураЗаказовПоставщикамИзменитьПоставщикаРасширеннаяПодсказка" id="51"/>
+					</Button>
+					<Button name="НоменклатураЗаказовПоставщикамОчиститьПоставщика" id="59">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ОчиститьПоставщика</CommandName>
+						<ExtendedTooltip name="НоменклатураЗаказовПоставщикамОчиститьПоставщикаРасширеннаяПодсказка" id="60"/>
+					</Button>
+					<Button name="НоменклатураЗаказовПоставщикамПереместитьВверх" id="52">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НоменклатураЗаказовПоставщикам.StandardCommand.MoveUp</CommandName>
+						<ExtendedTooltip name="НоменклатураЗаказовПоставщикамПереместитьВверхРасширеннаяПодсказка" id="53"/>
+					</Button>
+					<Button name="НоменклатураЗаказовПоставщикамПереместитьВниз" id="54">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НоменклатураЗаказовПоставщикам.StandardCommand.MoveDown</CommandName>
+						<ExtendedTooltip name="НоменклатураЗаказовПоставщикамПереместитьВнизРасширеннаяПодсказка" id="55"/>
+					</Button>
+					<Popup name="ГруппаМинимальныйОстатокПоСтатистике" id="86">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Расчитать количество с учетом статистики потребления</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Расчитать минимальный остаток с учетом статистики потребления</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаМинимальныйОстатокПоСтатистикеРасширеннаяПодсказка" id="87"/>
+						<ChildItems>
+							<Button name="ПоставщикиПоМаксимуму" id="88">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоМаксимуму</CommandName>
+								<ExtendedTooltip name="ПоставщикиПоМаксимумуРасширеннаяПодсказка" id="89"/>
+							</Button>
+							<Button name="ПоставщикиПоМинимуму" id="90">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоМинимуму</CommandName>
+								<ExtendedTooltip name="ПоставщикиПоМинимумуРасширеннаяПодсказка" id="91"/>
+							</Button>
+							<Button name="ПоставщикиПоСреднему" id="92">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоСреднему</CommandName>
+								<ExtendedTooltip name="ПоставщикиПоСреднемуРасширеннаяПодсказка" id="93"/>
+							</Button>
+							<Button name="ПоставщикиПоПрошломуГоду" id="94">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоПрошломуГоду</CommandName>
+								<ExtendedTooltip name="ПоставщикиПоПрошломуГодуРасширеннаяПодсказка" id="95"/>
+							</Button>
+							<Button name="ПоставщикиПоПрошломуГодуССтраховкой" id="96">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПоПрошломуГодуССтраховкой</CommandName>
+								<ExtendedTooltip name="ПоставщикиПоПрошломуГодуССтраховкойРасширеннаяПодсказка" id="97"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="НоменклатураЗаказовПоставщикамРасширеннаяПодсказка" id="28"/>
+			<SearchStringAddition name="НоменклатураЗаказовПоставщикамСтрокаПоиска" id="29">
+				<AdditionSource>
+					<Item>НоменклатураЗаказовПоставщикам</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураЗаказовПоставщикамСтрокаПоискаКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="НоменклатураЗаказовПоставщикамСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="НоменклатураЗаказовПоставщикамСостояниеПросмотра" id="32">
+				<AdditionSource>
+					<Item>НоменклатураЗаказовПоставщикам</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураЗаказовПоставщикамСостояниеПросмотраКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="НоменклатураЗаказовПоставщикамСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="НоменклатураЗаказовПоставщикамУправлениеПоиском" id="35">
+				<AdditionSource>
+					<Item>НоменклатураЗаказовПоставщикам</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураЗаказовПоставщикамУправлениеПоискомКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="НоменклатураЗаказовПоставщикамУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">НоменклатураЗаказовПоставщикамВыбор</Event>
+				<Event name="OnActivateRow">НоменклатураЗаказовПоставщикамПриАктивизацииСтроки</Event>
+				<Event name="BeforeRowChange">НоменклатураЗаказовПоставщикамПередНачаломИзменения</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="НоменклатураЗаказовПоставщикамНоменклатура" id="38">
+					<DataPath>НоменклатураЗаказовПоставщикам.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЗаказовПоставщикамНоменклатураКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="НоменклатураЗаказовПоставщикамНоменклатураРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="НоменклатураЗаказовПоставщикамХарактеристика" id="41">
+					<DataPath>НоменклатураЗаказовПоставщикам.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЗаказовПоставщикамХарактеристикаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="НоменклатураЗаказовПоставщикамХарактеристикаРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="НоменклатураЗаказовПоставщикамКоличество" id="44">
+					<DataPath>НоменклатураЗаказовПоставщикам.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЗаказовПоставщикамКоличествоКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="НоменклатураЗаказовПоставщикамКоличествоРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="НоменклатураЗаказовПоставщикамСклад" id="47">
+					<DataPath>НоменклатураЗаказовПоставщикам.Склад</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЗаказовПоставщикамСкладКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="НоменклатураЗаказовПоставщикамСкладРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="НоменклатураЗаказовПоставщикамСпособОбеспеченияПотребностей" id="56">
+					<DataPath>НоменклатураЗаказовПоставщикам.СпособОбеспеченияПотребностей</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЗаказовПоставщикамСпособОбеспеченияПотребностейКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="НоменклатураЗаказовПоставщикамСпособОбеспеченияПотребностейРасширеннаяПодсказка" id="58"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаРасшифровкаПотребности" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка потребности</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка потребности</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Behavior>Collapsible</Behavior>
+			<CollapsedRepresentationTitle>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка потребности</v8:content>
+				</v8:item>
+			</CollapsedRepresentationTitle>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="ГруппаРасшифровкаПотребностиРасширеннаяПодсказка" id="62"/>
+			<ChildItems>
+				<Table name="РасшифровкаПотребностей" id="63">
+					<Representation>List</Representation>
+					<CommandBarLocation>None</CommandBarLocation>
+					<ReadOnly>true</ReadOnly>
+					<ChangeRowSet>false</ChangeRowSet>
+					<ChangeRowOrder>false</ChangeRowOrder>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<DataPath>РасшифровкаПотребностей</DataPath>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="РасшифровкаПотребностейКонтекстноеМеню" id="64"/>
+					<AutoCommandBar name="РасшифровкаПотребностейКоманднаяПанель" id="65"/>
+					<ExtendedTooltip name="РасшифровкаПотребностейРасширеннаяПодсказка" id="66"/>
+					<SearchStringAddition name="РасшифровкаПотребностейСтрокаПоиска" id="67">
+						<AdditionSource>
+							<Item>РасшифровкаПотребностей</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаПотребностейСтрокаПоискаКонтекстноеМеню" id="68"/>
+						<ExtendedTooltip name="РасшифровкаПотребностейСтрокаПоискаРасширеннаяПодсказка" id="69"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="РасшифровкаПотребностейСостояниеПросмотра" id="70">
+						<AdditionSource>
+							<Item>РасшифровкаПотребностей</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаПотребностейСостояниеПросмотраКонтекстноеМеню" id="71"/>
+						<ExtendedTooltip name="РасшифровкаПотребностейСостояниеПросмотраРасширеннаяПодсказка" id="72"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="РасшифровкаПотребностейУправлениеПоиском" id="73">
+						<AdditionSource>
+							<Item>РасшифровкаПотребностей</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="РасшифровкаПотребностейУправлениеПоискомКонтекстноеМеню" id="74"/>
+						<ExtendedTooltip name="РасшифровкаПотребностейУправлениеПоискомРасширеннаяПодсказка" id="75"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="Selection">РасшифровкаПотребностейВыбор</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="РасшифровкаПотребностейПотребность" id="76">
+							<DataPath>РасшифровкаПотребностей.Потребность</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="РасшифровкаПотребностейПотребностьКонтекстноеМеню" id="77"/>
+							<ExtendedTooltip name="РасшифровкаПотребностейПотребностьРасширеннаяПодсказка" id="78"/>
+						</InputField>
+						<InputField name="РасшифровкаПотребностейКоличество" id="79">
+							<DataPath>РасшифровкаПотребностей.Количество</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="РасшифровкаПотребностейКоличествоКонтекстноеМеню" id="80"/>
+							<ExtendedTooltip name="РасшифровкаПотребностейКоличествоРасширеннаяПодсказка" id="81"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_РабочееМестоСпециалистаОбеспечения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Поставщики" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поставщики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Поставщик" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставщик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПоставки" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата поставки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="НоменклатураЗаказовПоставщикам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура заказов поставщикам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Характеристика" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Количество" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Склад" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Поставщик" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поставщик</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СпособОбеспеченияПотребностей" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способ обеспечения потребностей</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СпособыОбеспеченияПотребностей</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПоставки" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата поставки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДоступноИзменениеПоставщика" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доступно изменение поставщика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Идентификатор" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>32</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="РекомендуемоКЗаказу" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рекомендуемо к заказу</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="РасшифровкаПотребностей" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка потребностей</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Потребность" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Потребность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:DocumentRef.ЗаказНаВнутреннееПотребление</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Количество" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИдентификаторТовара" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор товара</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>32</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПоставщикиПоставщик</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Поставщики.Поставщик</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:LightGray</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>&lt;Не указан&gt;</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьЗаказы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать заказы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать заказы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьЗаказы</Action>
+		</Command>
+		<Command name="ИзменитьПоставщика" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить поставщика</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить поставщика</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьПоставщика</Action>
+		</Command>
+		<Command name="ОчиститьПоставщика" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить поставщика</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить поставщика</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьПоставщика</Action>
+		</Command>
+		<Command name="ПоМаксимуму" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По максимуму за месяц</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По максимуму</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоМаксимуму</Action>
+		</Command>
+		<Command name="ПоМинимуму" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По минимуму за месяц</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По минимуму</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоМинимуму</Action>
+		</Command>
+		<Command name="ПоСреднему" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По среднему за месяц</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По среднему</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоСреднему</Action>
+		</Command>
+		<Command name="ПоПрошломуГоду" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По прошлому году</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По прошлому году</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоПрошломуГоду</Action>
+		</Command>
+		<Command name="ПоПрошломуГодуССтраховкой" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По прошлому году с страховкой</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По прошлому году с страховкой</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоПрошломуГодуССтраховкой</Action>
+		</Command>
+	</Commands>
+</Form>

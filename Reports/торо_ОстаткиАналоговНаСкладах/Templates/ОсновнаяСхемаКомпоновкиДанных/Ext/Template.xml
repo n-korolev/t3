@@ -1,0 +1,1451 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номенклатура</dataPath>
+			<field>Номенклатура</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Характеристика</dataPath>
+			<field>Характеристика</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Склад</dataPath>
+			<field>Склад</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Серия</dataPath>
+			<field>Серия</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидЦены</dataPath>
+			<field>ВидЦены</field>
+			<useRestriction>
+				<condition>true</condition>
+			</useRestriction>
+			<attributeUseRestriction>
+				<condition>true</condition>
+			</attributeUseRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НаборМатериалов</dataPath>
+			<field>НаборМатериалов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор материалов</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Текст</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РРРРРР</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НаборАналогов</dataPath>
+			<field>НаборАналогов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор аналогов</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ХарактеристикаМатериала</dataPath>
+			<field>ХарактеристикаМатериала</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характеристика материала</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Материал</dataPath>
+			<field>Материал</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Материал</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Аналог</dataPath>
+			<field>Аналог</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналог</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ХарактеристикаАналога</dataPath>
+			<field>ХарактеристикаАналога</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характеристика аналога</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОстатокМатериалов</dataPath>
+			<field>ОстатокМатериалов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остаток материалов</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=3</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОстатокАналогов</dataPath>
+			<field>ОстатокАналогов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остаток аналогов</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=3</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтоимостьАналогов</dataPath>
+			<field>СтоимостьАналогов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стоимость аналогов</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтоимостьМатериалов</dataPath>
+			<field>СтоимостьМатериалов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Стоимость материалов</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Аналоги</dataPath>
+			<field>Аналоги</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналоги</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</valueType>
+			<availableValue>
+				<value xsi:type="xs:string">Аналоги</value>
+				<presentation xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Аналоги</v8:content>
+					</v8:item>
+				</presentation>
+			</availableValue>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидОперации</dataPath>
+			<field>ВидОперации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ЗНАЧЕНИЕ(Перечисление.торо_ВидыОперацийУстановкиАналогов.Единичный) КАК ВидОперации,
+	торо_АналогиНоменклатурыДляРемонтов.Материал КАК Материал,
+	торо_АналогиНоменклатурыДляРемонтов.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	торо_АналогиНоменклатурыДляРемонтов.Аналог КАК Аналог,
+	торо_АналогиНоменклатурыДляРемонтов.ХарактеристикаАналога КАК ХарактеристикаАналога
+ПОМЕСТИТЬ ВТ_МатериалыАналогиЕдиничные
+ИЗ
+	РегистрСведений.торо_АналогиНоменклатурыДляРемонтов КАК торо_АналогиНоменклатурыДляРемонтов
+ГДЕ
+	торо_АналогиНоменклатурыДляРемонтов.Период &lt;= &amp;Период
+	И ВЫБОР
+			КОГДА торо_АналогиНоменклатурыДляРемонтов.ПериодЗавершения = ДАТАВРЕМЯ(1, 1, 1)
+				ТОГДА ИСТИНА
+			ИНАЧЕ торо_АналогиНоменклатурыДляРемонтов.ПериодЗавершения &gt;= &amp;Период
+		КОНЕЦ
+
+ИНДЕКСИРОВАТЬ ПО
+	Материал,
+	ХарактеристикаМатериала,
+	ВидОперации
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	торо_НаборыАналоговНоменклатурСостав.Ссылка КАК НаборМатериалов,
+	торо_НаборыАналоговНоменклатурСостав.Номенклатура КАК Материал,
+	торо_НаборыАналоговНоменклатурСостав.Характеристика КАК ХарактеристикаМатериала
+ПОМЕСТИТЬ ВТ_МатериалыНаборов
+ИЗ
+	РегистрСведений.торо_НаборыАналоговНоменклатурыДляРемонтов КАК торо_НаборыАналоговНоменклатурыДляРемонтов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.торо_НаборыАналоговНоменклатур.Состав КАК торо_НаборыАналоговНоменклатурСостав
+		ПО торо_НаборыАналоговНоменклатурыДляРемонтов.НаборМатериалов = торо_НаборыАналоговНоменклатурСостав.Ссылка
+ГДЕ
+	торо_НаборыАналоговНоменклатурыДляРемонтов.Период &lt;= &amp;Период
+	И ВЫБОР
+			КОГДА торо_НаборыАналоговНоменклатурыДляРемонтов.ПериодЗавершения = ДАТАВРЕМЯ(1, 1, 1)
+				ТОГДА ИСТИНА
+			ИНАЧЕ торо_НаборыАналоговНоменклатурыДляРемонтов.ПериодЗавершения &gt;= &amp;Период
+		КОНЕЦ
+
+ИНДЕКСИРОВАТЬ ПО
+	НаборМатериалов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	торо_НаборыАналоговНоменклатурСостав.Ссылка КАК НаборАналогов,
+	торо_НаборыАналоговНоменклатурСостав.Номенклатура КАК Аналог,
+	торо_НаборыАналоговНоменклатурСостав.Характеристика КАК ХарактеристикаАналога
+ПОМЕСТИТЬ ВТ_АналогиНаборов
+ИЗ
+	РегистрСведений.торо_НаборыАналоговНоменклатурыДляРемонтов КАК торо_НаборыАналоговНоменклатурыДляРемонтов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.торо_НаборыАналоговНоменклатур.Состав КАК торо_НаборыАналоговНоменклатурСостав
+		ПО торо_НаборыАналоговНоменклатурыДляРемонтов.НаборАналогов = торо_НаборыАналоговНоменклатурСостав.Ссылка
+ГДЕ
+	торо_НаборыАналоговНоменклатурыДляРемонтов.Период &lt;= &amp;Период
+	И ВЫБОР
+			КОГДА торо_НаборыАналоговНоменклатурыДляРемонтов.ПериодЗавершения = ДАТАВРЕМЯ(1, 1, 1)
+				ТОГДА ИСТИНА
+			ИНАЧЕ торо_НаборыАналоговНоменклатурыДляРемонтов.ПериодЗавершения &gt;= &amp;Период
+		КОНЕЦ
+
+ИНДЕКСИРОВАТЬ ПО
+	НаборАналогов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЗНАЧЕНИЕ(Перечисление.торо_ВидыОперацийУстановкиАналогов.Групповой) КАК ВидОперации,
+	ВТ_МатериалыНаборов.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыНаборов.Материал КАК Материал,
+	ВТ_МатериалыНаборов.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_АналогиНаборов.НаборАналогов КАК НаборАналогов,
+	ВТ_АналогиНаборов.Аналог КАК Аналог,
+	ВТ_АналогиНаборов.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	торо_ТипЦеныДляРасчетаСебестоимостиРемонта.Значение КАК ВидЦены
+ПОМЕСТИТЬ ВТ_МатериалыИАналоги
+ИЗ
+	РегистрСведений.торо_НаборыАналоговНоменклатурыДляРемонтов КАК торо_НаборыАналоговНоменклатурыДляРемонтов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_МатериалыНаборов КАК ВТ_МатериалыНаборов
+		ПО торо_НаборыАналоговНоменклатурыДляРемонтов.НаборМатериалов = ВТ_МатериалыНаборов.НаборМатериалов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_АналогиНаборов КАК ВТ_АналогиНаборов
+		ПО торо_НаборыАналоговНоменклатурыДляРемонтов.НаборАналогов = ВТ_АналогиНаборов.НаборАналогов,
+	Константа.торо_ТипЦеныДляРасчетаСебестоимостиРемонта КАК торо_ТипЦеныДляРасчетаСебестоимостиРемонта
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_МатериалыАналогиЕдиничные.ВидОперации,
+	NULL,
+	ВТ_МатериалыАналогиЕдиничные.Материал,
+	ВТ_МатериалыАналогиЕдиничные.ХарактеристикаМатериала,
+	NULL,
+	ВТ_МатериалыАналогиЕдиничные.Аналог,
+	ВТ_МатериалыАналогиЕдиничные.ХарактеристикаАналога,
+	торо_ТипЦеныДляРасчетаСебестоимостиРемонта.Значение
+ИЗ
+	ВТ_МатериалыАналогиЕдиничные КАК ВТ_МатериалыАналогиЕдиничные,
+	Константа.торо_ТипЦеныДляРасчетаСебестоимостиРемонта КАК торо_ТипЦеныДляРасчетаСебестоимостиРемонта
+
+ИНДЕКСИРОВАТЬ ПО
+	Материал,
+	ХарактеристикаМатериала,
+	ВидЦены
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ТоварыНаСкладахОстатки.Номенклатура КАК Номенклатура,
+	ТоварыНаСкладахОстатки.Характеристика КАК ХарактеристикаНоменклатуры,
+	ТоварыНаСкладахОстатки.Склад КАК Склад,
+	ТоварыНаСкладахОстатки.ВНаличииОстаток КАК ОстатокНоменклатуры
+ПОМЕСТИТЬ ВТ_ОстатокНоменклатуры
+ИЗ
+	РегистрНакопления.ТоварыНаСкладах.Остатки(
+			&amp;Период,
+			(Номенклатура, Характеристика) В
+				(ВЫБРАТЬ
+					ВТ_МатериалыИАналоги.Материал КАК Номенклатура,
+					ВТ_МатериалыИАналоги.ХарактеристикаМатериала КАК Характеристика
+				ИЗ
+					ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги
+			
+				ОБЪЕДИНИТЬ ВСЕ
+			
+				ВЫБРАТЬ
+					ВТ_МатериалыИАналоги.Аналог,
+					ВТ_МатериалыИАналоги.ХарактеристикаАналога
+				ИЗ
+					ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги)) КАК ТоварыНаСкладахОстатки
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЦеныНоменклатурыСрезПоследних.Номенклатура КАК Номенклатура,
+	ЦеныНоменклатурыСрезПоследних.Характеристика КАК ХарактеристикаНоменклатуры,
+	МАКСИМУМ(ЦеныНоменклатурыСрезПоследних.Цена) КАК ЦенаНоменклатуры
+ПОМЕСТИТЬ ВТ_ЦеныНоменклатуры
+ИЗ
+	РегистрСведений.ЦеныНоменклатуры.СрезПоследних(
+			&amp;Период,
+			(Номенклатура, Характеристика, ВидЦены) В
+				(ВЫБРАТЬ
+					ВТ_МатериалыИАналоги.Материал КАК Номенклатура,
+					ВТ_МатериалыИАналоги.ХарактеристикаМатериала КАК Характеристика,
+					ВТ_МатериалыИАналоги.ВидЦены КАК ВидЦены
+				ИЗ
+					ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги
+			
+				ОБЪЕДИНИТЬ ВСЕ
+			
+				ВЫБРАТЬ
+					ВТ_МатериалыИАналоги.Аналог,
+					ВТ_МатериалыИАналоги.ХарактеристикаАналога,
+					ВТ_МатериалыИАналоги.ВидЦены
+				ИЗ
+					ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги)) КАК ЦеныНоменклатурыСрезПоследних
+
+СГРУППИРОВАТЬ ПО
+	ЦеныНоменклатурыСрезПоследних.Номенклатура,
+	ЦеныНоменклатурыСрезПоследних.Характеристика
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_МатериалыИАналоги.ВидОперации КАК ВидОперации,
+	ВТ_МатериалыИАналоги.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыИАналоги.Материал КАК Материал,
+	ВТ_МатериалыИАналоги.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_МатериалыИАналоги.НаборАналогов КАК НаборАналогов,
+	ВТ_МатериалыИАналоги.Аналог КАК Аналог,
+	ВТ_МатериалыИАналоги.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	ВТ_ОстатокНоменклатуры.Склад КАК Склад,
+	ВТ_ОстатокНоменклатуры.ОстатокНоменклатуры КАК ОстатокМатериалов,
+	ВТ_ОстатокНоменклатуры.ОстатокНоменклатуры * ЕСТЬNULL(ВТ_ЦеныНоменклатуры.ЦенаНоменклатуры, 0) КАК СтоимостьМатериалов
+ПОМЕСТИТЬ ВТ_МатериалыИАналогиОстатокМатериалов
+ИЗ
+	ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ОстатокНоменклатуры КАК ВТ_ОстатокНоменклатуры
+		ПО ВТ_МатериалыИАналоги.Материал = ВТ_ОстатокНоменклатуры.Номенклатура
+			И ВТ_МатериалыИАналоги.ХарактеристикаМатериала = ВТ_ОстатокНоменклатуры.ХарактеристикаНоменклатуры
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ЦеныНоменклатуры КАК ВТ_ЦеныНоменклатуры
+		ПО ВТ_МатериалыИАналоги.Материал = ВТ_ЦеныНоменклатуры.Номенклатура
+			И ВТ_МатериалыИАналоги.ХарактеристикаМатериала = ВТ_ЦеныНоменклатуры.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	НаборМатериалов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_МатериалыИАналогиОстатокМатериалов.ВидОперации КАК ВидОперации,
+	ВТ_МатериалыИАналогиОстатокМатериалов.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокМатериалов.Материал КАК Материал,
+	ВТ_МатериалыИАналогиОстатокМатериалов.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокМатериалов.НаборАналогов КАК НаборАналогов,
+	ВТ_МатериалыИАналогиОстатокМатериалов.Аналог КАК Аналог,
+	ВТ_МатериалыИАналогиОстатокМатериалов.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокМатериалов.Склад КАК Склад,
+	ВТ_МатериалыИАналогиОстатокМатериалов.ОстатокМатериалов КАК ОстатокМатериалов,
+	ВТ_МатериалыИАналогиОстатокМатериалов.СтоимостьМатериалов КАК СтоимостьМатериалов
+ПОМЕСТИТЬ ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками
+ИЗ
+	ВТ_МатериалыИАналогиОстатокМатериалов КАК ВТ_МатериалыИАналогиОстатокМатериалов
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_МатериалыИАналогиОстатокМатериалов.ВидОперации,
+	ВТ_МатериалыИАналогиОстатокМатериалов.НаборМатериалов,
+	ВТ_МатериалыНаборов.Материал,
+	ВТ_МатериалыНаборов.ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокМатериалов.НаборАналогов,
+	ВТ_МатериалыИАналогиОстатокМатериалов.Аналог,
+	ВТ_МатериалыИАналогиОстатокМатериалов.ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокМатериалов.Склад,
+	0,
+	0
+ИЗ
+	ВТ_МатериалыНаборов КАК ВТ_МатериалыНаборов
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_МатериалыИАналогиОстатокМатериалов КАК ВТ_МатериалыИАналогиОстатокМатериалов
+		ПО ВТ_МатериалыНаборов.НаборМатериалов = ВТ_МатериалыИАналогиОстатокМатериалов.НаборМатериалов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_МатериалыИАналоги.ВидОперации КАК ВидОперации,
+	ВТ_МатериалыИАналоги.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыИАналоги.Материал КАК Материал,
+	ВТ_МатериалыИАналоги.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_МатериалыИАналоги.НаборАналогов КАК НаборАналогов,
+	ВТ_МатериалыИАналоги.Аналог КАК Аналог,
+	ВТ_МатериалыИАналоги.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	ВТ_ОстатокНоменклатуры.Склад КАК Склад,
+	ВТ_ОстатокНоменклатуры.ОстатокНоменклатуры КАК ОстатокАналогов,
+	ВТ_ОстатокНоменклатуры.ОстатокНоменклатуры * ЕСТЬNULL(ВТ_ЦеныНоменклатуры.ЦенаНоменклатуры, 0) КАК СтоимостьАналогов
+ПОМЕСТИТЬ ВТ_МатериалыИАналогиОстатокАналогов
+ИЗ
+	ВТ_МатериалыИАналоги КАК ВТ_МатериалыИАналоги
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ОстатокНоменклатуры КАК ВТ_ОстатокНоменклатуры
+		ПО ВТ_МатериалыИАналоги.Аналог = ВТ_ОстатокНоменклатуры.Номенклатура
+			И ВТ_МатериалыИАналоги.ХарактеристикаАналога = ВТ_ОстатокНоменклатуры.ХарактеристикаНоменклатуры
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ЦеныНоменклатуры КАК ВТ_ЦеныНоменклатуры
+		ПО ВТ_МатериалыИАналоги.Аналог = ВТ_ЦеныНоменклатуры.Номенклатура
+			И ВТ_МатериалыИАналоги.ХарактеристикаАналога = ВТ_ЦеныНоменклатуры.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	НаборАналогов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_МатериалыИАналогиОстатокАналогов.ВидОперации КАК ВидОперации,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокАналогов.Материал КАК Материал,
+	ВТ_МатериалыИАналогиОстатокАналогов.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборАналогов КАК НаборАналогов,
+	ВТ_МатериалыИАналогиОстатокАналогов.Аналог КАК Аналог,
+	ВТ_МатериалыИАналогиОстатокАналогов.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокАналогов.Склад КАК Склад,
+	ВТ_МатериалыИАналогиОстатокАналогов.ОстатокАналогов КАК ОстатокАналогов,
+	ВТ_МатериалыИАналогиОстатокАналогов.СтоимостьАналогов КАК СтоимостьАналогов
+ПОМЕСТИТЬ ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками
+ИЗ
+	ВТ_МатериалыИАналогиОстатокАналогов КАК ВТ_МатериалыИАналогиОстатокАналогов
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_МатериалыИАналогиОстатокАналогов.ВидОперации,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокАналогов.Материал,
+	ВТ_МатериалыИАналогиОстатокАналогов.ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборАналогов,
+	ВТ_МатериалыАналогиЕдиничные.Аналог,
+	ВТ_МатериалыАналогиЕдиничные.ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокАналогов.Склад,
+	0,
+	0
+ИЗ
+	ВТ_МатериалыАналогиЕдиничные КАК ВТ_МатериалыАналогиЕдиничные
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_МатериалыИАналогиОстатокАналогов КАК ВТ_МатериалыИАналогиОстатокАналогов
+		ПО ВТ_МатериалыАналогиЕдиничные.Материал = ВТ_МатериалыИАналогиОстатокАналогов.Материал
+			И ВТ_МатериалыАналогиЕдиничные.ХарактеристикаМатериала = ВТ_МатериалыИАналогиОстатокАналогов.ХарактеристикаМатериала
+			И ВТ_МатериалыАналогиЕдиничные.ВидОперации = ВТ_МатериалыИАналогиОстатокАналогов.ВидОперации
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_МатериалыИАналогиОстатокАналогов.ВидОперации,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокАналогов.Материал,
+	ВТ_МатериалыИАналогиОстатокАналогов.ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокАналогов.НаборАналогов,
+	ВТ_АналогиНаборов.Аналог,
+	ВТ_АналогиНаборов.ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокАналогов.Склад,
+	0,
+	0
+ИЗ
+	ВТ_АналогиНаборов КАК ВТ_АналогиНаборов
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_МатериалыИАналогиОстатокАналогов КАК ВТ_МатериалыИАналогиОстатокАналогов
+		ПО ВТ_АналогиНаборов.НаборАналогов = ВТ_МатериалыИАналогиОстатокАналогов.НаборАналогов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	"Аналоги" КАК Аналоги,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.ВидОперации КАК ВидОперации,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.НаборМатериалов КАК НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.Материал КАК Материал,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.ХарактеристикаМатериала КАК ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.НаборАналогов КАК НаборАналогов,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.Аналог КАК Аналог,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.ХарактеристикаАналога КАК ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.Склад КАК Склад,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.ОстатокМатериалов КАК ОстатокМатериалов,
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками.СтоимостьМатериалов КАК СтоимостьМатериалов,
+	0 КАК ОстатокАналогов,
+	0 КАК СтоимостьАналогов
+ИЗ
+	ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками КАК ВТ_МатериалыИАналогиОстатокМатериаловСДопСтроками
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	"Аналоги",
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.ВидОперации,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.НаборМатериалов,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.Материал,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.ХарактеристикаМатериала,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.НаборАналогов,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.Аналог,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.ХарактеристикаАналога,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.Склад,
+	0,
+	0,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.ОстатокАналогов,
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками.СтоимостьАналогов
+ИЗ
+	ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками КАК ВТ_МатериалыИАналогиОстатокАналоговСДопСтроками</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>РеальныйОстатокМатериала</dataPath>
+		<expression>ВычислитьВыражениеСГруппировкойМассив("МАКСИМУМ(ОстатокМатериалов)","Материал, ХарактеристикаМатериала", "ОстатокМатериалов &lt;&gt; 0")</expression>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:use>false</dcscor:use>
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=3</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеальнаяСтоимостьМатериала</dataPath>
+		<expression>ВычислитьВыражениеСГруппировкойМассив("МАКСИМУМ(СтоимостьМатериалов)","Материал, ХарактеристикаМатериала",  "СтоимостьМатериалов &lt;&gt; 0")</expression>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеальныйОстатокАналога</dataPath>
+		<expression>ВычислитьВыражениеСГруппировкойМассив("МАКСИМУМ(ОстатокАналогов)","Аналог, ХарактеристикаАналога", "ОстатокАналогов &lt;&gt; 0")</expression>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:use>false</dcscor:use>
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=3</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеальнаяСтоимостьАналога</dataPath>
+		<expression>ВычислитьВыражениеСГруппировкойМассив("МАКСИМУМ(СтоимостьАналогов)","Аналог, ХарактеристикаАналога", "СтоимостьАналогов &lt;&gt; 0")</expression>
+	</calculatedField>
+	<totalField>
+		<dataPath>ОстатокМатериалов</dataPath>
+		<expression>ВЫБОР
+    КОГДА Количество(Различные Материал.ЕдиницаИзмерения) &gt; 1
+        ТОГДА 0
+    ИНАЧЕ Сумма(РеальныйОстатокМатериала)
+КОНЕЦ</expression>
+		<group>Материал</group>
+		<group>НаборМатериалов</group>
+		<group>ХарактеристикаМатериала</group>
+	</totalField>
+	<totalField>
+		<dataPath>СтоимостьМатериалов</dataPath>
+		<expression>Сумма(РеальнаяСтоимостьМатериала)</expression>
+		<group>Материал</group>
+		<group>НаборМатериалов</group>
+		<group>ХарактеристикаМатериала</group>
+	</totalField>
+	<totalField>
+		<dataPath>ОстатокАналогов</dataPath>
+		<expression>ВЫБОР
+    КОГДА Количество(Различные Аналог.ЕдиницаИзмерения) &gt; 1
+        ТОГДА 0
+    ИНАЧЕ Сумма(РеальныйОстатокАналога)
+КОНЕЦ</expression>
+		<group>Аналоги</group>
+		<group>НаборАналогов</group>
+	</totalField>
+	<totalField>
+		<dataPath>СтоимостьАналогов</dataPath>
+		<expression>Сумма(РеальнаяСтоимостьАналога)</expression>
+		<group>Аналоги</group>
+		<group>НаборАналогов</group>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>На дату</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Остатки аналогов на складах</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Склад</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Материал</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Аналог</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ХарактеристикаАналога</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ХарактеристикаМатериала</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Материалы</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОстатокМатериалов</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Остаток</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СтоимостьМатериалов</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Стоимость</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Аналоги</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОстатокАналогов</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Остаток</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СтоимостьАналогов</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Стоимость</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfNextDay</v8:variant>
+					</dcscor:value>
+					<dcsset:viewMode>Normal</dcsset:viewMode>
+					<dcsset:userSettingID>aaf5cd5c-c8d5-4dcb-b68e-7065142909f5</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Склад</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ВидОперации</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийУстановкиАналогов.Единичный</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Output</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Заголовок</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Остатки номенклатуры по варианту замены "Единичный"</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Материал</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ХарактеристикаМатериала</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Материал</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ХарактеристикаМатериала</dcsset:field>
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Характеристика</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Материалы</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ОстатокМатериалов</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Остаток</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СтоимостьМатериалов</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Стоимость</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:placement>Auto</dcsset:placement>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Аналоги</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+								<dcsset:use>false</dcsset:use>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Аналоги</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Аналоги</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ОстатокАналогов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Остаток</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>СтоимостьАналогов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Стоимость</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:placement>Auto</dcsset:placement>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:conditionalAppearance>
+							<dcsset:item>
+								<dcsset:selection/>
+								<dcsset:filter/>
+								<dcsset:appearance>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>ЦветФона</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Color">style:ReportGroup2BackColor</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>ЦветТекста</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Color">#64512D</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>ЦветВДиаграмме</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Color">#000000</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>Шрифт</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									</dcscor:item>
+								</dcsset:appearance>
+								<dcsset:useInHierarchicalGroup>DontUse</dcsset:useInHierarchicalGroup>
+								<dcsset:useInOverall>DontUse</dcsset:useInOverall>
+								<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+								<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+								<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+								<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+								<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+								<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+								<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+							</dcsset:item>
+						</dcsset:conditionalAppearance>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>Аналог</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>ХарактеристикаАналога</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+									<dcsset:use>false</dcsset:use>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>Аналог</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ХарактеристикаАналога</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Характеристика</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Аналоги</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>ОстатокАналогов</dcsset:field>
+										<dcsset:lwsTitle>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Остаток</v8:content>
+											</v8:item>
+										</dcsset:lwsTitle>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>СтоимостьАналогов</dcsset:field>
+										<dcsset:lwsTitle>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Стоимость</v8:content>
+											</v8:item>
+										</dcsset:lwsTitle>
+									</dcsset:item>
+									<dcsset:placement>Auto</dcsset:placement>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:outputParameters>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>Заголовок</dcscor:parameter>
+									<dcscor:value xsi:type="v8:LocalStringType"/>
+								</dcscor:item>
+							</dcsset:outputParameters>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Склад</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ВидОперации</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийУстановкиАналогов.Групповой</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Output</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Заголовок</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Остатки номенклатуры по варианту замены "Групповой"</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>НаборМатериалов</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>НаборМатериалов</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+							<dcsset:lwsTitle>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Материалы</v8:content>
+								</v8:item>
+							</dcsset:lwsTitle>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ОстатокМатериалов</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Остаток</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>СтоимостьМатериалов</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Стоимость</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:placement>Auto</dcsset:placement>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>НаборМатериалов</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Текст</dcscor:parameter>
+									<dcscor:value xsi:type="v8:LocalStringType">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Набор материалов</v8:content>
+										</v8:item>
+									</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+					</dcsset:conditionalAppearance>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Материал</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>ХарактеристикаМатериала</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+								<dcsset:use>false</dcsset:use>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Материал</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>ХарактеристикаМатериала</dcsset:field>
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Характеристика</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Материалы</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ОстатокМатериалов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Остаток</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>СтоимостьМатериалов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Стоимость</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:placement>Auto</dcsset:placement>
+							</dcsset:item>
+						</dcsset:selection>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>НаборАналогов</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+								<dcsset:use>false</dcsset:use>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>НаборАналогов</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+								<dcsset:lwsTitle>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Аналоги</v8:content>
+									</v8:item>
+								</dcsset:lwsTitle>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ОстатокАналогов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Остаток</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>СтоимостьАналогов</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Стоимость</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:placement>Auto</dcsset:placement>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:conditionalAppearance>
+							<dcsset:item>
+								<dcsset:selection>
+									<dcsset:item>
+										<dcsset:field>НаборАналогов</dcsset:field>
+									</dcsset:item>
+								</dcsset:selection>
+								<dcsset:filter/>
+								<dcsset:appearance>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>Текст</dcscor:parameter>
+										<dcscor:value xsi:type="v8:LocalStringType">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Набор аналогов</v8:content>
+											</v8:item>
+										</dcscor:value>
+									</dcscor:item>
+								</dcsset:appearance>
+							</dcsset:item>
+							<dcsset:item>
+								<dcsset:selection/>
+								<dcsset:filter/>
+								<dcsset:appearance>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>ЦветТекста</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Color">#64512D</dcscor:value>
+									</dcscor:item>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>Шрифт</dcscor:parameter>
+										<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									</dcscor:item>
+								</dcsset:appearance>
+								<dcsset:useInHierarchicalGroup>DontUse</dcsset:useInHierarchicalGroup>
+								<dcsset:useInOverall>DontUse</dcsset:useInOverall>
+								<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+								<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+								<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+								<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+								<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+								<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+								<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+							</dcsset:item>
+							<dcsset:item>
+								<dcsset:selection>
+									<dcsset:item>
+										<dcsset:field>НаборАналогов</dcsset:field>
+									</dcsset:item>
+								</dcsset:selection>
+								<dcsset:filter/>
+								<dcsset:appearance>
+									<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+										<dcscor:parameter>АвтоОтступ</dcscor:parameter>
+										<dcscor:value xsi:type="xs:decimal">3</dcscor:value>
+									</dcscor:item>
+								</dcsset:appearance>
+								<dcsset:useInHierarchicalGroup>DontUse</dcsset:useInHierarchicalGroup>
+								<dcsset:useInOverall>DontUse</dcsset:useInOverall>
+								<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+								<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+								<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+								<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+								<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+								<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+								<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+							</dcsset:item>
+						</dcsset:conditionalAppearance>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>Аналог</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:field>ХарактеристикаАналога</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+									<dcsset:use>false</dcsset:use>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>Аналог</dcsset:field>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemField">
+									<dcsset:field>ХарактеристикаАналога</dcsset:field>
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Характеристика</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+								</dcsset:item>
+								<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+									<dcsset:lwsTitle>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Аналоги</v8:content>
+										</v8:item>
+									</dcsset:lwsTitle>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>ОстатокАналогов</dcsset:field>
+										<dcsset:lwsTitle>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Остаток</v8:content>
+											</v8:item>
+										</dcsset:lwsTitle>
+									</dcsset:item>
+									<dcsset:item xsi:type="dcsset:SelectedItemField">
+										<dcsset:field>СтоимостьАналогов</dcsset:field>
+										<dcsset:lwsTitle>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Стоимость</v8:content>
+											</v8:item>
+										</dcsset:lwsTitle>
+									</dcsset:item>
+									<dcsset:placement>Auto</dcsset:placement>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:conditionalAppearance>
+								<dcsset:item>
+									<dcsset:selection>
+										<dcsset:item>
+											<dcsset:field>Аналог</dcsset:field>
+										</dcsset:item>
+									</dcsset:selection>
+									<dcsset:filter/>
+									<dcsset:appearance>
+										<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+											<dcscor:parameter>АвтоОтступ</dcscor:parameter>
+											<dcscor:value xsi:type="xs:decimal">2.8</dcscor:value>
+										</dcscor:item>
+									</dcsset:appearance>
+								</dcsset:item>
+							</dcsset:conditionalAppearance>
+							<dcsset:outputParameters>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:use>false</dcscor:use>
+									<dcscor:parameter>Заголовок</dcscor:parameter>
+									<dcscor:value xsi:type="v8:LocalStringType"/>
+								</dcscor:item>
+							</dcsset:outputParameters>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

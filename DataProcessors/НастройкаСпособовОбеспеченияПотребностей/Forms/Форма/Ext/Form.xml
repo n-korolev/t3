@@ -1,0 +1,1453 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CommandBar name="ГруппаСхемаОбеспечения" id="1212">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа схема обеспечения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа схема обеспечения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСхемаОбеспеченияРасширеннаяПодсказка" id="1213"/>
+			<ChildItems>
+				<Button name="ФормаЗаписатьИЗакрыть" id="1216">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+					<BorderColor>style:ButtonBorderColor</BorderColor>
+					<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="1217"/>
+				</Button>
+				<Button name="ФормаЗаписать" id="1214">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.Записать</CommandName>
+					<ExtendedTooltip name="ФормаЗаписатьРасширеннаяПодсказка" id="1215"/>
+				</Button>
+				<Button name="Справка" id="1176">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.StandardCommand.Help</CommandName>
+					<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="1177"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="ШапкаСхемыОбеспечения" id="683">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Header</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаСхемыОбеспеченияРасширеннаяПодсказка" id="684"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНаименование" id="685">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Description</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ChildItemsWidth>LeftNarrow</ChildItemsWidth>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="686"/>
+					<ChildItems>
+						<InputField name="Наименование" id="687">
+							<DataPath>СхемаОбеспечения.Description</DataPath>
+							<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="688"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="689"/>
+							<Events>
+								<Event name="OnChange">НаименованиеПриИзменении</Event>
+								<Event name="TextEditEnd">НаименованиеОкончаниеВводаТекста</Event>
+							</Events>
+						</InputField>
+						<LabelDecoration name="НадписьИспользованиеСхемы" id="690">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Используется для товаров (всего: -).</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Used for goods (total: -).</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьИспользованиеСхемыКонтекстноеМеню" id="691"/>
+							<ExtendedTooltip name="НадписьИспользованиеСхемыРасширеннаяПодсказка" id="692"/>
+							<Events>
+								<Event name="URLProcessing">НадписьИспользованиеСхемыОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="СтраницыПараметрыОбеспечения" id="516">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы параметры обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Pages supply parameters</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыПараметрыОбеспеченияРасширеннаяПодсказка" id="517"/>
+			<ChildItems>
+				<Page name="СтраницаСпособыОбеспеченияСклада" id="520">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способы обеспечения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Procurement strategy</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаСпособыОбеспеченияСкладаРасширеннаяПодсказка" id="521"/>
+					<ChildItems>
+						<CheckBoxField name="ТолькоОбеспечиваемаяНоменклатура" id="1165">
+							<DataPath>ТолькоОбеспечиваемаяНоменклатура</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТолькоОбеспечиваемаяНоменклатураКонтекстноеМеню" id="1166"/>
+							<ExtendedTooltip name="ТолькоОбеспечиваемаяНоменклатураРасширеннаяПодсказка" id="1167"/>
+							<Events>
+								<Event name="OnChange">ТолькоОбеспечиваемаяНоменклатураПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ШапкаСпискаСпособовОбеспеченияСклада" id="1198">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Шапка списка способов обеспечения склада</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Header of list of warehouse procurement strategy</v8:content>
+								</v8:item>
+							</Title>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ШапкаСпискаСпособовОбеспеченияСкладаРасширеннаяПодсказка" id="1199"/>
+							<ChildItems>
+								<CommandBar name="КоманднаяПанельСпискаСпособовОбеспеченияСклада" id="1196">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель списка способов обеспечения склада</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Command bar of list of warehouse procurement strategy</v8:content>
+										</v8:item>
+									</Title>
+									<CommandSource>Item.СписокСпособовОбеспеченияСклада</CommandSource>
+									<ExtendedTooltip name="КоманднаяПанельСпискаСпособовОбеспеченияСкладаРасширеннаяПодсказка" id="1197"/>
+									<ChildItems>
+										<ButtonGroup name="КомандыУстановкиСпособаОбеспеченияСклада" id="1085">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Команды установки способа обеспечения склада</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Commands of setting warehouse procurement strategy</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КомандыУстановкиСпособаОбеспеченияСкладаРасширеннаяПодсказка" id="1086"/>
+											<ChildItems>
+												<Button name="СписокСпособовОбеспеченияСкладаЗаполнитьСпособОбеспечения" id="783">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ЗаполнитьСпособОбеспеченияСклада</CommandName>
+													<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаЗаполнитьСпособОбеспеченияРасширеннаяПодсказка" id="784"/>
+												</Button>
+												<Button name="СписокСпособовОбеспеченияСкладаОчиститьСпособОбеспечения" id="785">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ОчиститьСпособОбеспеченияСклада</CommandName>
+													<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаОчиститьСпособОбеспеченияРасширеннаяПодсказка" id="786"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+										<ButtonGroup name="КомандыФормыСпособовОбеспеченияСклада" id="1180">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Команды формы способов обеспечения склада</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Commands of warehouse procurement strategy form</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КомандыФормыСпособовОбеспеченияСкладаРасширеннаяПодсказка" id="1181"/>
+											<ChildItems>
+												<Button name="СписокСпособовОбеспеченияСкладаИзменитьФорму" id="1178">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+													<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаИзменитьФормуРасширеннаяПодсказка" id="1179"/>
+												</Button>
+												<Button name="СписокСпособовОбеспеченияСкладаОткрытьСправкуОбработки" id="1111">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ОткрытьСправкуОбработки</CommandName>
+													<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+													<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаОткрытьСправкуОбработкиРасширеннаяПодсказка" id="1112"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+									</ChildItems>
+								</CommandBar>
+								<Button name="СписокСпособовОбеспеченияСкладаОткрытьСправкуОбработкиКнопка" id="1200">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ОткрытьСправкуОбработки</CommandName>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаОткрытьСправкуОбработкиКнопкаРасширеннаяПодсказка" id="1201"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПользовательскихНастроекСпособовОбеспеченияСклада" id="1161">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пользовательских настроек способов обеспечения склада</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>User settings of warehouse procurement strategies</v8:content>
+								</v8:item>
+							</Title>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПользовательскихНастроекСпособовОбеспеченияСкладаРасширеннаяПодсказка" id="1162"/>
+						</UsualGroup>
+						<Table name="СписокСпособовОбеспеченияСклада" id="1113">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокСпособовОбеспеченияСклада</DataPath>
+							<RowPictureDataPath>~СписокСпособовОбеспеченияСклада.DefaultPicture</RowPictureDataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список способов обеспечения склада</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>List of warehouse procurement strategy</v8:content>
+								</v8:item>
+							</Title>
+							<SearchStringLocation>CommandBar</SearchStringLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<UserSettingsGroup>ГруппаПользовательскихНастроекСпособовОбеспеченияСклада</UserSettingsGroup>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокСпособовОбеспеченияСкладаКонтекстноеМеню" id="1114">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<ButtonGroup name="КонтекстноеМенюКомандыУстановкиСпособаОбеспеченияСклада" id="1091">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Контекстное меню команды установки способа обеспечения склада</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Context menu commands of setting warehouse procurement strategy</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="КонтекстноеМенюКомандыУстановкиСпособаОбеспеченияСкладаРасширеннаяПодсказка" id="1092"/>
+										<ChildItems>
+											<Button name="СписокСпособовОбеспеченияСкладаКонтекстноеМенюЗаполнитьСпособОбеспеченияСклада" id="1057">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСпособОбеспеченияСклада</CommandName>
+												<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаКонтекстноеМенюЗаполнитьСпособОбеспеченияСкладаРасширеннаяПодсказка" id="1058"/>
+											</Button>
+											<Button name="СписокСпособовОбеспеченияСкладаКонтекстноеМенюОчиститьСпособОбеспеченияСклада" id="1059">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОчиститьСпособОбеспеченияСклада</CommandName>
+												<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаКонтекстноеМенюОчиститьСпособОбеспеченияСкладаРасширеннаяПодсказка" id="1060"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="КонтекстноеМенюСтандартныеКоманды" id="1163">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Контекстное меню стандартные команды</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>en</v8:lang>
+												<v8:content>Context menu standard commands</v8:content>
+											</v8:item>
+										</Title>
+										<CommandSource>Item.СписокСпособовОбеспеченияСклада</CommandSource>
+										<ExtendedTooltip name="КонтекстноеМенюСтандартныеКомандыРасширеннаяПодсказка" id="1164"/>
+									</ButtonGroup>
+								</ChildItems>
+							</ContextMenu>
+							<AutoCommandBar name="СписокСпособовОбеспеченияСкладаКоманднаяПанель" id="1115"/>
+							<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаРасширеннаяПодсказка" id="1116"/>
+							<SearchStringAddition name="СписокСпособовОбеспеченияСкладаСтрокаПоиска" id="1117">
+								<AdditionSource>
+									<Item>СписокСпособовОбеспеченияСклада</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокСпособовОбеспеченияСкладаСтрокаПоискаКонтекстноеМеню" id="1118"/>
+								<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСтрокаПоискаРасширеннаяПодсказка" id="1119"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокСпособовОбеспеченияСкладаСостояниеПросмотра" id="1120">
+								<AdditionSource>
+									<Item>СписокСпособовОбеспеченияСклада</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<HorizontalLocation>Left</HorizontalLocation>
+								<ContextMenu name="СписокСпособовОбеспеченияСкладаСостояниеПросмотраКонтекстноеМеню" id="1121"/>
+								<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСостояниеПросмотраРасширеннаяПодсказка" id="1122"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокСпособовОбеспеченияСкладаУправлениеПоиском" id="1123">
+								<AdditionSource>
+									<Item>СписокСпособовОбеспеченияСклада</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокСпособовОбеспеченияСкладаУправлениеПоискомКонтекстноеМеню" id="1124"/>
+								<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаУправлениеПоискомРасширеннаяПодсказка" id="1125"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">СписокСпособовОбеспеченияСкладаВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="СписокСпособовОбеспеченияСкладаНоменклатура" id="1132">
+									<DataPath>СписокСпособовОбеспеченияСклада.Номенклатура</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Номенклатура</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Items</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СписокСпособовОбеспеченияСкладаНоменклатураКонтекстноеМеню" id="1133"/>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаНоменклатураРасширеннаяПодсказка" id="1134"/>
+								</LabelField>
+								<LabelField name="СписокСпособовОбеспеченияСкладаХарактеристика" id="1153">
+									<DataPath>СписокСпособовОбеспеченияСклада.Характеристика</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Характеристика</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Variant</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СписокСпособовОбеспеченияСкладаХарактеристикаКонтекстноеМеню" id="1154"/>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаХарактеристикаРасширеннаяПодсказка" id="1155"/>
+								</LabelField>
+								<InputField name="СписокСпособовОбеспеченияСкладаИндивидуальнаяНастройка" id="1126">
+									<DataPath>СписокСпособовОбеспеченияСклада.ИсточникНастройки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Источник настройки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Setting source</v8:content>
+										</v8:item>
+									</Title>
+									<Width>5</Width>
+									<ContextMenu name="СписокСпособовОбеспеченияСкладаИндивидуальнаяНастройкаКонтекстноеМеню" id="1127"/>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаИндивидуальнаяНастройкаРасширеннаяПодсказка" id="1128"/>
+								</InputField>
+								<ColumnGroup name="СписокСпособовОбеспеченияСкладаСхемаСпособ" id="1159">
+									<EnableContentChange>true</EnableContentChange>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список способов обеспечения склада схема способ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>List of warehouse fulfillment methods scheme method</v8:content>
+										</v8:item>
+									</Title>
+									<Group>InCell</Group>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСхемаСпособРасширеннаяПодсказка" id="1160"/>
+									<ChildItems>
+										<LabelField name="СписокСпособовОбеспеченияСкладаСхемаОбеспечения" id="1144">
+											<DataPath>СписокСпособовОбеспеченияСклада.СхемаОбеспечения</DataPath>
+											<ContextMenu name="СписокСпособовОбеспеченияСкладаСхемаОбеспеченияКонтекстноеМеню" id="1145"/>
+											<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСхемаОбеспеченияРасширеннаяПодсказка" id="1146"/>
+										</LabelField>
+										<LabelField name="СписокСпособовОбеспеченияСкладаСпособОбеспечения" id="1138">
+											<DataPath>СписокСпособовОбеспеченияСклада.СпособОбеспечения</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Способ обеспечения</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Procurement strategy</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="СписокСпособовОбеспеченияСкладаСпособОбеспеченияКонтекстноеМеню" id="1139"/>
+											<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСпособОбеспеченияРасширеннаяПодсказка" id="1140"/>
+										</LabelField>
+									</ChildItems>
+								</ColumnGroup>
+								<LabelField name="СписокСпособовОбеспеченияСкладаИсточникОбеспечения" id="1129">
+									<DataPath>СписокСпособовОбеспеченияСклада.ИсточникОбеспечения</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Источник обеспечения</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Source of supply</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СписокСпособовОбеспеченияСкладаИсточникОбеспеченияКонтекстноеМеню" id="1130"/>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаИсточникОбеспеченияРасширеннаяПодсказка" id="1131"/>
+								</LabelField>
+								<LabelField name="СписокСпособовОбеспеченияСкладаСрокПоставки" id="1156">
+									<DataPath>СписокСпособовОбеспеченияСклада.СрокПоставки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Срок поставки, дн.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Delivery period, days</v8:content>
+										</v8:item>
+									</Title>
+									<Width>5</Width>
+									<ContextMenu name="СписокСпособовОбеспеченияСкладаСрокПоставкиКонтекстноеМеню" id="1157"/>
+									<ExtendedTooltip name="СписокСпособовОбеспеченияСкладаСрокПоставкиРасширеннаяПодсказка" id="1158"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаСпособыОбеспеченияНоменклатурой" id="554">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Warehouses</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаСпособыОбеспеченияНоменклатуройРасширеннаяПодсказка" id="555"/>
+					<ChildItems>
+						<UsualGroup name="ОтборПоХарактеристике" id="1189">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отбор по характеристике</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Filter by variant</v8:content>
+								</v8:item>
+							</Title>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ОтборПоХарактеристикеРасширеннаяПодсказка" id="1190"/>
+							<ChildItems>
+								<InputField name="Характеристика" id="740">
+									<DataPath>ОтборХарактеристика</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Характеристика</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Variant</v8:content>
+										</v8:item>
+									</Title>
+									<ClearButton>true</ClearButton>
+									<OpenButton>false</OpenButton>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">ОтборНоменклатура</xr:DataPath>
+											<xr:ValueChange>DontChange</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="ХарактеристикаКонтекстноеМеню" id="741"/>
+									<ExtendedTooltip name="ХарактеристикаРасширеннаяПодсказка" id="742"/>
+									<Events>
+										<Event name="OnChange">ХарактеристикаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelField name="СостояниеДоступностиИзмененияСпособа" id="1191">
+									<DataPath>СостояниеДоступностиИзмененияСпособа</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>55</MaxWidth>
+									<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+									<ContextMenu name="СостояниеДоступностиИзмененияСпособаКонтекстноеМеню" id="1192"/>
+									<ExtendedTooltip name="СостояниеДоступностиИзмененияСпособаРасширеннаяПодсказка" id="1193"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ШапкаСпискаСпособовОбеспечения" id="556">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Шапка списка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>List header</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ШапкаСпискаСпособовОбеспеченияРасширеннаяПодсказка" id="557"/>
+							<ChildItems>
+								<CommandBar name="КомандыСпискаСклады" id="563">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Команды списка склады</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Commands of the warehouses list</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандыСпискаСкладыРасширеннаяПодсказка" id="564"/>
+									<ChildItems>
+										<ButtonGroup name="КомандыУстановкиСпособаОбеспеченияНоменклатурой" id="919">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Команды установки способа обеспечения номенклатурой</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Commands of setting product procurement strategy</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КомандыУстановкиСпособаОбеспеченияНоменклатуройРасширеннаяПодсказка" id="920"/>
+											<ChildItems>
+												<Button name="ЗаполнитьСпособОбеспеченияНоменклатурой" id="565">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ЗаполнитьСпособОбеспеченияНоменклатурой</CommandName>
+													<ExtendedTooltip name="ЗаполнитьСпособОбеспеченияНоменклатуройРасширеннаяПодсказка" id="566"/>
+												</Button>
+												<Button name="ОчиститьСпособОбеспеченияНоменклатурой" id="567">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ОчиститьСпособОбеспеченияНоменклатурой</CommandName>
+													<ExtendedTooltip name="ОчиститьСпособОбеспеченияНоменклатуройРасширеннаяПодсказка" id="568"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+										<Button name="ОбновитьСписокДерево" id="911">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.ОбновитьСписокДерево</CommandName>
+											<ExtendedTooltip name="ОбновитьСписокДеревоРасширеннаяПодсказка" id="912"/>
+										</Button>
+										<ButtonGroup name="КомандыФормыСпособовОбеспеченияНоменклатурой" id="1182">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Команды формы способов обеспечения номенклатурой</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Commands forms of product procurement strategy</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КомандыФормыСпособовОбеспеченияНоменклатуройРасширеннаяПодсказка" id="1183"/>
+											<ChildItems>
+												<Button name="ИзменитьФорму1" id="1184">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+													<ExtendedTooltip name="ИзменитьФорму1РасширеннаяПодсказка" id="1185"/>
+												</Button>
+												<Button name="ОткрытьСправку" id="1109">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ОткрытьСправкуОбработки</CommandName>
+													<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+													<ExtendedTooltip name="ОткрытьСправкуРасширеннаяПодсказка" id="1110"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+									</ChildItems>
+								</CommandBar>
+								<Button name="ОткрытьСправкуКнопка" id="1194">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ОткрытьСправкуОбработки</CommandName>
+									<ExtendedTooltip name="ОткрытьСправкуКнопкаРасширеннаяПодсказка" id="1195"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Pages name="СтраницыРежимОтображения" id="569">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страницы режим отображения</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Pages display mode</v8:content>
+								</v8:item>
+							</Title>
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="СтраницыРежимОтображенияРасширеннаяПодсказка" id="570"/>
+							<ChildItems>
+								<Page name="СтраницаСклады" id="601">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страница склады</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Page warehouses</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="СтраницаСкладыРасширеннаяПодсказка" id="602"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаПользовательскихНастроекСпискаСпособовОбеспечения" id="603">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пользовательских настроек списка способов обеспечения</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>User settings of procurement strategies list</v8:content>
+												</v8:item>
+											</Title>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПользовательскихНастроекСпискаСпособовОбеспеченияРасширеннаяПодсказка" id="604"/>
+										</UsualGroup>
+										<Table name="СписокСкладов" id="605">
+											<ReadOnly>true</ReadOnly>
+											<ChangeRowSet>false</ChangeRowSet>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>СписокСкладов</DataPath>
+											<RowPictureDataPath>СписокСкладов.DefaultPicture</RowPictureDataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список складов</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>en</v8:lang>
+													<v8:content>Warehouse list</v8:content>
+												</v8:item>
+											</Title>
+											<CommandSet>
+												<ExcludedCommand>Change</ExcludedCommand>
+											</CommandSet>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<UserSettingsGroup>ГруппаПользовательскихНастроекСпискаСпособовОбеспечения</UserSettingsGroup>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="СписокСкладовКонтекстноеМеню" id="606">
+												<ChildItems>
+													<ButtonGroup name="СписокСкладовКонтекстноеМенюКомандыУстановкиСпособаОбеспеченияНоменклатурой" id="1099">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Список складов контекстное меню команды установки способа обеспечения номенклатурой</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>en</v8:lang>
+																<v8:content>Warehouse list context menu setting commands of product procurement strategy</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="СписокСкладовКонтекстноеМенюКомандыУстановкиСпособаОбеспеченияНоменклатуройРасширеннаяПодсказка" id="1100"/>
+														<ChildItems>
+															<Button name="СписокСкладовКонтекстноеМенюЗаполнитьСпособОбеспеченияНоменклатурой" id="1073">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.ЗаполнитьСпособОбеспеченияНоменклатурой</CommandName>
+																<ExtendedTooltip name="СписокСкладовКонтекстноеМенюЗаполнитьСпособОбеспеченияНоменклатуройРасширеннаяПодсказка" id="1074"/>
+															</Button>
+															<Button name="СписокСкладовКонтекстноеМенюОчиститьСпособОбеспеченияНоменклатурой" id="1075">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.ОчиститьСпособОбеспеченияНоменклатурой</CommandName>
+																<ExtendedTooltip name="СписокСкладовКонтекстноеМенюОчиститьСпособОбеспеченияНоменклатуройРасширеннаяПодсказка" id="1076"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+													<ButtonGroup name="СписокСкладовКонтекстноеМенюГруппаНастройкаСписка" id="636">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Список складов контекстное меню группа настройка списка</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>en</v8:lang>
+																<v8:content>Warehouse list context menu group list configuration</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="СписокСкладовКонтекстноеМенюГруппаНастройкаСпискаРасширеннаяПодсказка" id="637"/>
+														<ChildItems>
+															<Button name="СписокСкладовКонтекстноеМенюНастройкаСписка" id="638">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.СписокСкладов.StandardCommand.ListSettings</CommandName>
+																<ExtendedTooltip name="СписокСкладовКонтекстноеМенюНастройкаСпискаРасширеннаяПодсказка" id="639"/>
+															</Button>
+															<Button name="СписокКонтекстноеМенюЗагрузитьНастройкиДинамическогоСписка" id="640">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.СписокСкладов.StandardCommand.LoadDynamicListSettings</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюЗагрузитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="641"/>
+															</Button>
+															<Button name="СписокКонтекстноеМенюСохранитьНастройкиДинамическогоСписка" id="642">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.СписокСкладов.StandardCommand.SaveDynamicListSettings</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюСохранитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="643"/>
+															</Button>
+															<Button name="СписокКонтекстноеМенюСтандартныеНастройкиДинамическогоСписка" id="644">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.СписокСкладов.StandardCommand.DynamicListStandardSettings</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="645"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+													<Button name="СписокКонтекстноеМенюВывестиСписок" id="646">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.СписокСкладов.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="647"/>
+													</Button>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="СписокСкладовКоманднаяПанель" id="607">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="СписокСкладовРасширеннаяПодсказка" id="608"/>
+											<SearchStringAddition name="СписокСкладовСтрокаПоиска" id="609">
+												<AdditionSource>
+													<Item>СписокСкладов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="СписокСкладовСтрокаПоискаКонтекстноеМеню" id="610"/>
+												<ExtendedTooltip name="СписокСкладовСтрокаПоискаРасширеннаяПодсказка" id="611"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="СписокСкладовСостояниеПросмотра" id="612">
+												<AdditionSource>
+													<Item>СписокСкладов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<HorizontalLocation>Left</HorizontalLocation>
+												<ContextMenu name="СписокСкладовСостояниеПросмотраКонтекстноеМеню" id="613"/>
+												<ExtendedTooltip name="СписокСкладовСостояниеПросмотраРасширеннаяПодсказка" id="614"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="СписокСкладовУправлениеПоиском" id="615">
+												<AdditionSource>
+													<Item>СписокСкладов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="СписокСкладовУправлениеПоискомКонтекстноеМеню" id="616"/>
+												<ExtendedTooltip name="СписокСкладовУправлениеПоискомРасширеннаяПодсказка" id="617"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">СписокСкладовВыбор</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="СписокСкладовСклад" id="663">
+													<DataPath>СписокСкладов.Склад</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Склад</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Warehouse</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СписокСкладовСкладКонтекстноеМеню" id="664"/>
+													<ExtendedTooltip name="СписокСкладовСкладРасширеннаяПодсказка" id="665"/>
+												</LabelField>
+												<LabelField name="СписокСкладовФорматМагазина" id="666">
+													<DataPath>~СписокСкладов.ФорматМагазина</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Формат магазина (склада)</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Store (warehouse) format</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СписокСкладовФорматМагазинаКонтекстноеМеню" id="667"/>
+													<ExtendedTooltip name="СписокСкладовФорматМагазинаРасширеннаяПодсказка" id="668"/>
+												</LabelField>
+												<InputField name="СписокСкладовЕстьНастройкаДляТовара" id="1106">
+													<DataPath>СписокСкладов.ЕстьНастройкаДляТовара</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Источник настройки</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Setting source</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<ContextMenu name="СписокСкладовЕстьНастройкаДляТовараКонтекстноеМеню" id="1107"/>
+													<ExtendedTooltip name="СписокСкладовЕстьНастройкаДляТовараРасширеннаяПодсказка" id="1108"/>
+												</InputField>
+												<LabelField name="СписокСкладовСпособОбеспечения" id="669">
+													<DataPath>СписокСкладов.СпособОбеспечения</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Способ обеспечения потребностей</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Procurement strategy</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СписокСкладовСпособОбеспеченияКонтекстноеМеню" id="670"/>
+													<ExtendedTooltip name="СписокСкладовСпособОбеспеченияРасширеннаяПодсказка" id="671"/>
+												</LabelField>
+												<LabelField name="СписокСкладовИсточникОбеспечения" id="672">
+													<DataPath>СписокСкладов.ИсточникОбеспечения</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Источник обеспечения</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Source of supply</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СписокСкладовИсточникОбеспеченияКонтекстноеМеню" id="673"/>
+													<ExtendedTooltip name="СписокСкладовИсточникОбеспеченияРасширеннаяПодсказка" id="674"/>
+												</LabelField>
+												<LabelField name="СписокСкладовСрокПоставки" id="675">
+													<DataPath>СписокСкладов.СрокПоставки</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Срок поставки, дн</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>en</v8:lang>
+															<v8:content>Delivery period, days</v8:content>
+														</v8:item>
+													</Title>
+													<Width>5</Width>
+													<HorizontalStretch>true</HorizontalStretch>
+													<ContextMenu name="СписокСкладовСрокПоставкиКонтекстноеМеню" id="676"/>
+													<ExtendedTooltip name="СписокСкладовСрокПоставкиРасширеннаяПодсказка" id="677"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<CommandBar name="КоманднаяПанельСхемыОбеспечения" id="693">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель схемы обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Command bar supply schemes</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalLocation>Right</HorizontalLocation>
+			<ExtendedTooltip name="КоманднаяПанельСхемыОбеспеченияРасширеннаяПодсказка" id="694"/>
+			<ChildItems>
+				<Button name="Закрыть" id="1210">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.StandardCommand.Close</CommandName>
+					<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="1211"/>
+				</Button>
+				<Button name="Справка1" id="1218">
+					<Type>CommandBarButton</Type>
+					<Visible>false</Visible>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<CommandName>Form.StandardCommand.Help</CommandName>
+					<ExtendedTooltip name="Справка1РасширеннаяПодсказка" id="1219"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Отображение" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отображать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Show</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокСкладов" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>List</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>~СписокСкладов.ЕстьНастройкаДляФормата</Field>
+				<Field>~СписокСкладов.ЕстьФормат</Field>
+				<Field>СписокСкладов.ЕстьНастройкаДляСклада</Field>
+				<Field>СписокСкладов.Склад</Field>
+				<Field>СписокСкладов.ТипОбеспечения</Field>
+				<Field>СписокСкладов.ЭтоГруппа</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	СпрСклады.ЭтоГруппа       КАК ЭтоГруппа,
+	СпрСклады.Ссылка          КАК Склад,
+	ЕСТЬNULL(СпрСпособы.Ссылка, ЗНАЧЕНИЕ(Справочник.СпособыОбеспеченияПотребностей.ПустаяСсылка))        КАК СпособОбеспечения,
+	ЕСТЬNULL(СпрСпособы.ИсточникОбеспеченияПотребностей, НЕОПРЕДЕЛЕНО) КАК ИсточникОбеспечения,
+	ЕСТЬNULL(СпрСпособы.ТипОбеспечения, НЕОПРЕДЕЛЕНО) КАК ТипОбеспечения,
+	ЕСТЬNULL(СпрСпособы.СрокИсполненияЗаказа, 0)            КАК СрокПоставки,
+	//ЕстьNULL(ТаблицаУпаковки.УпаковкаЗаказа, ЗНАЧЕНИЕ(Справочник.УпаковкиЕдиницыИзмерения.ПустаяСсылка)) КАК УпаковкаЗаказа,
+	НЕ &amp;Номенклатура = ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка) КАК ЕстьТовар,
+	НЕ НастройкаДляТовара.СпособОбеспеченияПотребностей ЕСТЬ NULL  КАК ЕстьНастройкаДляТовара,
+	НЕ НастройкаДляСклада.СпособОбеспеченияПотребностей ЕСТЬ NULL КАК ЕстьНастройкаДляСклада
+	
+ИЗ
+	Справочник.Склады КАК СпрСклады
+	
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ВариантыОбеспеченияТоварами КАК НастройкаДляТовара
+		ПО &amp;Номенклатура &lt;&gt; ЗНАЧЕНИЕ(Справочник.Номенклатура.ПустаяСсылка)
+			И (НастройкаДляТовара.Номенклатура = &amp;Номенклатура)
+			И (НастройкаДляТовара.Характеристика = &amp;Характеристика)
+			И (НастройкаДляТовара.Склад = СпрСклады.Ссылка)
+			И (НастройкаДляТовара.РеквизитДопУпорядочивания = 1)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СхемыОбеспечения КАК НастройкаДляСклада
+		ПО (НастройкаДляСклада.Склад = СпрСклады.Ссылка)
+			И (НастройкаДляСклада.СхемаОбеспечения = &amp;СхемаОбеспечения)
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СпособыОбеспеченияПотребностей КАК СпрСпособы
+		ПО (СпрСпособы.Ссылка = ЕСТЬNULL(НастройкаДляТовара.СпособОбеспеченияПотребностей, НастройкаДляСклада.СпособОбеспеченияПотребностей))</QueryText>
+				<MainTable>Catalog.Склады</MainTable>
+				<AutoSaveUserSettings>false</AutoSaveUserSettings>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СхемаОбеспечения" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Схема обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Supply scheme</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogObject.СхемыОбеспечения</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ИзмененныеСклады" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Измененные склады</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Changed warehouses</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="ТолькоОбеспечиваемаяНоменклатура" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только обеспечиваемая номенклатура</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Only supplied products</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Контекст" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контекст</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Context</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокСпособовОбеспеченияСклада" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список способов обеспечения склада</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>List of warehouse procurement strategy</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>~СписокСпособовОбеспеченияСклада.УпаковкиИспользуются</Field>
+				<Field>СписокСпособовОбеспеченияСклада.Номенклатура</Field>
+				<Field>СписокСпособовОбеспеченияСклада.СпособОбеспечения</Field>
+				<Field>СписокСпособовОбеспеченияСклада.СхемаОбеспечения</Field>
+				<Field>СписокСпособовОбеспеченияСклада.ТипОбеспечения</Field>
+				<Field>СписокСпособовОбеспеченияСклада.Характеристика</Field>
+				<Field>СписокСпособовОбеспеченияСклада.ЭтоИндивидуальнаяНастройка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	СпрНоменклатура.Ссылка КАК Номенклатура,
+	ЕСТЬNULL(СпрХарактеристикиНоменклатуры.Ссылка, ЗНАЧЕНИЕ(Справочник.ХарактеристикиНоменклатуры.Пустаяссылка)) КАК Характеристика,
+	СпрНоменклатура.ИспользованиеХарактеристик &lt;&gt; ЗНАЧЕНИЕ(Перечисление.ВариантыИспользованияХарактеристикНоменклатуры.НеИспользовать) КАК ХарактеристикиИспользуются,
+	//СпрНоменклатура.ИспользоватьУпаковки КАК УпаковкиИспользуются,
+	СпрНоменклатура.СхемаОбеспечения КАК СхемаОбеспечения,
+	СпрСпособ.Ссылка КАК СпособОбеспечения,
+	СпрСпособ.ИсточникОбеспеченияПотребностей КАК ИсточникОбеспечения,
+	СпрСпособ.ТипОбеспечения КАК ТипОбеспечения,
+	СпрСпособ.СрокИсполненияЗаказа КАК СрокПоставки,
+	//СпрСпособ.ОбеспечиваемыйПериод КАК ОбеспечиваемыйПериод,
+	НЕ ТаблицаВариантыОбеспеченияТоварами.СпособОбеспеченияПотребностей ЕСТЬ NULL КАК ЭтоИндивидуальнаяНастройка,
+	ВЫБОР
+		КОГДА ТаблицаВариантыОбеспеченияТоварами.СпособОбеспеченияПотребностей ЕСТЬ NULL
+			ТОГДА &amp;ИсточникСхема
+		ИНАЧЕ &amp;ИсточникСпособ
+	КОНЕЦ КАК ИсточникНастройки
+	//ЕСТЬNULL(ТоварныеОграничения.УпаковкаЗаказа, ЗНАЧЕНИЕ(Справочник.УпаковкиЕдиницыИзмерения.ПустаяСсылка)) КАК УпаковкаЗаказа
+ИЗ
+	Справочник.Номенклатура КАК СпрНоменклатура
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ХарактеристикиНоменклатуры КАК СпрХарактеристикиНоменклатуры
+		ПО (СпрНоменклатура.ИспользованиеХарактеристик = ЗНАЧЕНИЕ(Перечисление.ВариантыИспользованияХарактеристикНоменклатуры.ИндивидуальныеДляНоменклатуры)
+					И СпрХарактеристикиНоменклатуры.Владелец = СпрНоменклатура.Ссылка
+				ИЛИ СпрНоменклатура.ИспользованиеХарактеристик = ЗНАЧЕНИЕ(Перечисление.ВариантыИспользованияХарактеристикНоменклатуры.ОбщиеДляВидаНоменклатуры)
+					И СпрХарактеристикиНоменклатуры.Владелец = СпрНоменклатура.ВидНоменклатуры)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ВариантыОбеспеченияТоварами КАК ТаблицаВариантыОбеспеченияТоварами
+		ПО (ТаблицаВариантыОбеспеченияТоварами.Номенклатура = СпрНоменклатура.Ссылка)
+			И (ТаблицаВариантыОбеспеченияТоварами.Характеристика = ЕСТЬNULL(СпрХарактеристикиНоменклатуры.Ссылка, ЗНАЧЕНИЕ(Справочник.ХарактеристикиНоменклатуры.Пустаяссылка)))
+			И (ТаблицаВариантыОбеспеченияТоварами.Склад = &amp;Склад)
+			И (ТаблицаВариантыОбеспеченияТоварами.РеквизитДопУпорядочивания = 1)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СхемыОбеспечения КАК ТаблицаСхемыОбеспеченияСкладов
+		ПО (ТаблицаСхемыОбеспеченияСкладов.СхемаОбеспечения = СпрНоменклатура.СхемаОбеспечения)
+			И (ТаблицаСхемыОбеспеченияСкладов.Склад = &amp;Склад)
+			И (ТаблицаВариантыОбеспеченияТоварами.Номенклатура ЕСТЬ NULL)
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СпособыОбеспеченияПотребностей КАК СпрСпособ
+		ПО (ЕСТЬNULL(ТаблицаСхемыОбеспеченияСкладов.СпособОбеспеченияПотребностей, ЕСТЬNULL(ТаблицаВариантыОбеспеченияТоварами.СпособОбеспеченияПотребностей, ЗНАЧЕНИЕ(Справочник.СпособыОбеспеченияПотребностей.ПустаяСсылка))) = СпрСпособ.Ссылка)
+ГДЕ
+	НЕ СпрНоменклатура.ЭтоГруппа
+	И СпрНоменклатура.ТипНоменклатуры В (ЗНАЧЕНИЕ(Перечисление.ТипыНоменклатуры.Товар), ЗНАЧЕНИЕ(Перечисление.ТипыНоменклатуры.МногооборотнаяТара))
+{ГДЕ
+	(&amp;ТолькоОбеспечиваемаяНоменклатура = (СпрСпособ.Ссылка &lt;&gt; ЗНАЧЕНИЕ(Справочник.СпособыОбеспеченияПотребностей.ПустаяСсылка)))}</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ОтборСклад" id="42">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборНоменклатура" id="43">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборХарактеристика" id="44">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборСхемаОбеспечения" id="45">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СхемыОбеспечения</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СостояниеДоступностиИзмененияСпособа" id="1">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="УстановкаСпособовДоступна" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установка способов доступна</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Method setting is available</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоСхемаОбеспечения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это схема обеспечения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьСпособОбеспеченияСклада" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить способ обеспечения...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Fill in procurement strategy...</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаполнитьСпособОбеспеченияСклада</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОчиститьСпособОбеспеченияСклада" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить способ обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Clear procurement strategy</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить индивидуальный способ обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Cancel the individual procurement strategy</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьСпособОбеспеченияСклада</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьСписокДерево" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Refresh</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Refresh</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>F5</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьСписокДерево</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьСпособОбеспеченияНоменклатурой" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить способ обеспечения...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Fill in procurement strategy...</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаполнитьСпособОбеспеченияНоменклатурой</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОчиститьСпособОбеспеченияНоменклатурой" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить способ обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Clear procurement strategy</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить индивидуальный способ обеспечения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Cancel the individual procurement strategy</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьСпособОбеспеченияНоменклатурой</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСправкуОбработки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Help</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть справку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Open information sheet</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Shortcut>F1</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.FormHelp</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытьСправкуОбработки</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Записать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Записать</Action>
+		</Command>
+		<Command name="ЗаписатьИЗакрыть" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьИЗакрыть</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="Отбор">
+			<Type/>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+		<Parameter name="Источник">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+	</Parameters>
+</Form>

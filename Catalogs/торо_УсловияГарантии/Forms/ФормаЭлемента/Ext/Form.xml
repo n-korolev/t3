@@ -1,0 +1,232 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<CheckBoxField name="ПроверятьНаработку" id="7">
+			<DataPath>Объект.ПроверятьНаработку</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроверятьНаработкуКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ПроверятьНаработкуРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ПроверятьНаработкуПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<UsualGroup name="ГруппаНаработка" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наработка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наработка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНаработкаРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<InputField name="ПоказательНаработки" id="10">
+					<DataPath>Объект.ПоказательНаработки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПоказательНаработкиКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПоказательНаработкиРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<UsualGroup name="ГруппаЗначениеНаработки" id="34">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа значение наработки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа значение наработки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЗначениеНаработкиРасширеннаяПодсказка" id="35"/>
+					<ChildItems>
+						<InputField name="ЗначениеНаработки" id="13">
+							<DataPath>Объект.ЗначениеНаработки</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ЗначениеНаработкиКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ЗначениеНаработкиРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<LabelField name="ПоказательНаработкиЕдиницаИзмерения" id="36">
+							<DataPath>Объект.ПоказательНаработки.ЕдиницаИзмерения</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ПоказательНаработкиЕдиницаИзмеренияКонтекстноеМеню" id="37"/>
+							<ExtendedTooltip name="ПоказательНаработкиЕдиницаИзмеренияРасширеннаяПодсказка" id="38"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="ПроверятьПериодГарантии" id="16">
+			<DataPath>Объект.ПроверятьПериодГарантии</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроверятьПериодГарантииКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПроверятьПериодГарантииРасширеннаяПодсказка" id="18"/>
+			<Events>
+				<Event name="OnChange">ПроверятьПериодГарантииПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<UsualGroup name="ГруппаПериодГарантии" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа период гарантии</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа период гарантии</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПериодГарантииРасширеннаяПодсказка" id="28"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДатаНачалаОкончания" id="29">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата начала окончания</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата начала окончания</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаНачалаОкончанияРасширеннаяПодсказка" id="30"/>
+					<ChildItems>
+						<InputField name="ДатаНачалаГарантии" id="19">
+							<DataPath>Объект.ДатаНачалаГарантии</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>12</Width>
+							<ContextMenu name="ДатаНачалаГарантииКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ДатаНачалаГарантииРасширеннаяПодсказка" id="21"/>
+							<Events>
+								<Event name="OnChange">ДатаНачалаГарантииПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДатаОкончанияГарантии" id="22">
+							<DataPath>Объект.ДатаОкончанияГарантии</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>12</Width>
+							<ContextMenu name="ДатаОкончанияГарантииКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ДатаОкончанияГарантииРасширеннаяПодсказка" id="24"/>
+							<Events>
+								<Event name="OnChange">ДатаОкончанияГарантииПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПродолжительность" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа продолжительность</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа продолжительность</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПродолжительностьРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<InputField name="ПродолжительностьГарантии" id="31">
+							<DataPath>ПродолжительностьГарантии</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ПродолжительностьГарантииКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ПродолжительностьГарантииРасширеннаяПодсказка" id="33"/>
+							<Events>
+								<Event name="OnChange">ПродолжительностьГарантииПриИзменении</Event>
+							</Events>
+						</InputField>
+						<LabelDecoration name="ДекорацияДней" id="41">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>дней</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияДнейКонтекстноеМеню" id="42"/>
+							<ExtendedTooltip name="ДекорацияДнейРасширеннаяПодсказка" id="43"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_УсловияГарантии</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПродолжительностьГарантии" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продолжительность</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>DontUse</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="РемонтыОборудования_ID" id="7">
+			<DataPath>Объект.РемонтыОборудования_ID</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РемонтыОборудования_IDКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РемонтыОборудования_IDРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ДокументПлана" id="10">
+			<DataPath>Объект.ДокументПлана</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДокументПланаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ДокументПланаРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ОбъектРемонта" id="13">
+			<DataPath>Объект.ОбъектРемонта</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<Page name="ГруппаТехОперации" id="45">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Технологические операции</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа тех операции</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаТехОперацииРасширеннаяПодсказка" id="46"/>
+					<ChildItems>
+						<Table name="ПлановыеТехОперации" id="47">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ПлановыеТехОперации</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПлановыеТехОперацииКонтекстноеМеню" id="48"/>
+							<AutoCommandBar name="ПлановыеТехОперацииКоманднаяПанель" id="49"/>
+							<ExtendedTooltip name="ПлановыеТехОперацииРасширеннаяПодсказка" id="50"/>
+							<SearchStringAddition name="ПлановыеТехОперацииСтрокаПоиска" id="51">
+								<AdditionSource>
+									<Item>ПлановыеТехОперации</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеТехОперацииСтрокаПоискаКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="ПлановыеТехОперацииСтрокаПоискаРасширеннаяПодсказка" id="53"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПлановыеТехОперацииСостояниеПросмотра" id="54">
+								<AdditionSource>
+									<Item>ПлановыеТехОперации</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеТехОперацииСостояниеПросмотраКонтекстноеМеню" id="55"/>
+								<ExtendedTooltip name="ПлановыеТехОперацииСостояниеПросмотраРасширеннаяПодсказка" id="56"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПлановыеТехОперацииУправлениеПоиском" id="57">
+								<AdditionSource>
+									<Item>ПлановыеТехОперации</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПлановыеТехОперацииУправлениеПоискомКонтекстноеМеню" id="58"/>
+								<ExtendedTooltip name="ПлановыеТехОперацииУправлениеПоискомРасширеннаяПодсказка" id="59"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПлановыеТехОперацииНомерСтроки" id="60">
+									<DataPath>Объект.ПлановыеТехОперации.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииНомерСтрокиКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииНомерСтрокиРасширеннаяПодсказка" id="62"/>
+								</LabelField>
+								<InputField name="ПлановыеТехОперацииIDОперации" id="63">
+									<DataPath>Объект.ПлановыеТехОперации.IDОперации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииIDОперацииКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииIDОперацииРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииОперация" id="66">
+									<DataPath>Объект.ПлановыеТехОперации.Операция</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииОперацияКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииОперацияРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииIDРодителя" id="69">
+									<DataPath>Объект.ПлановыеТехОперации.IDРодителя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииIDРодителяКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииIDРодителяРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииКоличество" id="72">
+									<DataPath>Объект.ПлановыеТехОперации.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииКоличествоКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииКоличествоРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииIDОперацииИзНормативов" id="75">
+									<DataPath>1/0:98b9fa0c-b172-4cbd-9a13-cab9c2c41783/0:9b84d749-596f-4547-a3c6-7abb43a3571d</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииIDОперацииИзНормативовКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииIDОперацииИзНормативовРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииIDРодителяИзНормативов" id="78">
+									<DataPath>1/0:98b9fa0c-b172-4cbd-9a13-cab9c2c41783/0:17c83fc9-7597-4279-90cb-62a6de795328</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииIDРодителяИзНормативовКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииIDРодителяИзНормативовРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ПлановыеТехОперацииОбъектРемонта" id="81">
+									<DataPath>Объект.ПлановыеТехОперации.ОбъектРемонта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПлановыеТехОперацииОбъектРемонтаКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ПлановыеТехОперацииОбъектРемонтаРасширеннаяПодсказка" id="83"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаТехКарты" id="43">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Технологические карты (устарела)</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа тех карты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаТехКартыРасширеннаяПодсказка" id="44"/>
+					<ChildItems>
+						<Table name="ТехКарты" id="16">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.УдалитьТехКарты</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТехКартыКонтекстноеМеню" id="17"/>
+							<AutoCommandBar name="ТехКартыКоманднаяПанель" id="18"/>
+							<ExtendedTooltip name="ТехКартыРасширеннаяПодсказка" id="19"/>
+							<SearchStringAddition name="ТехКартыСтрокаПоиска" id="20">
+								<AdditionSource>
+									<Item>ТехКарты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТехКартыСтрокаПоискаКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="ТехКартыСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТехКартыСостояниеПросмотра" id="23">
+								<AdditionSource>
+									<Item>ТехКарты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТехКартыСостояниеПросмотраКонтекстноеМеню" id="24"/>
+								<ExtendedTooltip name="ТехКартыСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТехКартыУправлениеПоиском" id="26">
+								<AdditionSource>
+									<Item>ТехКарты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТехКартыУправлениеПоискомКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="ТехКартыУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ТехКартыНомерСтроки" id="29">
+									<DataPath>Объект.УдалитьТехКарты.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТехКартыНомерСтрокиКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="ТехКартыНомерСтрокиРасширеннаяПодсказка" id="31"/>
+								</LabelField>
+								<InputField name="ТехКартыТехКарта" id="32">
+									<DataPath>Объект.УдалитьТехКарты.ТехКарта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТехКартыТехКартаКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ТехКартыТехКартаРасширеннаяПодсказка" id="34"/>
+								</InputField>
+								<InputField name="ТехКартыТехКарта_ID" id="35">
+									<DataPath>Объект.УдалитьТехКарты.ТехКарта_ID</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТехКартыТехКарта_IDКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="ТехКартыТехКарта_IDРасширеннаяПодсказка" id="37"/>
+								</InputField>
+								<InputField name="ТехКартыОбъектРемонта" id="38">
+									<DataPath>Объект.УдалитьТехКарты.ОбъектРемонта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТехКартыОбъектРемонтаКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="ТехКартыОбъектРемонтаРасширеннаяПодсказка" id="40"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.торо_СоответствиеОперацийРемонта</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

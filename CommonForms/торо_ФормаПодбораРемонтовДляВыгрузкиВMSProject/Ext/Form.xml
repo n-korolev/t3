@@ -1,0 +1,704 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаВыгрузитьВproject" id="56">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ВыгрузитьВproject</CommandName>
+				<ExtendedTooltip name="ФормаВыгрузитьВprojectРасширеннаяПодсказка" id="57"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="грВерх" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гр верх</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гр верх</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="грВерхРасширеннаяПодсказка" id="61"/>
+			<ChildItems>
+				<UsualGroup name="грЛев" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гр лев</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гр лев</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="грЛевРасширеннаяПодсказка" id="53"/>
+					<ChildItems>
+						<LabelDecoration name="декПодразделения" id="26">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделения:</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="декПодразделенияКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="декПодразделенияРасширеннаяПодсказка" id="28"/>
+						</LabelDecoration>
+						<LabelDecoration name="декДатаЗаявки" id="17">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата заявки:</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="декДатаЗаявкиКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="декДатаЗаявкиРасширеннаяПодсказка" id="19"/>
+						</LabelDecoration>
+						<LabelDecoration name="декДатыРемонта" id="46">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата ремонта:</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="декДатыРемонтаКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="декДатыРемонтаРасширеннаяПодсказка" id="48"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="грПрав" id="54">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гр прав</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гр прав</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="грПравРасширеннаяПодсказка" id="55"/>
+					<ChildItems>
+						<UsualGroup name="грПодразделения" id="4">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Гр подразделения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="грПодразделенияРасширеннаяПодсказка" id="5"/>
+							<ChildItems>
+								<CheckBoxField name="ФлагПодразделения" id="6">
+									<DataPath>ФлагПодразделения</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Установить или снять фильтр по подразделениям</v8:content>
+										</v8:item>
+									</ToolTip>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФлагПодразделенияКонтекстноеМеню" id="7"/>
+									<ExtendedTooltip name="ФлагПодразделенияРасширеннаяПодсказка" id="8"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="Подразделения" id="1">
+									<DataPath>Подразделения</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="ПодразделенияКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="ПодразделенияРасширеннаяПодсказка" id="3"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="грДатаЗаявки" id="9">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата заявки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата заявки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="грДатаЗаявкиРасширеннаяПодсказка" id="10"/>
+							<ChildItems>
+								<CheckBoxField name="ФлагДатаЗаявкиОт" id="23">
+									<DataPath>ФлагДатаЗаявкиОт</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФлагДатаЗаявкиОтКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ФлагДатаЗаявкиОтРасширеннаяПодсказка" id="25"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ДатаЗаявкиОт" id="11">
+									<DataPath>ДатаЗаявкиОт</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаЗаявкиОтКонтекстноеМеню" id="12"/>
+									<ExtendedTooltip name="ДатаЗаявкиОтРасширеннаяПодсказка" id="13"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelDecoration name="декПробел" id="29">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>     </v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="декПробелКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="декПробелРасширеннаяПодсказка" id="31"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФлагДатаЗаявкиДо" id="20">
+									<DataPath>ФлагДатаЗаявкиДо</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФлагДатаЗаявкиДоКонтекстноеМеню" id="21"/>
+									<ExtendedTooltip name="ФлагДатаЗаявкиДоРасширеннаяПодсказка" id="22"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ДатаЗаявкиДо" id="14">
+									<DataPath>ДатаЗаявкиДо</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>до</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаЗаявкиДоКонтекстноеМеню" id="15"/>
+									<ExtendedTooltip name="ДатаЗаявкиДоРасширеннаяПодсказка" id="16"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="грДатаРемонта" id="32">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Гр дата ремонта</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дата ремонта</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="грДатаРемонтаРасширеннаяПодсказка" id="33"/>
+							<ChildItems>
+								<CheckBoxField name="ФлагДатаРемонтаОт" id="43">
+									<DataPath>ФлагДатаРемонтаОт</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФлагДатаРемонтаОтКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ФлагДатаРемонтаОтРасширеннаяПодсказка" id="45"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ДатаРемонтаОт" id="37">
+									<DataPath>ДатаРемонтаОт</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаРемонтаОтКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ДатаРемонтаОтРасширеннаяПодсказка" id="39"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelDecoration name="декПробел1" id="49">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>     </v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="декПробел1КонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="декПробел1РасширеннаяПодсказка" id="51"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФлагДатаРемонтаДо" id="40">
+									<DataPath>ФлагДатаРемонтаДо</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФлагДатаРемонтаДоКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="ФлагДатаРемонтаДоРасширеннаяПодсказка" id="42"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ДатаРемонтаДо" id="34">
+									<DataPath>ДатаРемонтаДо</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>до</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаРемонтаДоКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ДатаРемонтаДоРасширеннаяПодсказка" id="36"/>
+									<Events>
+										<Event name="OnChange">ФильтрПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="грНиз" id="58">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гр низ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гр низ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="грНизРасширеннаяПодсказка" id="59"/>
+			<ChildItems>
+				<Table name="Ремонты" id="62">
+					<Representation>Tree</Representation>
+					<ReadOnly>true</ReadOnly>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>Ремонты</DataPath>
+					<CommandSet>
+						<ExcludedCommand>Add</ExcludedCommand>
+						<ExcludedCommand>CancelSearch</ExcludedCommand>
+						<ExcludedCommand>Change</ExcludedCommand>
+						<ExcludedCommand>Copy</ExcludedCommand>
+						<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+						<ExcludedCommand>Delete</ExcludedCommand>
+						<ExcludedCommand>EndEdit</ExcludedCommand>
+						<ExcludedCommand>Find</ExcludedCommand>
+						<ExcludedCommand>MoveDown</ExcludedCommand>
+						<ExcludedCommand>MoveUp</ExcludedCommand>
+						<ExcludedCommand>OutputList</ExcludedCommand>
+						<ExcludedCommand>SelectAll</ExcludedCommand>
+						<ExcludedCommand>SortListAsc</ExcludedCommand>
+						<ExcludedCommand>SortListDesc</ExcludedCommand>
+					</CommandSet>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="РемонтыКонтекстноеМеню" id="63"/>
+					<AutoCommandBar name="РемонтыКоманднаяПанель" id="64"/>
+					<ExtendedTooltip name="РемонтыРасширеннаяПодсказка" id="65"/>
+					<SearchStringAddition name="РемонтыСтрокаПоиска" id="66">
+						<AdditionSource>
+							<Item>Ремонты</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РемонтыСтрокаПоискаКонтекстноеМеню" id="69"/>
+						<ExtendedTooltip name="РемонтыСтрокаПоискаРасширеннаяПодсказка" id="70"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="РемонтыСостояниеПросмотра" id="71">
+						<AdditionSource>
+							<Item>Ремонты</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="РемонтыСостояниеПросмотраКонтекстноеМеню" id="74"/>
+						<ExtendedTooltip name="РемонтыСостояниеПросмотраРасширеннаяПодсказка" id="75"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="РемонтыУправлениеПоиском" id="76">
+						<AdditionSource>
+							<Item>Ремонты</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="РемонтыУправлениеПоискомКонтекстноеМеню" id="79"/>
+						<ExtendedTooltip name="РемонтыУправлениеПоискомРасширеннаяПодсказка" id="80"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="ДеревоРемонтовЗаявка" id="96">
+							<DataPath>Ремонты.Заявка</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовЗаявкаКонтекстноеМеню" id="97"/>
+							<ExtendedTooltip name="ДеревоРемонтовЗаявкаРасширеннаяПодсказка" id="98"/>
+						</InputField>
+						<InputField name="ДеревоРемонтовОбъект" id="81">
+							<DataPath>Ремонты.Объект</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Объект ремонта</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовОбъектКонтекстноеМеню" id="82"/>
+							<ExtendedTooltip name="ДеревоРемонтовОбъектРасширеннаяПодсказка" id="83"/>
+						</InputField>
+						<InputField name="ДеревоРемонтовВидРемонта" id="93">
+							<DataPath>Ремонты.ВидРемонта</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовВидРемонтаКонтекстноеМеню" id="94"/>
+							<ExtendedTooltip name="ДеревоРемонтовВидРемонтаРасширеннаяПодсказка" id="95"/>
+						</InputField>
+						<InputField name="ДеревоРемонтовДатаНачала" id="84">
+							<DataPath>Ремонты.ДатаНачала</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовДатаНачалаКонтекстноеМеню" id="85"/>
+							<ExtendedTooltip name="ДеревоРемонтовДатаНачалаРасширеннаяПодсказка" id="86"/>
+						</InputField>
+						<InputField name="ДеревоРемонтовДатаОкончания" id="87">
+							<DataPath>Ремонты.ДатаОкончания</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовДатаОкончанияКонтекстноеМеню" id="88"/>
+							<ExtendedTooltip name="ДеревоРемонтовДатаОкончанияРасширеннаяПодсказка" id="89"/>
+						</InputField>
+						<InputField name="ДеревоРемонтовОписание" id="90">
+							<DataPath>Ремонты.Описание</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДеревоРемонтовОписаниеКонтекстноеМеню" id="91"/>
+							<ExtendedTooltip name="ДеревоРемонтовОписаниеРасширеннаяПодсказка" id="92"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Подразделения" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ДатаЗаявкиОт" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата заявки от</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФлагПодразделения" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг подразделения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФлагДатаЗаявкиОт" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг дата заявки от</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФлагДатаЗаявкиДо" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг дата заявки до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФлагДатаРемонтаДо" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг дата ремонта до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФлагДатаРемонтаОт" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг дата ремонта от</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаЗаявкиДо" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата заявки до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаРемонтаДо" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата ремонта до</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаРемонтаОт" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата ремонта от</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Ремонты" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ремонты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Объект" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаНачала" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата начала</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаОкончания" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата окончания</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Описание" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидРемонта" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид ремонта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ВидыРемонтов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Заявка" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заявка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+					</Type>
+				</Column>
+				<Column name="IDРемонта" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID ремонта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>40</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НомерСтроки" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер строки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыгрузитьВproject" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить в MS Project</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить вproject</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.торо_ДокументProject</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыгрузитьВproject</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

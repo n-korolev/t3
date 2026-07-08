@@ -1,0 +1,347 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandSet>
+		<ExcludedCommand>Abort</ExcludedCommand>
+		<ExcludedCommand>Cancel</ExcludedCommand>
+		<ExcludedCommand>ChangeHistory</ExcludedCommand>
+		<ExcludedCommand>Help</ExcludedCommand>
+		<ExcludedCommand>Ignore</ExcludedCommand>
+		<ExcludedCommand>No</ExcludedCommand>
+		<ExcludedCommand>RestoreValues</ExcludedCommand>
+		<ExcludedCommand>Retry</ExcludedCommand>
+		<ExcludedCommand>SaveValues</ExcludedCommand>
+		<ExcludedCommand>ShowInList</ExcludedCommand>
+		<ExcludedCommand>Yes</ExcludedCommand>
+	</CommandSet>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ТипЗначения" id="7">
+			<DataPath>Объект.ValueType</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипЗначенияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ТипЗначенияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<CheckBoxField name="ЗаполнятьАвтоматически" id="10">
+			<DataPath>Объект.ЗаполнятьАвтоматически</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При уставленном флаге по заданным параметрам происходит автоматический поиск характеристик по наименованию. Режим поиска - по началу строки.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЗаполнятьАвтоматическиКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ЗаполнятьАвтоматическиРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="OnChange">ЗаполнятьАвтоматическиПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<Pages name="Страницы" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="14"/>
+			<ChildItems>
+				<Page name="ГруппаПараметрыАвтозаполнения" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры автозаполнения</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.ПараметрыАвтозаполнения.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаПараметрыАвтозаполненияРасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<Table name="ПараметрыАвтозаполнения" id="38">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<DataPath>Объект.ПараметрыАвтозаполнения</DataPath>
+							<CommandSet>
+								<ExcludedCommand>CancelSearch</ExcludedCommand>
+								<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>Find</ExcludedCommand>
+								<ExcludedCommand>MoveDown</ExcludedCommand>
+								<ExcludedCommand>MoveUp</ExcludedCommand>
+								<ExcludedCommand>OutputList</ExcludedCommand>
+								<ExcludedCommand>SelectAll</ExcludedCommand>
+								<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+							</CommandSet>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПараметрыАвтозаполненияКонтекстноеМеню" id="39"/>
+							<AutoCommandBar name="ПараметрыАвтозаполненияКоманднаяПанель" id="40">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ПараметрыАвтозаполненияДобавить" id="67">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>Form.Item.ПараметрыАвтозаполнения.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ПараметрыАвтозаполненияДобавитьРасширеннаяПодсказка" id="68"/>
+									</Button>
+									<Button name="ПараметрыАвтозаполненияПодборПараметров" id="59">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборПараметров</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Подбор</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="ПараметрыАвтозаполненияПодборПараметровРасширеннаяПодсказка" id="60"/>
+									</Button>
+									<Button name="ПараметрыАвтозаполненияУдалить" id="65">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>Form.Item.ПараметрыАвтозаполнения.StandardCommand.Delete</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="ПараметрыАвтозаполненияУдалитьРасширеннаяПодсказка" id="66"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПараметрыАвтозаполненияРасширеннаяПодсказка" id="41"/>
+							<SearchStringAddition name="ПараметрыАвтозаполненияСтрокаПоиска" id="42">
+								<AdditionSource>
+									<Item>ПараметрыАвтозаполнения</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыАвтозаполненияСтрокаПоискаКонтекстноеМеню" id="43"/>
+								<ExtendedTooltip name="ПараметрыАвтозаполненияСтрокаПоискаРасширеннаяПодсказка" id="44"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПараметрыАвтозаполненияСостояниеПросмотра" id="45">
+								<AdditionSource>
+									<Item>ПараметрыАвтозаполнения</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыАвтозаполненияСостояниеПросмотраКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="ПараметрыАвтозаполненияСостояниеПросмотраРасширеннаяПодсказка" id="47"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПараметрыАвтозаполненияУправлениеПоиском" id="48">
+								<AdditionSource>
+									<Item>ПараметрыАвтозаполнения</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыАвтозаполненияУправлениеПоискомКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="ПараметрыАвтозаполненияУправлениеПоискомРасширеннаяПодсказка" id="50"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="ChoiceProcessing">ПараметрыАвтозаполненияОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ПараметрыАвтозаполненияНомерСтроки" id="51">
+									<DataPath>Объект.ПараметрыАвтозаполнения.LineNumber</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПараметрыАвтозаполненияНомерСтрокиКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="ПараметрыАвтозаполненияНомерСтрокиРасширеннаяПодсказка" id="53"/>
+								</LabelField>
+								<InputField name="ПараметрыАвтозаполненияНаименованиеХарактеристики" id="54">
+									<DataPath>Объект.ПараметрыАвтозаполнения.НаименованиеХарактеристики</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<OpenButton>false</OpenButton>
+									<QuickChoice>false</QuickChoice>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="ПараметрыАвтозаполненияНаименованиеХарактеристикиКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ПараметрыАвтозаполненияНаименованиеХарактеристикиРасширеннаяПодсказка" id="56"/>
+									<Events>
+										<Event name="StartChoice">ПараметрыАвтозаполненияНаименованиеХарактеристикиНачалоВыбора</Event>
+										<Event name="ChoiceProcessing">ПараметрыАвтозаполненияНаименованиеХарактеристикиОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСписокХарактеристик" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список характеристик</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.СписокХарактеристик.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаСписокХарактеристикРасширеннаяПодсказка" id="16"/>
+					<ChildItems>
+						<Table name="СписокХарактеристик" id="17">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.СписокХарактеристик</DataPath>
+							<CommandSet>
+								<ExcludedCommand>CancelSearch</ExcludedCommand>
+								<ExcludedCommand>Change</ExcludedCommand>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>Find</ExcludedCommand>
+								<ExcludedCommand>MoveDown</ExcludedCommand>
+								<ExcludedCommand>MoveUp</ExcludedCommand>
+								<ExcludedCommand>OutputList</ExcludedCommand>
+								<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+							</CommandSet>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СписокХарактеристикКонтекстноеМеню" id="18"/>
+							<AutoCommandBar name="СписокХарактеристикКоманднаяПанель" id="19">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="СписокХарактеристикДобавить" id="61">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>Form.Item.СписокХарактеристик.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="СписокХарактеристикДобавитьРасширеннаяПодсказка" id="62"/>
+									</Button>
+									<Button name="СписокХарактеристикПодборХарактеристик" id="57">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборХарактеристик</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Подбор</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="СписокХарактеристикПодборХарактеристикРасширеннаяПодсказка" id="58"/>
+									</Button>
+									<Button name="СписокХарактеристикУдалить" id="63">
+										<Type>CommandBarButton</Type>
+										<Representation>Picture</Representation>
+										<CommandName>Form.Item.СписокХарактеристик.StandardCommand.Delete</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="СписокХарактеристикУдалитьРасширеннаяПодсказка" id="64"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокХарактеристикРасширеннаяПодсказка" id="20"/>
+							<SearchStringAddition name="СписокХарактеристикСтрокаПоиска" id="21">
+								<AdditionSource>
+									<Item>СписокХарактеристик</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокХарактеристикСтрокаПоискаКонтекстноеМеню" id="22"/>
+								<ExtendedTooltip name="СписокХарактеристикСтрокаПоискаРасширеннаяПодсказка" id="23"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокХарактеристикСостояниеПросмотра" id="24">
+								<AdditionSource>
+									<Item>СписокХарактеристик</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокХарактеристикСостояниеПросмотраКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="СписокХарактеристикСостояниеПросмотраРасширеннаяПодсказка" id="26"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокХарактеристикУправлениеПоиском" id="27">
+								<AdditionSource>
+									<Item>СписокХарактеристик</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокХарактеристикУправлениеПоискомКонтекстноеМеню" id="28"/>
+								<ExtendedTooltip name="СписокХарактеристикУправлениеПоискомРасширеннаяПодсказка" id="29"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">СписокХарактеристикВыбор</Event>
+								<Event name="ChoiceProcessing">СписокХарактеристикОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="СписокХарактеристикНомерСтроки" id="30">
+									<DataPath>Объект.СписокХарактеристик.LineNumber</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СписокХарактеристикНомерСтрокиКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="СписокХарактеристикНомерСтрокиРасширеннаяПодсказка" id="32"/>
+								</LabelField>
+								<InputField name="СписокХарактеристикХарактеристика" id="33">
+									<DataPath>Объект.СписокХарактеристик.Характеристика</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+									<CreateButton>false</CreateButton>
+									<QuickChoice>false</QuickChoice>
+									<TextEdit>false</TextEdit>
+									<TypeLink>
+										<xr:DataPath>Объект.ValueType</xr:DataPath>
+										<xr:LinkItem>0</xr:LinkItem>
+									</TypeLink>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="СписокХарактеристикХарактеристикаКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="СписокХарактеристикХарактеристикаРасширеннаяПодсказка" id="35"/>
+									<Events>
+										<Event name="StartChoice">СписокХарактеристикХарактеристикаНачалоВыбора</Event>
+										<Event name="ChoiceProcessing">СписокХарактеристикХарактеристикаОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesObject.торо_ГруппыХарактеристикОборудования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПодборПараметров" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор параметров</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор параметров</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборПараметров</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ПодборХарактеристик" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор характеристик</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор характеристик</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборХарактеристик</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+</Form>

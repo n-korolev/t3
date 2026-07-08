@@ -1,0 +1,1078 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Установка целевых значений показателей KPI</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoTime>DontUse</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Шапка" id="90">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="91"/>
+			<ChildItems>
+				<UsualGroup name="ДатаИНомер" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата и номер</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата и номер</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ДатаИНомерРасширеннаяПодсказка" id="36"/>
+					<ChildItems>
+						<InputField name="Номер" id="4">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<MaxWidth>13</MaxWidth>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="НомерКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Дата" id="7">
+							<DataPath>Объект.Date</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>от</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="Организация" id="10">
+					<DataPath>Объект.Организация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="83">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные реквизиты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="84"/>
+		</UsualGroup>
+		<UsualGroup name="ТабличныеЧасти" id="92">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличные части</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличные части</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ТабличныеЧастиРасширеннаяПодсказка" id="93"/>
+			<ChildItems>
+				<CommandBar name="КоманднаяПанельКлючевыеПоказатели" id="113">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Командная панель ключевые показатели</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Командная панель ключевые показатели</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CommandSource>Item.КлючевыеПоказатели</CommandSource>
+					<ExtendedTooltip name="КоманднаяПанельКлючевыеПоказателиРасширеннаяПодсказка" id="114"/>
+					<ChildItems>
+						<Button name="КлючевыеПоказателиЗначенияВТаблице" id="185">
+							<Type>CommandBarButton</Type>
+							<CommandName>Form.Command.ЗначенияВТаблице</CommandName>
+							<ExtendedTooltip name="КлючевыеПоказателиЗначенияВТаблицеРасширеннаяПодсказка" id="186"/>
+						</Button>
+					</ChildItems>
+				</CommandBar>
+				<UsualGroup name="Показатели" id="117">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показатели</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показатели</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПоказателиРасширеннаяПодсказка" id="118"/>
+					<ChildItems>
+						<Table name="КлючевыеПоказатели" id="37">
+							<CommandBarLocation>None</CommandBarLocation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.КлючевыеПоказатели</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КлючевыеПоказателиКонтекстноеМеню" id="38"/>
+							<AutoCommandBar name="КлючевыеПоказателиКоманднаяПанель" id="39"/>
+							<ExtendedTooltip name="КлючевыеПоказателиРасширеннаяПодсказка" id="40"/>
+							<SearchStringAddition name="КлючевыеПоказателиСтрокаПоиска" id="41">
+								<AdditionSource>
+									<Item>КлючевыеПоказатели</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КлючевыеПоказателиСтрокаПоискаКонтекстноеМеню" id="44"/>
+								<ExtendedTooltip name="КлючевыеПоказателиСтрокаПоискаРасширеннаяПодсказка" id="45"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КлючевыеПоказателиСостояниеПросмотра" id="46">
+								<AdditionSource>
+									<Item>КлючевыеПоказатели</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КлючевыеПоказателиСостояниеПросмотраКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="КлючевыеПоказателиСостояниеПросмотраРасширеннаяПодсказка" id="50"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КлючевыеПоказателиУправлениеПоиском" id="51">
+								<AdditionSource>
+									<Item>КлючевыеПоказатели</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КлючевыеПоказателиУправлениеПоискомКонтекстноеМеню" id="54"/>
+								<ExtendedTooltip name="КлючевыеПоказателиУправлениеПоискомРасширеннаяПодсказка" id="55"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">КлючевыеПоказателиВыбор</Event>
+								<Event name="OnActivateRow">КлючевыеПоказателиПриАктивизацииСтроки</Event>
+								<Event name="OnStartEdit">КлючевыеПоказателиПриНачалеРедактирования</Event>
+								<Event name="AfterDeleteRow">КлючевыеПоказателиПослеУдаления</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="КлючевыеПоказателиНомерСтроки" id="198">
+									<DataPath>Объект.КлючевыеПоказатели.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КлючевыеПоказателиНомерСтрокиКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="КлючевыеПоказателиНомерСтрокиРасширеннаяПодсказка" id="200"/>
+								</LabelField>
+								<ColumnGroup name="КлючевыеПоказателиГруппаПоказатель" id="187">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа показатель</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа показатель</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КлючевыеПоказателиГруппаПоказательРасширеннаяПодсказка" id="188"/>
+									<ChildItems>
+										<InputField name="КлючевыеПоказателиПоказатель" id="59">
+											<DataPath>Объект.КлючевыеПоказатели.Показатель</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КлючевыеПоказателиПоказательКонтекстноеМеню" id="60"/>
+											<ExtendedTooltip name="КлючевыеПоказателиПоказательРасширеннаяПодсказка" id="61"/>
+											<Events>
+												<Event name="OnChange">КлючевыеПоказателиПоказательПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="КлючевыеПоказателиЦелевойТрендПоказателя" id="189">
+											<DataPath>Объект.КлючевыеПоказатели.ЦелевойТрендПоказателя</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<Font ref="style:NormalTextFont" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem"/>
+											<ContextMenu name="КлючевыеПоказателиЦелевойТрендПоказателяКонтекстноеМеню" id="190"/>
+											<ExtendedTooltip name="КлючевыеПоказателиЦелевойТрендПоказателяРасширеннаяПодсказка" id="191"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="КлючевыеПоказателиГруппаОрганизацияПодразделение" id="192">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа организация подразделение</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа организация подразделение</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КлючевыеПоказателиГруппаОрганизацияПодразделениеРасширеннаяПодсказка" id="193"/>
+									<ChildItems>
+										<InputField name="КлючевыеПоказателиОрганизация" id="74">
+											<DataPath>Объект.КлючевыеПоказатели.Организация</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КлючевыеПоказателиОрганизацияКонтекстноеМеню" id="75"/>
+											<ExtendedTooltip name="КлючевыеПоказателиОрганизацияРасширеннаяПодсказка" id="76"/>
+										</InputField>
+										<InputField name="КлючевыеПоказателиПодразделение" id="77">
+											<DataPath>Объект.КлючевыеПоказатели.Подразделение</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КлючевыеПоказателиПодразделениеКонтекстноеМеню" id="78"/>
+											<ExtendedTooltip name="КлючевыеПоказателиПодразделениеРасширеннаяПодсказка" id="79"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="КлючевыеПоказателиОбъектРемонта" id="80">
+									<DataPath>Объект.КлючевыеПоказатели.ОбъектРемонта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КлючевыеПоказателиОбъектРемонтаКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="КлючевыеПоказателиОбъектРемонтаРасширеннаяПодсказка" id="82"/>
+								</InputField>
+								<ColumnGroup name="КлючевыеПоказателиГруппаЦелевыеЗначения" id="183">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа целевые значения</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ключевые показатели группа целевые значения</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="КлючевыеПоказателиГруппаЦелевыеЗначенияРасширеннаяПодсказка" id="184"/>
+									<ChildItems>
+										<ColumnGroup name="КлючевыеПоказателиГруппаОдноЗначение" id="177">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Одно значение</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые показатели группа одно значение</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="КлючевыеПоказателиГруппаОдноЗначениеРасширеннаяПодсказка" id="178"/>
+											<ChildItems>
+												<InputField name="КлючевыеПоказателиЗначение" id="153">
+													<DataPath>Объект.КлючевыеПоказатели.Значение</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="КлючевыеПоказателиЗначениеКонтекстноеМеню" id="154"/>
+													<ExtendedTooltip name="КлючевыеПоказателиЗначениеРасширеннаяПодсказка" id="155"/>
+												</InputField>
+												<InputField name="КлючевыеПоказателиКритическоеЗначение" id="156">
+													<DataPath>Объект.КлючевыеПоказатели.КритическоеЗначение</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Критическое значение</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="КлючевыеПоказателиКритическоеЗначениеКонтекстноеМеню" id="157"/>
+													<ExtendedTooltip name="КлючевыеПоказателиКритическоеЗначениеРасширеннаяПодсказка" id="158"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="КлючевыеПоказателиГруппаДиапозонЗначений" id="181">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Диапазон значений</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые показатели группа диапозон значений</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="КлючевыеПоказателиГруппаДиапозонЗначенийРасширеннаяПодсказка" id="182"/>
+											<ChildItems>
+												<ColumnGroup name="КлючевыеПоказателиГруппаМинимальныеЗначения" id="194">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ключевые показатели группа минимальные значения</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ключевые показатели группа минимальные значения</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="КлючевыеПоказателиГруппаМинимальныеЗначенияРасширеннаяПодсказка" id="195"/>
+													<ChildItems>
+														<InputField name="КлючевыеПоказателиМинимальноеЗначение" id="159">
+															<DataPath>Объект.КлючевыеПоказатели.МинимальноеЗначение</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Минимум</v8:content>
+																</v8:item>
+															</Title>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="КлючевыеПоказателиМинимальноеЗначениеКонтекстноеМеню" id="160"/>
+															<ExtendedTooltip name="КлючевыеПоказателиМинимальноеЗначениеРасширеннаяПодсказка" id="161"/>
+														</InputField>
+														<InputField name="КлючевыеПоказателиКритическийМинимум" id="162">
+															<DataPath>Объект.КлючевыеПоказатели.КритическийМинимум</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="КлючевыеПоказателиКритическийМинимумКонтекстноеМеню" id="163"/>
+															<ExtendedTooltip name="КлючевыеПоказателиКритическийМинимумРасширеннаяПодсказка" id="164"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+												<ColumnGroup name="КлючевыеПоказателиГруппаМаксимальныеЗначения" id="196">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ключевые показатели группа максимальные значения</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ключевые показатели группа максимальные значения</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="КлючевыеПоказателиГруппаМаксимальныеЗначенияРасширеннаяПодсказка" id="197"/>
+													<ChildItems>
+														<InputField name="КлючевыеПоказателиМаксимальноеЗначение" id="165">
+															<DataPath>Объект.КлючевыеПоказатели.МаксимальноеЗначение</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Максимум</v8:content>
+																</v8:item>
+															</Title>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="КлючевыеПоказателиМаксимальноеЗначениеКонтекстноеМеню" id="166"/>
+															<ExtendedTooltip name="КлючевыеПоказателиМаксимальноеЗначениеРасширеннаяПодсказка" id="167"/>
+														</InputField>
+														<InputField name="КлючевыеПоказателиКритическийМаксимум" id="168">
+															<DataPath>Объект.КлючевыеПоказатели.КритическийМаксимум</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="КлючевыеПоказателиКритическийМаксимумКонтекстноеМеню" id="169"/>
+															<ExtendedTooltip name="КлючевыеПоказателиКритическийМаксимумРасширеннаяПодсказка" id="170"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="КлючевыеПоказателиГруппаОграничениеПоВремени" id="179">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ограничение по времени</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые показатели группа ограничение по времени</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="КлючевыеПоказателиГруппаОграничениеПоВремениРасширеннаяПодсказка" id="180"/>
+											<ChildItems>
+												<CheckBoxField name="КлючевыеПоказателиЗначениеОграниченоПоВремени" id="174">
+													<DataPath>Объект.КлючевыеПоказатели.ЗначениеОграниченоПоВремени</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ограничивать по времени</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="КлючевыеПоказателиЗначениеОграниченоПоВремениКонтекстноеМеню" id="175"/>
+													<ExtendedTooltip name="КлючевыеПоказателиЗначениеОграниченоПоВремениРасширеннаяПодсказка" id="176"/>
+													<Events>
+														<Event name="OnChange">КлючевыеПоказателиЗначениеОграниченоПоВремениПриИзменении</Event>
+													</Events>
+												</CheckBoxField>
+												<InputField name="КлючевыеПоказателиДатаПо" id="171">
+													<DataPath>Объект.КлючевыеПоказатели.ДатаПо</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="КлючевыеПоказателиДатаПоКонтекстноеМеню" id="172"/>
+													<ExtendedTooltip name="КлючевыеПоказателиДатаПоРасширеннаяПодсказка" id="173"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+						<UsualGroup name="ГруппаЦелевыеЗначения" id="119">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа целевые значения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа целевые значения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЦелевыеЗначенияРасширеннаяПодсказка" id="120"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЦелевыеЗначенияОграничениеПоВремени" id="151">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа целевые значения ограничение по времени</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа целевые значения ограничение по времени</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЦелевыеЗначенияОграничениеПоВремениРасширеннаяПодсказка" id="152"/>
+									<ChildItems>
+										<CheckBoxField name="ЗначениеОграниченоПоВремени" id="145">
+											<DataPath>ЗначениеОграниченоПоВремени</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ЗначениеОграниченоПоВремениКонтекстноеМеню" id="146"/>
+											<ExtendedTooltip name="ЗначениеОграниченоПоВремениРасширеннаяПодсказка" id="147"/>
+											<Events>
+												<Event name="OnChange">ЗначениеОграниченоПоВремениПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="ДатаПо" id="148">
+											<DataPath>ДатаПо</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>по</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДатаПоКонтекстноеМеню" id="149"/>
+											<ExtendedTooltip name="ДатаПоРасширеннаяПодсказка" id="150"/>
+											<Events>
+												<Event name="OnChange">ДатаПоПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<Pages name="СтраницыЦелевыхЗначений" id="121">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страницы целевых значений</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страницы целевых значений</v8:content>
+										</v8:item>
+									</ToolTip>
+									<PagesRepresentation>None</PagesRepresentation>
+									<ExtendedTooltip name="СтраницыЦелевыхЗначенийРасширеннаяПодсказка" id="122"/>
+									<ChildItems>
+										<Page name="СтраницаОдноЗначение" id="125">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница одно значение</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница одно значение</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="СтраницаОдноЗначениеРасширеннаяПодсказка" id="126"/>
+											<ChildItems>
+												<InputField name="Значение" id="127">
+													<DataPath>Значение</DataPath>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="ЗначениеКонтекстноеМеню" id="128"/>
+													<ExtendedTooltip name="ЗначениеРасширеннаяПодсказка" id="129"/>
+													<Events>
+														<Event name="OnChange">ЗначениеПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="КритическоеЗначение" id="130">
+													<DataPath>КритическоеЗначение</DataPath>
+													<ContextMenu name="КритическоеЗначениеКонтекстноеМеню" id="131"/>
+													<ExtendedTooltip name="КритическоеЗначениеРасширеннаяПодсказка" id="132"/>
+													<Events>
+														<Event name="OnChange">КритическоеЗначениеПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Page>
+										<Page name="СтраницаДиапазонЗначений" id="123">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница диапазон значений</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Страница диапазон значений</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="СтраницаДиапазонЗначенийРасширеннаяПодсказка" id="124"/>
+											<ChildItems>
+												<InputField name="МинимальноеЗначение" id="133">
+													<DataPath>МинимальноеЗначение</DataPath>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="МинимальноеЗначениеКонтекстноеМеню" id="134"/>
+													<ExtendedTooltip name="МинимальноеЗначениеРасширеннаяПодсказка" id="135"/>
+													<Events>
+														<Event name="OnChange">МинимальноеЗначениеПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="КритическийМинимум" id="136">
+													<DataPath>КритическийМинимум</DataPath>
+													<ContextMenu name="КритическийМинимумКонтекстноеМеню" id="137"/>
+													<ExtendedTooltip name="КритическийМинимумРасширеннаяПодсказка" id="138"/>
+													<Events>
+														<Event name="OnChange">КритическийМинимумПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="МаксимальноеЗначение" id="139">
+													<DataPath>МаксимальноеЗначение</DataPath>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="МаксимальноеЗначениеКонтекстноеМеню" id="140"/>
+													<ExtendedTooltip name="МаксимальноеЗначениеРасширеннаяПодсказка" id="141"/>
+													<Events>
+														<Event name="OnChange">МаксимальноеЗначениеПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="КритическийМаксимум" id="142">
+													<DataPath>КритическийМаксимум</DataPath>
+													<ContextMenu name="КритическийМаксимумКонтекстноеМеню" id="143"/>
+													<ExtendedTooltip name="КритическийМаксимумРасширеннаяПодсказка" id="144"/>
+													<Events>
+														<Event name="OnChange">КритическийМаксимумПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Page>
+									</ChildItems>
+								</Pages>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="КомментарийИОтветственный" id="85">
+			<Height>1</Height>
+			<GroupVerticalAlign>Center</GroupVerticalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<VerticalAlign>Center</VerticalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КомментарийИОтветственныйРасширеннаяПодсказка" id="86"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="16">
+					<DataPath>Объект.Комментарий</DataPath>
+					<TitleLocation>Left</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>1</Height>
+					<AutoMaxHeight>false</AutoMaxHeight>
+					<MaxHeight>1</MaxHeight>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="18"/>
+					<Events>
+						<Event name="StartChoice">КомментарийНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Ответственный" id="13">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Автор" id="87">
+					<DataPath>Объект.Автор</DataPath>
+					<Enabled>false</Enabled>
+					<ContextMenu name="АвторКонтекстноеМеню" id="88"/>
+					<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="89"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.торо_УстановкаЦелевыхЗначенийПоказателейKPI</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.КлючевыеПоказатели">
+					<Column name="ЦелевойТрендПоказателя" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Целевой тренд</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:EnumRef.торо_ВидыЦелевыхТрендовПоказателейKPI</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ТипПоказателя" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип показателя</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:EnumRef.торо_ТипыПоказателейKPI</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="Значение" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КритическоеЗначение" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Критическое значение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МинимальноеЗначение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Минимальное значение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КритическийМинимум" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Критический минимум</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МаксимальноеЗначение" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Максимальное значение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КритическийМаксимум" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Критический максимум</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>12</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПо" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата по</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначениеОграниченоПоВремени" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ограничено по времени</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначенияВТаблице" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения в таблице</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиДатаПо</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ЗначениеОграниченоПоВремени</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#B7230D</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>Доступность</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиПодразделение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ТипПоказателя</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ТипыПоказателейKPI.ПоказательОрганизации</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>Доступность</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиОбъектРемонта</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ТипПоказателя</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ТипыПоказателейKPI.ПоказательОбъектаРемонта</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>Доступность</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиЦелевойТрендПоказателя</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ЦелевойТрендПоказателя</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.Показатель</dcsset:left>
+						<dcsset:comparisonType>Filled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:ГиперссылкаЦвет</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="style:NormalTextFont" bold="false" italic="true" underline="true" strikeout="false" kind="StyleItem"/>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Текст</dcscor:parameter>
+						<dcscor:value xsi:type="v8:LocalStringType">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Заполнить</v8:content>
+							</v8:item>
+						</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиЗначение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ЦелевойТрендПоказателя</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыЦелевыхТрендовПоказателейKPI.Диапазон</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиМинимальноеЗначение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>КлючевыеПоказателиМаксимальноеЗначение</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemGroup">
+						<dcsset:groupType>OrGroup</dcsset:groupType>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.КлючевыеПоказатели.ЦелевойТрендПоказателя</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыЦелевыхТрендовПоказателейKPI.Диапазон</dcsset:right>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ОтметкаНезаполненного</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ЗначенияВТаблице" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения в таблице</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать целевые значения в таблице</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ОтчетТаблица</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗначенияВТаблице</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.торо_СтоимостьЧасаКвалификации.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+		<CommandBar>
+			<Item>
+				<Command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

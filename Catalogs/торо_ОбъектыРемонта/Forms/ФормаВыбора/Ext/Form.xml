@@ -1,0 +1,3075 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandSet>
+		<ExcludedCommand>Delete</ExcludedCommand>
+		<ExcludedCommand>HierarchicalList</ExcludedCommand>
+		<ExcludedCommand>LevelDown</ExcludedCommand>
+		<ExcludedCommand>LevelUp</ExcludedCommand>
+		<ExcludedCommand>List</ExcludedCommand>
+		<ExcludedCommand>MoveItem</ExcludedCommand>
+		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+		<ExcludedCommand>Tree</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="СтраницыФормы" id="321">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы формы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы формы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыФормыРасширеннаяПодсказка" id="322"/>
+			<ChildItems>
+				<Page name="СтраницаОбычныйВид" id="323">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница обычный вид</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница обычный вид</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОбычныйВидРасширеннаяПодсказка" id="324"/>
+					<ChildItems>
+						<CommandBar name="ОсновнаяКоманднаяПанель" id="327">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основная командная панель</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основная командная панель</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ОсновнаяКоманднаяПанельРасширеннаяПодсказка" id="328"/>
+							<ChildItems>
+								<Button name="ФормаВыбрать" id="316">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.Выбрать</CommandName>
+									<ExtendedTooltip name="ФормаВыбратьРасширеннаяПодсказка" id="317"/>
+								</Button>
+								<Button name="ФормаСоздать" id="183">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.Список.StandardCommand.Create</CommandName>
+									<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="ФормаСоздатьРасширеннаяПодсказка" id="184"/>
+								</Button>
+								<Button name="ФормаСоздатьГруппу" id="185">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.Список.StandardCommand.CreateFolder</CommandName>
+									<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="ФормаСоздатьГруппуРасширеннаяПодсказка" id="186"/>
+								</Button>
+								<Popup name="ДобавитьФМ" id="454">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Добавить ФМ</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Добавить функциональное место</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Representation>PictureAndText</Representation>
+									<ExtendedTooltip name="ДобавитьФМРасширеннаяПодсказка" id="455"/>
+									<ChildItems>
+										<Button name="ДобавитьНовоеФМ" id="456">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.ДобавитьНовоеФМ</CommandName>
+											<ExtendedTooltip name="ДобавитьНовоеФМРасширеннаяПодсказка" id="457"/>
+										</Button>
+										<Button name="ДобавитьИзДругойИерархии" id="458">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.ДобавитьИзДругойИерархии</CommandName>
+											<ExtendedTooltip name="ДобавитьИзДругойИерархииРасширеннаяПодсказка" id="459"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Button name="ФормаСкопировать" id="189">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Item.Список.StandardCommand.Copy</CommandName>
+									<ExtendedTooltip name="ФормаСкопироватьРасширеннаяПодсказка" id="190"/>
+								</Button>
+								<Button name="ФормаИзменить" id="308">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ИзменитьТекущийЭлемент</CommandName>
+									<ExtendedTooltip name="ФормаИзменитьРасширеннаяПодсказка" id="309"/>
+								</Button>
+								<Popup name="ФормаГруппаУдаление" id="214">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удаление</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Удаление</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="ФормаГруппаУдалениеРасширеннаяПодсказка" id="215"/>
+									<ChildItems>
+										<ButtonGroup name="ФормаГруппаПометка" id="224">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Форма группа пометка</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Форма группа пометка</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ФормаГруппаПометкаРасширеннаяПодсказка" id="225"/>
+											<ChildItems>
+												<Button name="ФормаПометитьНаУдалениеТекущийЭлемент" id="216">
+													<Type>CommandBarButton</Type>
+													<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеТекущийЭлемент</CommandName>
+													<ExtendedTooltip name="ФормаПометитьНаУдалениеТекущийЭлементРасширеннаяПодсказка" id="217"/>
+												</Button>
+												<Button name="ФормаПометитьНаУдалениеСПодчиненными" id="218">
+													<Type>CommandBarButton</Type>
+													<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеСПодчиненными</CommandName>
+													<ExtendedTooltip name="ФормаПометитьНаУдалениеСПодчиненнымиРасширеннаяПодсказка" id="219"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+										<ButtonGroup name="ФормаГруппаУдалениеИзИерархии" id="226">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Форма группа удаление из иерархии</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Форма группа удаление из иерархии</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ФормаГруппаУдалениеИзИерархииРасширеннаяПодсказка" id="227"/>
+											<ChildItems>
+												<Button name="ФормаУдалитьИзИерархииТекущийЭлемент" id="220">
+													<Type>CommandBarButton</Type>
+													<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииТекущийЭлемент</CommandName>
+													<ExtendedTooltip name="ФормаУдалитьИзИерархииТекущийЭлементРасширеннаяПодсказка" id="221"/>
+												</Button>
+												<Button name="ФормаУдалитьИзИерархииСПодчиненными" id="222">
+													<Type>CommandBarButton</Type>
+													<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииСПодчиненными</CommandName>
+													<ExtendedTooltip name="ФормаУдалитьИзИерархииСПодчиненнымиРасширеннаяПодсказка" id="223"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+									</ChildItems>
+								</Popup>
+								<Button name="ПереключитьНаВидДерева" id="401">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ПереключитьНаВидДерева</CommandName>
+									<ExtendedTooltip name="ПереключитьНаВидДереваРасширеннаяПодсказка" id="402"/>
+								</Button>
+								<Button name="ФормаПерейтиНаУровеньВверх" id="282">
+									<Type>CommandBarButton</Type>
+									<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПерейтиНаУровеньВверх</CommandName>
+									<ExtendedTooltip name="ФормаПерейтиНаУровеньВверхРасширеннаяПодсказка" id="283"/>
+								</Button>
+								<Button name="ФормаИерархическийПросмотр" id="210">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ИерархическийПросмотр</CommandName>
+									<ExtendedTooltip name="ФормаИерархическийПросмотрРасширеннаяПодсказка" id="211"/>
+								</Button>
+								<Button name="НеОтображатьГруппы" id="460">
+									<Type>CommandBarButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Command.НеОтображатьГруппы</CommandName>
+									<BackColor>web:GhostWhite</BackColor>
+									<Picture>
+										<xr:Ref>StdPicture.Previous</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="НеОтображатьГруппыРасширеннаяПодсказка" id="461"/>
+								</Button>
+								<Button name="ФормаОбновить" id="212">
+									<Type>CommandBarButton</Type>
+									<CommandName>Catalog.торо_ОбъектыРемонта.Command.Обновить</CommandName>
+									<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="213"/>
+								</Button>
+								<Button name="ФормаНастройкаИерархии" id="208">
+									<Type>CommandBarButton</Type>
+									<CommandName>Catalog.торо_ОбъектыРемонта.Command.НастройкаИерархии</CommandName>
+									<ExtendedTooltip name="ФормаНастройкаИерархииРасширеннаяПодсказка" id="209"/>
+								</Button>
+								<Button name="ФормаИзменитьПоложениеВИерархии" id="274">
+									<Type>CommandBarButton</Type>
+									<CommandName>Catalog.торо_ОбъектыРемонта.Command.ИзменитьПоложениеВИерархии</CommandName>
+									<ExtendedTooltip name="ФормаИзменитьПоложениеВИерархииРасширеннаяПодсказка" id="275"/>
+								</Button>
+								<Popup name="ФормаГруппаНапоминания" id="204">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Органайзер</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Форма группа напоминания</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<Representation>Picture</Representation>
+									<ExtendedTooltip name="ФормаГруппаНапоминанияРасширеннаяПодсказка" id="205"/>
+									<ChildItems>
+										<Button name="ФормаУстановитьНапоминаниеПоПредмету" id="206">
+											<Type>CommandBarButton</Type>
+											<CommandName>Catalog.торо_ОбъектыРемонта.Command.УстановитьНапоминаниеПоПредмету</CommandName>
+											<ExtendedTooltip name="ФормаУстановитьНапоминаниеПоПредметуРасширеннаяПодсказка" id="207"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Popup name="ФормаГруппаПерейти" id="193">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Перейти</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Перейти</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ФормаГруппаПерейтиРасширеннаяПодсказка" id="194"/>
+									<ChildItems>
+										<Button name="ФормаОбщаяКомандаПрисоединенныеФайлы" id="197">
+											<Type>CommandBarButton</Type>
+											<CommandName>CommonCommand.ПрисоединенныеФайлы</CommandName>
+											<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+											<ExtendedTooltip name="ФормаОбщаяКомандаПрисоединенныеФайлыРасширеннаяПодсказка" id="198"/>
+										</Button>
+										<Button name="ФормаОтчетторо_СписокОборудованияОткрыть" id="195">
+											<Type>CommandBarButton</Type>
+											<CommandName>Report.торо_СписокОборудования.StandardCommand.Open</CommandName>
+											<ExtendedTooltip name="ФормаОтчетторо_СписокОборудованияОткрытьРасширеннаяПодсказка" id="196"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<ButtonGroup name="ПодключаемыеКоманды" id="191">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подключаемые команды</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подключаемые команды</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ПодключаемыеКомандыРасширеннаяПодсказка" id="192"/>
+								</ButtonGroup>
+								<SearchStringAddition name="СтрокаПоискаВСписке" id="122">
+									<AdditionSource>
+										<Item>Список</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строка поиска</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СтрокаПоискаВСпискеКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="СтрокаПоискаВСпискеРасширеннаяПодсказка" id="124"/>
+								</SearchStringAddition>
+								<SearchControlAddition name="УправлениеПоискомВСписке" id="125">
+									<AdditionSource>
+										<Item>Список</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Управление поиском</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="УправлениеПоискомВСпискеКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="УправлениеПоискомВСпискеРасширеннаяПодсказка" id="127"/>
+								</SearchControlAddition>
+								<ButtonGroup name="СтандартныеКомандыНастройкиСписка" id="128">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Стандартные команды настройки списка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Стандартные команды настройки списка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтандартныеКомандыНастройкиСпискаРасширеннаяПодсказка" id="129"/>
+									<ChildItems>
+										<Button name="ФормаНастройкаСписка" id="112">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.ListSettings</CommandName>
+											<ExtendedTooltip name="ФормаНастройкаСпискаРасширеннаяПодсказка" id="113"/>
+										</Button>
+										<Button name="ФормаСохранитьНастройкиДинамическогоСписка" id="114">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.SaveDynamicListSettings</CommandName>
+											<ExtendedTooltip name="ФормаСохранитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="115"/>
+										</Button>
+										<Button name="ФормаЗагрузитьНастройкиДинамическогоСписка" id="116">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.LoadDynamicListSettings</CommandName>
+											<ExtendedTooltip name="ФормаЗагрузитьНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="117"/>
+										</Button>
+										<Button name="ФормаСтандартныеНастройкиДинамическогоСписка" id="118">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.DynamicListStandardSettings</CommandName>
+											<ExtendedTooltip name="ФормаСтандартныеНастройкиДинамическогоСпискаРасширеннаяПодсказка" id="119"/>
+										</Button>
+										<Button name="ФормаВывестиСписок" id="110">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+											<ExtendedTooltip name="ФормаВывестиСписокРасширеннаяПодсказка" id="111"/>
+										</Button>
+										<Button name="ФормаИзменитьФорму" id="132">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+											<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="133"/>
+										</Button>
+										<Button name="ФормаСправка" id="130">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.StandardCommand.Help</CommandName>
+											<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="131"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+							</ChildItems>
+						</CommandBar>
+						<UsualGroup name="ДеревоИСписок" id="1">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дерево и список</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ДеревоИСписокРасширеннаяПодсказка" id="2"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСписок" id="151">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа список</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа список</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСписокРасширеннаяПодсказка" id="152"/>
+									<ChildItems>
+										<LabelField name="СтрокаПутьКОР" id="178">
+											<DataPath>СтрокаПутьКОР</DataPath>
+											<Visible>false</Visible>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<MaxHeight>3</MaxHeight>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Hiperlink>true</Hiperlink>
+											<TextColor>web:Green</TextColor>
+											<Font ref="style:NormalTextFont" bold="false" italic="false" underline="true" strikeout="false" kind="StyleItem"/>
+											<ContextMenu name="СтрокаПутьКОРКонтекстноеМеню" id="179"/>
+											<ExtendedTooltip name="СтрокаПутьКОРРасширеннаяПодсказка" id="180"/>
+											<Events>
+												<Event name="Click">СтрокаПутьКОРНажатие</Event>
+											</Events>
+										</LabelField>
+										<UsualGroup name="ГруппаПутьКОР" id="176">
+											<EnableContentChange>true</EnableContentChange>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Полный путь к ОР (скрыть)</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Путь к объекту ремонта (показать/скрыть)</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<Behavior>Collapsible</Behavior>
+											<CollapsedRepresentationTitle>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Полный путь к ОР (показать)</v8:content>
+												</v8:item>
+											</CollapsedRepresentationTitle>
+											<ControlRepresentation>Picture</ControlRepresentation>
+											<Representation>None</Representation>
+											<ShowLeftMargin>false</ShowLeftMargin>
+											<ExtendedTooltip name="ГруппаПутьКОРРасширеннаяПодсказка" id="177"/>
+											<ChildItems>
+												<Table name="ТаблицаРодителейОР" id="157">
+													<Representation>List</Representation>
+													<ReadOnly>true</ReadOnly>
+													<ChangeRowSet>false</ChangeRowSet>
+													<ChangeRowOrder>false</ChangeRowOrder>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<HeightControlVariant>UseContentHeight</HeightControlVariant>
+													<MaxRowsCount>5</MaxRowsCount>
+													<Header>false</Header>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<FileDragMode>AsFile</FileDragMode>
+													<DataPath>ТаблицаРодителейОР</DataPath>
+													<RowPictureDataPath>ТаблицаРодителейОР.КартинкаОтображаемая</RowPictureDataPath>
+													<RowsPicture>
+														<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</RowsPicture>
+													<CommandSet>
+														<ExcludedCommand>Add</ExcludedCommand>
+														<ExcludedCommand>CancelSearch</ExcludedCommand>
+														<ExcludedCommand>Change</ExcludedCommand>
+														<ExcludedCommand>Copy</ExcludedCommand>
+														<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+														<ExcludedCommand>Delete</ExcludedCommand>
+														<ExcludedCommand>EndEdit</ExcludedCommand>
+														<ExcludedCommand>Find</ExcludedCommand>
+														<ExcludedCommand>MoveDown</ExcludedCommand>
+														<ExcludedCommand>MoveUp</ExcludedCommand>
+														<ExcludedCommand>SelectAll</ExcludedCommand>
+														<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+														<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+														<ExcludedCommand>SortListAsc</ExcludedCommand>
+														<ExcludedCommand>SortListDesc</ExcludedCommand>
+													</CommandSet>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ТаблицаРодителейОРКонтекстноеМеню" id="158"/>
+													<AutoCommandBar name="ТаблицаРодителейОРКоманднаяПанель" id="159">
+														<Autofill>false</Autofill>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ТаблицаРодителейОРРасширеннаяПодсказка" id="160"/>
+													<SearchStringAddition name="ТаблицаРодителейОРСтрокаПоиска" id="161">
+														<AdditionSource>
+															<Item>ТаблицаРодителейОР</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ТаблицаРодителейОРСтрокаПоискаКонтекстноеМеню" id="162"/>
+														<ExtendedTooltip name="ТаблицаРодителейОРСтрокаПоискаРасширеннаяПодсказка" id="163"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ТаблицаРодителейОРСостояниеПросмотра" id="164">
+														<AdditionSource>
+															<Item>ТаблицаРодителейОР</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ТаблицаРодителейОРСостояниеПросмотраКонтекстноеМеню" id="165"/>
+														<ExtendedTooltip name="ТаблицаРодителейОРСостояниеПросмотраРасширеннаяПодсказка" id="166"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ТаблицаРодителейОРУправлениеПоиском" id="167">
+														<AdditionSource>
+															<Item>ТаблицаРодителейОР</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ТаблицаРодителейОРУправлениеПоискомКонтекстноеМеню" id="168"/>
+														<ExtendedTooltip name="ТаблицаРодителейОРУправлениеПоискомРасширеннаяПодсказка" id="169"/>
+													</SearchControlAddition>
+													<Events>
+														<Event name="Selection">ТаблицаРодителейОРВыбор</Event>
+													</Events>
+													<ChildItems>
+														<InputField name="ТаблицаРодителейОРПредставление" id="403">
+															<DataPath>ТаблицаРодителейОР.Представление</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТаблицаРодителейОРПредставлениеКонтекстноеМеню" id="404"/>
+															<ExtendedTooltip name="ТаблицаРодителейОРПредставлениеРасширеннаяПодсказка" id="405"/>
+														</InputField>
+														<InputField name="ТаблицаРодителейОРРодитель" id="173">
+															<DataPath>ТаблицаРодителейОР.Родитель</DataPath>
+															<Visible>false</Visible>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ТаблицаРодителейОРРодительКонтекстноеМеню" id="174"/>
+															<ExtendedTooltip name="ТаблицаРодителейОРРодительРасширеннаяПодсказка" id="175"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+										<Table name="Список" id="29">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<DefaultItem>true</DefaultItem>
+											<ChoiceMode>true</ChoiceMode>
+											<SelectionMode>SingleRow</SelectionMode>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Список</DataPath>
+											<RowPictureDataPath>Список.КартинкаОтображаемая</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<CommandSet>
+												<ExcludedCommand>Delete</ExcludedCommand>
+												<ExcludedCommand>HierarchicalList</ExcludedCommand>
+												<ExcludedCommand>LevelDown</ExcludedCommand>
+												<ExcludedCommand>LevelUp</ExcludedCommand>
+												<ExcludedCommand>List</ExcludedCommand>
+												<ExcludedCommand>MoveItem</ExcludedCommand>
+												<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+												<ExcludedCommand>Tree</ExcludedCommand>
+											</CommandSet>
+											<ViewStatusLocation>Bottom</ViewStatusLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>false</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="СписокКонтекстноеМеню" id="30">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="СписокКонтекстноеМенюВыбрать" id="395">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.Выбрать</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюВыбратьРасширеннаяПодсказка" id="396"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюСоздать" id="228">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.StandardCommand.Create</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюСоздатьРасширеннаяПодсказка" id="229"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюСоздатьГруппу" id="230">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.StandardCommand.CreateFolder</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюСоздатьГруппуРасширеннаяПодсказка" id="231"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюСкопировать" id="232">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.StandardCommand.Copy</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюСкопироватьРасширеннаяПодсказка" id="233"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюИзменить" id="234">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.StandardCommand.Change</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюИзменитьРасширеннаяПодсказка" id="235"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюИзменитьПоложениеВИерархии" id="276">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ИзменитьПоложениеВИерархии</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюИзменитьПоложениеВИерархииРасширеннаяПодсказка" id="277"/>
+													</Button>
+													<Popup name="СписокКонтекстноеМенюГруппаУдаление" id="238">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удаление</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удаление</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Picture>
+															<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<ExtendedTooltip name="СписокКонтекстноеМенюГруппаУдалениеРасширеннаяПодсказка" id="239"/>
+														<ChildItems>
+															<ButtonGroup name="СписокКонтекстноеМенюГруппаПометка" id="240">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Форма группа пометка</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Форма группа пометка</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ExtendedTooltip name="СписокКонтекстноеМенюГруппаПометкаРасширеннаяПодсказка" id="241"/>
+																<ChildItems>
+																	<Button name="СписокКонтекстноеМенюПометитьНаУдалениеТекущийЭлемент" id="242">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеТекущийЭлемент</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюПометитьНаУдалениеТекущийЭлементРасширеннаяПодсказка" id="243"/>
+																	</Button>
+																	<Button name="СписокКонтекстноеМенюПометитьНаУдалениеСПодчиненными" id="244">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеСПодчиненными</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюПометитьНаУдалениеСПодчиненнымиРасширеннаяПодсказка" id="245"/>
+																	</Button>
+																</ChildItems>
+															</ButtonGroup>
+															<ButtonGroup name="СписокКонтекстноеМенюГруппаУдалениеИзИерархии" id="246">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Форма группа удаление из иерархии</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Форма группа удаление из иерархии</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ExtendedTooltip name="СписокКонтекстноеМенюГруппаУдалениеИзИерархииРасширеннаяПодсказка" id="247"/>
+																<ChildItems>
+																	<Button name="СписокКонтекстноеМенюУдалитьИзИерархииТекущийЭлемент" id="248">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииТекущийЭлемент</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюУдалитьИзИерархииТекущийЭлементРасширеннаяПодсказка" id="249"/>
+																	</Button>
+																	<Button name="СписокКонтекстноеМенюУдалитьИзИерархииСПодчиненными" id="250">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииСПодчиненными</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюУдалитьИзИерархииСПодчиненнымиРасширеннаяПодсказка" id="251"/>
+																	</Button>
+																</ChildItems>
+															</ButtonGroup>
+														</ChildItems>
+													</Popup>
+													<Button name="СписокКонтекстноеМенюПереключитьНаВидДерева" id="377">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ПереключитьНаВидДерева</CommandName>
+														<ExtendedTooltip name="СписокКонтекстноеМенюПереключитьНаВидДереваРасширеннаяПодсказка" id="378"/>
+													</Button>
+													<Button name="СписокКонтекстноеМенюОткрытьРазузловкуОР" id="312">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ОткрытьРазузловкуОР</CommandName>
+														<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+														<ExtendedTooltip name="СписокКонтекстноеМенюОткрытьРазузловкуОРРасширеннаяПодсказка" id="313"/>
+													</Button>
+													<Popup name="СписокКонтекстноеМенюГруппаНапоминания" id="256">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Органайзер</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Форма группа напоминания</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Picture>
+															<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<Representation>Picture</Representation>
+														<ExtendedTooltip name="СписокКонтекстноеМенюГруппаНапоминанияРасширеннаяПодсказка" id="257"/>
+														<ChildItems>
+															<Button name="СписокКонтекстноеМенюУстановитьНапоминаниеПоПредмету" id="258">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.УстановитьНапоминаниеПоПредмету</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюУстановитьНапоминаниеПоПредметуРасширеннаяПодсказка" id="259"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+													<ButtonGroup name="СписокКонтекстноеМенюСтандартныеКомандыНастройкиСписка" id="260">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Список контекстное меню стандартные команды настройки списка</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Список контекстное меню стандартные команды настройки списка</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="СписокКонтекстноеМенюСтандартныеКомандыНастройкиСпискаРасширеннаяПодсказка" id="261"/>
+														<ChildItems>
+															<Button name="СписокКонтекстноеМенюПерейтиНаУровеньВверх" id="304">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПерейтиНаУровеньВверх</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюПерейтиНаУровеньВверхРасширеннаяПодсказка" id="305"/>
+															</Button>
+															<Button name="СписокКонтекстноеМенюОбновить" id="270">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.Список.StandardCommand.Refresh</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюОбновитьРасширеннаяПодсказка" id="271"/>
+															</Button>
+															<ButtonGroup name="СписокКонтекстноеМенюГруппаПоиск" id="306">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Список контекстное меню группа поиск</v8:content>
+																	</v8:item>
+																</Title>
+																<ToolTip>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Список контекстное меню группа поиск</v8:content>
+																	</v8:item>
+																</ToolTip>
+																<ExtendedTooltip name="СписокКонтекстноеМенюГруппаПоискРасширеннаяПодсказка" id="307"/>
+																<ChildItems>
+																	<Button name="СписокКонтекстноеМенюНайти" id="262">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Item.Список.StandardCommand.Find</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюНайтиРасширеннаяПодсказка" id="263"/>
+																	</Button>
+																	<Button name="СписокКонтекстноеМенюОтменитьПоиск" id="264">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Item.Список.StandardCommand.CancelSearch</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="265"/>
+																	</Button>
+																	<Button name="СписокКонтекстноеМенюПоискПоТекущемуЗначению" id="266">
+																		<Type>CommandBarButton</Type>
+																		<CommandName>Form.Item.Список.StandardCommand.FindByCurrentValue</CommandName>
+																		<ExtendedTooltip name="СписокКонтекстноеМенюПоискПоТекущемуЗначениюРасширеннаяПодсказка" id="267"/>
+																	</Button>
+																</ChildItems>
+															</ButtonGroup>
+															<Button name="СписокКонтекстноеМенюВывестиСписок" id="268">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="269"/>
+															</Button>
+															<Button name="СписокКонтекстноеМенюКопироватьВБуферОбмена" id="272">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.Список.StandardCommand.CopyToClipboard</CommandName>
+																<ExtendedTooltip name="СписокКонтекстноеМенюКопироватьВБуферОбменаРасширеннаяПодсказка" id="273"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="СписокКоманднаяПанель" id="31">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="32"/>
+											<SearchStringAddition name="СписокСтрокаПоиска" id="33">
+												<AdditionSource>
+													<Item>Список</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="34"/>
+												<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="35"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="СписокСостояниеПросмотра" id="36">
+												<AdditionSource>
+													<Item>Список</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="37"/>
+												<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="38"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="СписокУправлениеПоиском" id="39">
+												<AdditionSource>
+													<Item>Список</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="40"/>
+												<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="41"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="DragCheck">СписокПроверкаПеретаскивания</Event>
+												<Event name="Selection">СписокВыбор</Event>
+												<Event name="BeforeAddRow">СписокПередНачаломДобавления</Event>
+												<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+												<Event name="DragStart">СписокНачалоПеретаскивания</Event>
+												<Event name="Drag">СписокПеретаскивание</Event>
+												<Event name="OnGetDataAtServer">СписокПриПолученииДанныхНаСервере</Event>
+												<Event name="BeforeRowChange">СписокПередНачаломИзменения</Event>
+											</Events>
+											<ChildItems>
+												<PictureField name="ЕстьФайлы" id="146">
+													<DataPath>Список.ЕстьФайлы</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<HeaderPicture>
+														<xr:Ref>CommonPicture.Скрепка</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</HeaderPicture>
+													<Width>1</Width>
+													<ValuesPicture>
+														<xr:Ref>CommonPicture.Скрепка</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</ValuesPicture>
+													<FileDragMode>AsFile</FileDragMode>
+													<ContextMenu name="ЕстьФайлыКонтекстноеМеню" id="147"/>
+													<ExtendedTooltip name="ЕстьФайлыРасширеннаяПодсказка" id="148"/>
+												</PictureField>
+												<LabelField name="Ссылка" id="42">
+													<DataPath>Список.Ссылка</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Объект ремонта</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="СсылкаКонтекстноеМеню" id="43"/>
+													<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="44"/>
+												</LabelField>
+												<LabelField name="Приоритет" id="471">
+													<DataPath>Список.Приоритет</DataPath>
+													<ContextMenu name="ПриоритетКонтекстноеМеню" id="472"/>
+													<ExtendedTooltip name="ПриоритетРасширеннаяПодсказка" id="473"/>
+												</LabelField>
+												<LabelField name="Код" id="48">
+													<DataPath>Список.Код</DataPath>
+													<ContextMenu name="КодКонтекстноеМеню" id="49"/>
+													<ExtendedTooltip name="КодРасширеннаяПодсказка" id="50"/>
+												</LabelField>
+												<LabelField name="ИнвентарныйНомер" id="134">
+													<DataPath>Список.ИнвентарныйНомер</DataPath>
+													<ContextMenu name="ИнвентарныйНомерКонтекстноеМеню" id="135"/>
+													<ExtendedTooltip name="ИнвентарныйНомерРасширеннаяПодсказка" id="136"/>
+												</LabelField>
+												<LabelField name="ЗаводскойНомер" id="137">
+													<DataPath>Список.ЗаводскойНомер</DataPath>
+													<ContextMenu name="ЗаводскойНомерКонтекстноеМеню" id="138"/>
+													<ExtendedTooltip name="ЗаводскойНомерРасширеннаяПодсказка" id="139"/>
+												</LabelField>
+												<LabelField name="ТехНомер" id="140">
+													<DataPath>Список.ТехНомер</DataPath>
+													<ContextMenu name="ТехНомерКонтекстноеМеню" id="141"/>
+													<ExtendedTooltip name="ТехНомерРасширеннаяПодсказка" id="142"/>
+												</LabelField>
+												<LabelField name="Комментарий" id="143">
+													<DataPath>Список.Комментарий</DataPath>
+													<Height>1</Height>
+													<MaxHeight>1</MaxHeight>
+													<ContextMenu name="КомментарийКонтекстноеМеню" id="144"/>
+													<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="145"/>
+												</LabelField>
+												<CheckBoxField name="ЕстьНормативы" id="462">
+													<DataPath>Список.ЕстьНормативы</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ЕстьНормативыКонтекстноеМеню" id="463"/>
+													<ExtendedTooltip name="ЕстьНормативыРасширеннаяПодсказка" id="464"/>
+												</CheckBoxField>
+												<CheckBoxField name="ЕстьПараметрыНаработки" id="468">
+													<DataPath>Список.ЕстьПараметрыНаработки</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ЕстьПараметрыНаработкиКонтекстноеМеню" id="469"/>
+													<ExtendedTooltip name="ЕстьПараметрыНаработкиРасширеннаяПодсказка" id="470"/>
+												</CheckBoxField>
+												<CheckBoxField name="ЕстьИзмеряемыеПоказатели" id="465">
+													<DataPath>Список.ЕстьИзмеряемыеПоказатели</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ЕстьИзмеряемыеПоказателиКонтекстноеМеню" id="466"/>
+													<ExtendedTooltip name="ЕстьИзмеряемыеПоказателиРасширеннаяПодсказка" id="467"/>
+												</CheckBoxField>
+												<LabelField name="СтатусВУчете" id="318">
+													<DataPath>Список.СтатусВУчете</DataPath>
+													<ContextMenu name="СтатусВУчетеКонтекстноеМеню" id="319"/>
+													<ExtendedTooltip name="СтатусВУчетеРасширеннаяПодсказка" id="320"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+										<InputField name="ВариантУчетаИерархииЭлементов" id="389">
+											<DataPath>ВариантУчетаИерархииЭлементов</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<DropListButton>true</DropListButton>
+											<ChoiceButton>false</ChoiceButton>
+											<QuickChoice>true</QuickChoice>
+											<ContextMenu name="ВариантУчетаИерархииЭлементовКонтекстноеМеню" id="390"/>
+											<ExtendedTooltip name="ВариантУчетаИерархииЭлементовРасширеннаяПодсказка" id="391"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<Table name="Дерево" id="53">
+									<Representation>Tree</Representation>
+									<CommandBarLocation>Top</CommandBarLocation>
+									<ReadOnly>true</ReadOnly>
+									<ChangeRowSet>false</ChangeRowSet>
+									<ChangeRowOrder>false</ChangeRowOrder>
+									<ChoiceMode>true</ChoiceMode>
+									<SelectionMode>SingleRow</SelectionMode>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<InitialTreeView>ExpandTopLevel</InitialTreeView>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Дерево</DataPath>
+									<RowPictureDataPath>Дерево.КартинкаОтображаемая</RowPictureDataPath>
+									<RowsPicture>
+										<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</RowsPicture>
+									<CommandSet>
+										<ExcludedCommand>Add</ExcludedCommand>
+										<ExcludedCommand>Copy</ExcludedCommand>
+										<ExcludedCommand>Delete</ExcludedCommand>
+										<ExcludedCommand>EndEdit</ExcludedCommand>
+										<ExcludedCommand>HierarchicalList</ExcludedCommand>
+										<ExcludedCommand>List</ExcludedCommand>
+										<ExcludedCommand>MoveDown</ExcludedCommand>
+										<ExcludedCommand>MoveUp</ExcludedCommand>
+										<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+										<ExcludedCommand>SortListAsc</ExcludedCommand>
+										<ExcludedCommand>SortListDesc</ExcludedCommand>
+										<ExcludedCommand>Tree</ExcludedCommand>
+									</CommandSet>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<ContextMenu name="ДеревоКонтекстноеМеню" id="54">
+										<Autofill>false</Autofill>
+										<ChildItems>
+											<Button name="ДеревоКонтекстноеМенюВыбрать" id="397">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.Выбрать</CommandName>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюВыбратьРасширеннаяПодсказка" id="398"/>
+											</Button>
+											<Button name="ДеревоКонтекстноеМенюИзменить" id="310">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзменитьТекущийЭлемент</CommandName>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюИзменитьРасширеннаяПодсказка" id="311"/>
+											</Button>
+											<Button name="ДеревоКонтекстноеМенюИзменитьПоложениеВИерархии" id="286">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.торо_ОбъектыРемонта.Command.ИзменитьПоложениеВИерархии</CommandName>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюИзменитьПоложениеВИерархииРасширеннаяПодсказка" id="287"/>
+											</Button>
+											<Popup name="ДеревоКонтекстноеМенюГруппаУдаление" id="288">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Удаление</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Удаление</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Picture>
+													<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюГруппаУдалениеРасширеннаяПодсказка" id="289"/>
+												<ChildItems>
+													<ButtonGroup name="ДеревоКонтекстноеМенюГруппаПометка" id="290">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Форма группа пометка</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Форма группа пометка</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ДеревоКонтекстноеМенюГруппаПометкаРасширеннаяПодсказка" id="291"/>
+														<ChildItems>
+															<Button name="ДеревоКонтекстноеМенюПометитьНаУдалениеТекущийЭлемент" id="292">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеТекущийЭлемент</CommandName>
+																<ExtendedTooltip name="ДеревоКонтекстноеМенюПометитьНаУдалениеТекущийЭлементРасширеннаяПодсказка" id="293"/>
+															</Button>
+															<Button name="ДеревоКонтекстноеМенюПометитьНаУдалениеСПодчиненными" id="294">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеСПодчиненными</CommandName>
+																<ExtendedTooltip name="ДеревоКонтекстноеМенюПометитьНаУдалениеСПодчиненнымиРасширеннаяПодсказка" id="295"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+													<ButtonGroup name="ДеревоКонтекстноеМенюГруппаУдалениеИзИерархии" id="296">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Форма группа удаление из иерархии</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Форма группа удаление из иерархии</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ДеревоКонтекстноеМенюГруппаУдалениеИзИерархииРасширеннаяПодсказка" id="297"/>
+														<ChildItems>
+															<Button name="ДеревоКонтекстноеМенюУдалитьИзИерархииТекущийЭлемент" id="298">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииТекущийЭлемент</CommandName>
+																<ExtendedTooltip name="ДеревоКонтекстноеМенюУдалитьИзИерархииТекущийЭлементРасширеннаяПодсказка" id="299"/>
+															</Button>
+															<Button name="ДеревоКонтекстноеМенюУдалитьИзИерархииСПодчиненными" id="300">
+																<Type>CommandBarButton</Type>
+																<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииСПодчиненными</CommandName>
+																<ExtendedTooltip name="ДеревоКонтекстноеМенюУдалитьИзИерархииСПодчиненнымиРасширеннаяПодсказка" id="301"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+												</ChildItems>
+											</Popup>
+											<Button name="ДеревоКонтекстноеМенюПереключитьНаВидДерева" id="375">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ПереключитьНаВидДерева</CommandName>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюПереключитьНаВидДереваРасширеннаяПодсказка" id="376"/>
+											</Button>
+											<Button name="ДеревоКонтекстноеМенюОткрытьРазузловкуОР" id="314">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.торо_ОбъектыРемонта.Command.ОткрытьРазузловкуОР</CommandName>
+												<DataPath>Items.Дерево.CurrentData.Ссылка</DataPath>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюОткрытьРазузловкуОРРасширеннаяПодсказка" id="315"/>
+											</Button>
+											<Button name="ДеревоКонтекстноеМенюОбновить" id="302">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.торо_ОбъектыРемонта.Command.Обновить</CommandName>
+												<ExtendedTooltip name="ДеревоКонтекстноеМенюОбновитьРасширеннаяПодсказка" id="303"/>
+											</Button>
+										</ChildItems>
+									</ContextMenu>
+									<AutoCommandBar name="ДеревоКоманднаяПанель" id="55">
+										<Autofill>false</Autofill>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ДеревоРасширеннаяПодсказка" id="56"/>
+									<SearchStringAddition name="ДеревоСтрокаПоиска" id="57">
+										<AdditionSource>
+											<Item>Дерево</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоСтрокаПоискаКонтекстноеМеню" id="58"/>
+										<ExtendedTooltip name="ДеревоСтрокаПоискаРасширеннаяПодсказка" id="59"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ДеревоСостояниеПросмотра" id="60">
+										<AdditionSource>
+											<Item>Дерево</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоСостояниеПросмотраКонтекстноеМеню" id="61"/>
+										<ExtendedTooltip name="ДеревоСостояниеПросмотраРасширеннаяПодсказка" id="62"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ДеревоУправлениеПоиском" id="63">
+										<AdditionSource>
+											<Item>Дерево</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоУправлениеПоискомКонтекстноеМеню" id="64"/>
+										<ExtendedTooltip name="ДеревоУправлениеПоискомРасширеннаяПодсказка" id="65"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="DragCheck">ДеревоПроверкаПеретаскивания</Event>
+										<Event name="Selection">ДеревоВыбор</Event>
+										<Event name="OnActivateRow">ДеревоПриАктивизацииСтроки</Event>
+										<Event name="DragStart">ДеревоНачалоПеретаскивания</Event>
+										<Event name="BeforeExpand">ДеревоПередРазворачиванием</Event>
+										<Event name="Drag">ДеревоПеретаскивание</Event>
+										<Event name="ChoiceProcessing">ДеревоОбработкаВыбора</Event>
+										<Event name="BeforeRowChange">ДеревоПередНачаломИзменения</Event>
+									</Events>
+									<ChildItems>
+										<InputField name="ДеревоКартинка" id="98">
+											<DataPath>Дерево.Картинка</DataPath>
+											<Visible>false</Visible>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоКартинкаКонтекстноеМеню" id="99"/>
+											<ExtendedTooltip name="ДеревоКартинкаРасширеннаяПодсказка" id="100"/>
+										</InputField>
+										<InputField name="ДеревоСсылка" id="101">
+											<DataPath>Дерево.Ссылка</DataPath>
+											<Visible>false</Visible>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоСсылкаКонтекстноеМеню" id="102"/>
+											<ExtendedTooltip name="ДеревоСсылкаРасширеннаяПодсказка" id="103"/>
+										</InputField>
+										<InputField name="ДеревоНаименование" id="199">
+											<DataPath>Дерево.Наименование</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоНаименованиеКонтекстноеМеню" id="200"/>
+											<ExtendedTooltip name="ДеревоНаименованиеРасширеннаяПодсказка" id="201"/>
+										</InputField>
+										<InputField name="ДеревоПриоритет" id="474">
+											<DataPath>Дерево.Приоритет</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоПриоритетКонтекстноеМеню" id="475"/>
+											<ExtendedTooltip name="ДеревоПриоритетРасширеннаяПодсказка" id="476"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ДеревоКомпоновщикНастроекПользовательскиеНастройки" id="3">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пользовательских настроек</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalStretch>false</VerticalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ДеревоКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="4"/>
+						</UsualGroup>
+						<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="27">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пользовательских настроек</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalStretch>false</VerticalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="28"/>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаДеревоПолное" id="325">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница дерево полное</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница дерево полное</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаДеревоПолноеРасширеннаяПодсказка" id="326"/>
+					<ChildItems>
+						<Table name="ДеревоПолное" id="329">
+							<Representation>Tree</Representation>
+							<ReadOnly>true</ReadOnly>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<ChoiceMode>true</ChoiceMode>
+							<SelectionMode>SingleRow</SelectionMode>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ДеревоПолное</DataPath>
+							<RowPictureDataPath>ДеревоПолное.КартинкаОтображаемая</RowPictureDataPath>
+							<RowsPicture>
+								<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</RowsPicture>
+							<CommandSet>
+								<ExcludedCommand>Add</ExcludedCommand>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>Delete</ExcludedCommand>
+								<ExcludedCommand>EndEdit</ExcludedCommand>
+								<ExcludedCommand>HierarchicalList</ExcludedCommand>
+								<ExcludedCommand>List</ExcludedCommand>
+								<ExcludedCommand>MoveDown</ExcludedCommand>
+								<ExcludedCommand>MoveUp</ExcludedCommand>
+								<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+								<ExcludedCommand>SortListAsc</ExcludedCommand>
+								<ExcludedCommand>SortListDesc</ExcludedCommand>
+								<ExcludedCommand>Tree</ExcludedCommand>
+							</CommandSet>
+							<ContextMenu name="ДеревоПолноеКонтекстноеМеню" id="330">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ДеревоПолноеВыбрать1" id="399">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.Выбрать</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеВыбрать1РасширеннаяПодсказка" id="400"/>
+									</Button>
+									<Button name="ДеревоПолноеПереключитьНаОбычныйВид1" id="379">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПереключитьНаОбычныйВид</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеПереключитьНаОбычныйВид1РасширеннаяПодсказка" id="380"/>
+									</Button>
+									<Button name="ПолноеДерево_Создать1" id="448">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_Создать</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_Создать1РасширеннаяПодсказка" id="449"/>
+									</Button>
+									<Button name="ПолноеДерево_СоздатьГруппу1" id="450">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_СоздатьГруппу</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_СоздатьГруппу1РасширеннаяПодсказка" id="451"/>
+									</Button>
+									<Button name="ПолноеДерево_Скопировать1" id="452">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_Скопировать</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_Скопировать1РасширеннаяПодсказка" id="453"/>
+									</Button>
+									<Button name="ДеревоПолноеИзменитьТекущийЭлемент1" id="381">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ИзменитьТекущийЭлемент</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеИзменитьТекущийЭлемент1РасширеннаяПодсказка" id="382"/>
+									</Button>
+									<Popup name="ДеревоПолноеГруппаУдаление1" id="420">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удаление</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удаление</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Picture>
+											<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="ДеревоПолноеГруппаУдаление1РасширеннаяПодсказка" id="421"/>
+										<ChildItems>
+											<ButtonGroup name="ДеревоПолноеГруппаПометка1" id="422">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа пометка</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа пометка</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ДеревоПолноеГруппаПометка1РасширеннаяПодсказка" id="423"/>
+												<ChildItems>
+													<Button name="ДеревоПолноеПометитьНаУдалениеТекущийЭлемент1" id="424">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеТекущийЭлемент</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеПометитьНаУдалениеТекущийЭлемент1РасширеннаяПодсказка" id="425"/>
+													</Button>
+													<Button name="ДеревоПолноеПометитьНаУдалениеСПодчиненными1" id="426">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеСПодчиненными</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеПометитьНаУдалениеСПодчиненными1РасширеннаяПодсказка" id="427"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+											<ButtonGroup name="ДеревоПолноеГруппаУдалениеИзИерархии1" id="428">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа удаление из иерархии</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа удаление из иерархии</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ДеревоПолноеГруппаУдалениеИзИерархии1РасширеннаяПодсказка" id="429"/>
+												<ChildItems>
+													<Button name="ДеревоПолноеУдалитьИзИерархииТекущийЭлемент1" id="430">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииТекущийЭлемент</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеУдалитьИзИерархииТекущийЭлемент1РасширеннаяПодсказка" id="431"/>
+													</Button>
+													<Button name="ДеревоПолноеУдалитьИзИерархииСПодчиненными1" id="432">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииСПодчиненными</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеУдалитьИзИерархииСПодчиненными1РасширеннаяПодсказка" id="433"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+										</ChildItems>
+									</Popup>
+									<Button name="ДеревоПолноеОбновитьПолноеДерево1" id="383">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьПолноеДерево</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеОбновитьПолноеДерево1РасширеннаяПодсказка" id="384"/>
+									</Button>
+									<Button name="ДеревоПолноеИзменитьПоложениеВИерархии1" id="436">
+										<Type>CommandBarButton</Type>
+										<CommandName>Catalog.торо_ОбъектыРемонта.Command.ИзменитьПоложениеВИерархии</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеИзменитьПоложениеВИерархии1РасширеннаяПодсказка" id="437"/>
+									</Button>
+									<Popup name="ФормаГруппаНапоминания2" id="385">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Органайзер</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Форма группа напоминания</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Picture>
+											<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<Representation>Picture</Representation>
+										<ExtendedTooltip name="ФормаГруппаНапоминания2РасширеннаяПодсказка" id="386"/>
+										<ChildItems>
+											<Button name="ФормаУстановитьНапоминаниеПоПредмету2" id="387">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.торо_ОбъектыРемонта.Command.УстановитьНапоминаниеПоПредмету</CommandName>
+												<ExtendedTooltip name="ФормаУстановитьНапоминаниеПоПредмету2РасширеннаяПодсказка" id="388"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</ContextMenu>
+							<AutoCommandBar name="ДеревоПолноеКоманднаяПанель" id="331">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ДеревоПолноеВыбрать" id="363">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.Выбрать</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеВыбратьРасширеннаяПодсказка" id="364"/>
+									</Button>
+									<Button name="ДеревоПолноеПереключитьНаОбычныйВид" id="373">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПереключитьНаОбычныйВид</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеПереключитьНаОбычныйВидРасширеннаяПодсказка" id="374"/>
+									</Button>
+									<Button name="ПолноеДерево_Создать" id="442">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_Создать</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_СоздатьРасширеннаяПодсказка" id="443"/>
+									</Button>
+									<Button name="ПолноеДерево_СоздатьГруппу" id="444">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_СоздатьГруппу</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_СоздатьГруппуРасширеннаяПодсказка" id="445"/>
+									</Button>
+									<Button name="ПолноеДерево_Скопировать" id="446">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПолноеДерево_Скопировать</CommandName>
+										<ExtendedTooltip name="ПолноеДерево_СкопироватьРасширеннаяПодсказка" id="447"/>
+									</Button>
+									<Button name="ДеревоПолноеИзменитьТекущийЭлемент" id="365">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ИзменитьТекущийЭлемент</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеИзменитьТекущийЭлементРасширеннаяПодсказка" id="366"/>
+									</Button>
+									<Popup name="ДеревоПолноеГруппаУдаление" id="406">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удаление</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Удаление</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Picture>
+											<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="ДеревоПолноеГруппаУдалениеРасширеннаяПодсказка" id="407"/>
+										<ChildItems>
+											<ButtonGroup name="ДеревоПолноеГруппаПометка" id="408">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа пометка</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа пометка</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ДеревоПолноеГруппаПометкаРасширеннаяПодсказка" id="409"/>
+												<ChildItems>
+													<Button name="ДеревоПолноеПометитьНаУдалениеТекущийЭлемент" id="410">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеТекущийЭлемент</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеПометитьНаУдалениеТекущийЭлементРасширеннаяПодсказка" id="411"/>
+													</Button>
+													<Button name="ДеревоПолноеПометитьНаУдалениеСПодчиненными" id="412">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПометитьНаУдалениеСПодчиненными</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеПометитьНаУдалениеСПодчиненнымиРасширеннаяПодсказка" id="413"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+											<ButtonGroup name="ДеревоПолноеГруппаУдалениеИзИерархии" id="414">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа удаление из иерархии</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Форма группа удаление из иерархии</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ДеревоПолноеГруппаУдалениеИзИерархииРасширеннаяПодсказка" id="415"/>
+												<ChildItems>
+													<Button name="ДеревоПолноеУдалитьИзИерархииТекущийЭлемент" id="416">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииТекущийЭлемент</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеУдалитьИзИерархииТекущийЭлементРасширеннаяПодсказка" id="417"/>
+													</Button>
+													<Button name="ДеревоПолноеУдалитьИзИерархииСПодчиненными" id="418">
+														<Type>CommandBarButton</Type>
+														<CommandName>Catalog.торо_ОбъектыРемонта.Command.УдалитьИзИерархииСПодчиненными</CommandName>
+														<ExtendedTooltip name="ДеревоПолноеУдалитьИзИерархииСПодчиненнымиРасширеннаяПодсказка" id="419"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+										</ChildItems>
+									</Popup>
+									<Button name="ДеревоПолноеОбновитьПолноеДерево" id="367">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьПолноеДерево</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеОбновитьПолноеДеревоРасширеннаяПодсказка" id="368"/>
+									</Button>
+									<Button name="ДеревоПолноеИзменитьПоложениеВИерархии" id="434">
+										<Type>CommandBarButton</Type>
+										<CommandName>Catalog.торо_ОбъектыРемонта.Command.ИзменитьПоложениеВИерархии</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеИзменитьПоложениеВИерархииРасширеннаяПодсказка" id="435"/>
+									</Button>
+									<Button name="ДеревоПолноеПереместитьЭлементВверх" id="438">
+										<Type>CommandBarButton</Type>
+										<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПереместитьЭлементВверх</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеПереместитьЭлементВверхРасширеннаяПодсказка" id="439"/>
+									</Button>
+									<Button name="ДеревоПолноеПереместитьЭлементВниз" id="440">
+										<Type>CommandBarButton</Type>
+										<CommandName>Catalog.торо_ОбъектыРемонта.Command.ПереместитьЭлементВниз</CommandName>
+										<ExtendedTooltip name="ДеревоПолноеПереместитьЭлементВнизРасширеннаяПодсказка" id="441"/>
+									</Button>
+									<Popup name="ФормаГруппаНапоминания1" id="369">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Органайзер</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Форма группа напоминания</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Picture>
+											<xr:Ref>CommonPicture.Органайзер</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<Representation>Picture</Representation>
+										<ExtendedTooltip name="ФормаГруппаНапоминания1РасширеннаяПодсказка" id="370"/>
+										<ChildItems>
+											<Button name="ФормаУстановитьНапоминаниеПоПредмету1" id="371">
+												<Type>CommandBarButton</Type>
+												<CommandName>Catalog.торо_ОбъектыРемонта.Command.УстановитьНапоминаниеПоПредмету</CommandName>
+												<ExtendedTooltip name="ФормаУстановитьНапоминаниеПоПредмету1РасширеннаяПодсказка" id="372"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДеревоПолноеРасширеннаяПодсказка" id="332"/>
+							<SearchStringAddition name="ДеревоПолноеСтрокаПоиска" id="333">
+								<AdditionSource>
+									<Item>ДеревоПолное</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДеревоПолноеСтрокаПоискаКонтекстноеМеню" id="334"/>
+								<ExtendedTooltip name="ДеревоПолноеСтрокаПоискаРасширеннаяПодсказка" id="335"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДеревоПолноеСостояниеПросмотра" id="336">
+								<AdditionSource>
+									<Item>ДеревоПолное</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДеревоПолноеСостояниеПросмотраКонтекстноеМеню" id="337"/>
+								<ExtendedTooltip name="ДеревоПолноеСостояниеПросмотраРасширеннаяПодсказка" id="338"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДеревоПолноеУправлениеПоиском" id="339">
+								<AdditionSource>
+									<Item>ДеревоПолное</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДеревоПолноеУправлениеПоискомКонтекстноеМеню" id="340"/>
+								<ExtendedTooltip name="ДеревоПолноеУправлениеПоискомРасширеннаяПодсказка" id="341"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="DragCheck">ДеревоПолноеПроверкаПеретаскивания</Event>
+								<Event name="Selection">ДеревоПолноеВыбор</Event>
+								<Event name="OnActivateRow">ДеревоПолноеПриАктивизацииСтроки</Event>
+								<Event name="DragStart">ДеревоПолноеНачалоПеретаскивания</Event>
+								<Event name="BeforeExpand">ДеревоПолноеПередРазворачиванием</Event>
+								<Event name="Drag">ДеревоПолноеПеретаскивание</Event>
+								<Event name="ChoiceProcessing">ДеревоПолноеОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ДеревоПолноеКартинка" id="345">
+									<DataPath>ДеревоПолное.Картинка</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДеревоПолноеКартинкаКонтекстноеМеню" id="346"/>
+									<ExtendedTooltip name="ДеревоПолноеКартинкаРасширеннаяПодсказка" id="347"/>
+								</InputField>
+								<InputField name="ДеревоПолноеСсылка" id="342">
+									<DataPath>ДеревоПолное.Ссылка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДеревоПолноеСсылкаКонтекстноеМеню" id="343"/>
+									<ExtendedTooltip name="ДеревоПолноеСсылкаРасширеннаяПодсказка" id="344"/>
+								</InputField>
+								<InputField name="ДеревоПолноеНаименование" id="360">
+									<DataPath>ДеревоПолное.Наименование</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДеревоПолноеНаименованиеКонтекстноеМеню" id="361"/>
+									<ExtendedTooltip name="ДеревоПолноеНаименованиеРасширеннаяПодсказка" id="362"/>
+								</InputField>
+								<InputField name="ДеревоПолноеПриоритет" id="477">
+									<DataPath>ДеревоПолное.Приоритет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДеревоПолноеПриоритетКонтекстноеМеню" id="478"/>
+									<ExtendedTooltip name="ДеревоПолноеПриоритетРасширеннаяПодсказка" id="479"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<InputField name="ВариантУчетаИерархииЭлементов1" id="392">
+							<DataPath>ВариантУчетаИерархииЭлементов</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<DropListButton>true</DropListButton>
+							<ChoiceButton>false</ChoiceButton>
+							<QuickChoice>true</QuickChoice>
+							<ContextMenu name="ВариантУчетаИерархииЭлементов1КонтекстноеМеню" id="393"/>
+							<ExtendedTooltip name="ВариантУчетаИерархииЭлементов1РасширеннаяПодсказка" id="394"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>~Список.РеквизитДопУпорядочиванияОР</Field>
+				<Field>Список.ЕстьФайлы</Field>
+				<Field>Список.ИндексКартинки</Field>
+				<Field>Список.КартинкаОтображаемая</Field>
+				<Field>Список.НеИспользоватьВПодборах</Field>
+				<Field>Список.Организация</Field>
+				<Field>Список.Подразделение</Field>
+				<Field>Список.ПодразделениеИсполнитель</Field>
+				<Field>Список.ПометкаУдаления</Field>
+				<Field>Список.Приоритет</Field>
+				<Field>Список.РеквизитДопУпорядочивания</Field>
+				<Field>Список.Родитель</Field>
+				<Field>Список.Ссылка</Field>
+				<Field>Список.ТипОбъекта</Field>
+				<Field>Список.ФайлКартинки</Field>
+				<Field>Список.ЭтоГруппа</Field>
+				<Field>Список.ЭтоСоставной</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Справочникторо_ОбъектыРемонта.Ссылка КАК Ссылка,
+	Справочникторо_ОбъектыРемонта.ПометкаУдаления КАК ПометкаУдаления,
+	Справочникторо_ОбъектыРемонта.Код КАК Код,
+	Справочникторо_ОбъектыРемонта.Наименование КАК Наименование,
+	Справочникторо_ОбъектыРемонта.АдресМестонахождения КАК АдресМестонахождения,
+	Справочникторо_ОбъектыРемонта.ВнешнийОбъект КАК ВнешнийОбъект,
+	Справочникторо_ОбъектыРемонта.ДатаВводаВЭксплуатацию КАК ДатаВводаВЭксплуатацию,
+	Справочникторо_ОбъектыРемонта.ДатаВыпуска КАК ДатаВыпуска,
+	Справочникторо_ОбъектыРемонта.ДоговорКонтрагента КАК ДоговорКонтрагента,
+	Справочникторо_ОбъектыРемонта.ЗаводскойНомер КАК ЗаводскойНомер,
+	Справочникторо_ОбъектыРемонта.Изготовитель КАК Изготовитель,
+	Справочникторо_ОбъектыРемонта.ИнвентарныйНомер КАК ИнвентарныйНомер,
+	Справочникторо_ОбъектыРемонта.КодОР КАК КодОР,
+	Справочникторо_ОбъектыРемонта.КодПоОКОФ КАК КодПоОКОФ,
+	Справочникторо_ОбъектыРемонта.Комментарий КАК Комментарий,
+	Справочникторо_ОбъектыРемонта.Контрагент КАК Контрагент,
+	Справочникторо_ОбъектыРемонта.КонтрагентИсполнительРемонта КАК КонтрагентИсполнительРемонта,
+	Справочникторо_ОбъектыРемонта.Направление КАК Направление,
+	Справочникторо_ОбъектыРемонта.НеУчаствуетВПланировании КАК НеУчаствуетВПланировании,
+	Справочникторо_ОбъектыРемонта.НомерПаспорта КАК НомерПаспорта,
+	Справочникторо_ОбъектыРемонта.Организация КАК Организация,
+	Справочникторо_ОбъектыРемонта.ПлановыйГрафикРаботы КАК ПлановыйГрафикРаботы,
+	Справочникторо_ОбъектыРемонта.Подразделение КАК Подразделение,
+	Справочникторо_ОбъектыРемонта.ПодразделениеИсполнитель КАК ПодразделениеИсполнитель,
+	Справочникторо_ОбъектыРемонта.Приоритет КАК Приоритет,
+	Справочникторо_ОбъектыРемонта.СрокПолезногоИспользования КАК СрокПолезногоИспользования,
+	Справочникторо_ОбъектыРемонта.ТехНомер КАК ТехНомер,
+	Справочникторо_ОбъектыРемонта.ТиповойОР КАК ТиповойОР,
+	Справочникторо_ОбъектыРемонта.ЭтоАктив КАК ЭтоАктив,
+	Справочникторо_ОбъектыРемонта.ФайлКартинки КАК ФайлКартинки,
+	Справочникторо_ОбъектыРемонта.УсловиеРемонта КАК УсловиеРемонта,
+	Справочникторо_ОбъектыРемонта.ШтрихКод КАК ШтрихКод,
+	Справочникторо_ОбъектыРемонта.ТипОбъекта КАК ТипОбъекта,
+	Справочникторо_ОбъектыРемонта.ЭтоГруппа КАК ЭтоГруппа,
+	Справочникторо_ОбъектыРемонта.Родитель КАК Родитель,
+	Справочникторо_ОбъектыРемонта.СпособСогласования КАК СпособСогласования,
+	ЛОЖЬ КАК ЭтоСоставной,
+	0 КАК ИндексКартинки,
+	Константы.торо_КартинкаДинамическогоСписка КАК КартинкаОтображаемая,
+	0 КАК ЕстьФайлы,
+	0 КАК РеквизитДопУпорядочивания,
+	НЕОПРЕДЕЛЕНО КАК СтатусВУчете,
+	ЛОЖЬ КАК ЕстьИзмеряемыеПоказатели,
+	ЛОЖЬ КАК ЕстьПараметрыНаработки,
+	ЛОЖЬ КАК ЕстьНормативы,
+	НЕОПРЕДЕЛЕНО КАК СтатусСогласования,
+	ЛОЖЬ КАК НеИспользоватьВПодборах
+ИЗ
+	Константы КАК Константы,
+	Справочник.торо_ОбъектыРемонта КАК Справочникторо_ОбъектыРемонта</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КодОР</dcssch:dataPath>
+					<dcssch:field>КодОР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭтоПротяженныйОбъект</dcssch:dataPath>
+					<dcssch:field>ЭтоПротяженныйОбъект</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
+					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Высота</dcssch:dataPath>
+					<dcssch:field>Высота</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьИзмеряемыеПоказатели</dcssch:dataPath>
+					<dcssch:field>ЕстьИзмеряемыеПоказатели</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть измеряемые показатели</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИндексКартинки</dcssch:dataPath>
+					<dcssch:field>ИндексКартинки</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Индекс картинки</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Долгота</dcssch:dataPath>
+					<dcssch:field>Долгота</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаВводаВЭксплуатацию</dcssch:dataPath>
+					<dcssch:field>ДатаВводаВЭксплуатацию</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СкладОбеспеченияМТР</dcssch:dataPath>
+					<dcssch:field>СкладОбеспеченияМТР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьСтратегияОбслуживания</dcssch:dataPath>
+					<dcssch:field>УдалитьСтратегияОбслуживания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>АдресМестонахожденияЯзык2</dcssch:dataPath>
+					<dcssch:field>АдресМестонахожденияЯзык2</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПлановыйГрафикРаботы</dcssch:dataPath>
+					<dcssch:field>ПлановыйГрафикРаботы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Изготовитель</dcssch:dataPath>
+					<dcssch:field>Изготовитель</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Широта</dcssch:dataPath>
+					<dcssch:field>Широта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаВыпуска</dcssch:dataPath>
+					<dcssch:field>ДатаВыпуска</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВнешнийОбъект</dcssch:dataPath>
+					<dcssch:field>ВнешнийОбъект</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипШтрихКода</dcssch:dataPath>
+					<dcssch:field>ТипШтрихКода</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>АдресМестонахожденияЯзык1</dcssch:dataPath>
+					<dcssch:field>АдресМестонахожденияЯзык1</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КомментарийЯзык1</dcssch:dataPath>
+					<dcssch:field>КомментарийЯзык1</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КомментарийЯзык2</dcssch:dataPath>
+					<dcssch:field>КомментарийЯзык2</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеЯзык1</dcssch:dataPath>
+					<dcssch:field>НаименованиеЯзык1</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Контрагент</dcssch:dataPath>
+					<dcssch:field>Контрагент</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаименованиеЯзык2</dcssch:dataPath>
+					<dcssch:field>НаименованиеЯзык2</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерПаспорта</dcssch:dataPath>
+					<dcssch:field>НомерПаспорта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДополнительныеРеквизиты</dcssch:dataPath>
+					<dcssch:field>ДополнительныеРеквизиты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КонтактнаяИнформация</dcssch:dataPath>
+					<dcssch:field>КонтактнаяИнформация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
+					<dcssch:field>Предопределенный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Код</dcssch:dataPath>
+					<dcssch:field>Код</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьПараметрыНаработки</dcssch:dataPath>
+					<dcssch:field>ЕстьПараметрыНаработки</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть параметры наработки</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СрокПолезногоИспользования</dcssch:dataPath>
+					<dcssch:field>СрокПолезногоИспользования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Наименование</dcssch:dataPath>
+					<dcssch:field>Наименование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>АдресМестонахождения</dcssch:dataPath>
+					<dcssch:field>АдресМестонахождения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДоговорКонтрагента</dcssch:dataPath>
+					<dcssch:field>ДоговорКонтрагента</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусВУчете</dcssch:dataPath>
+					<dcssch:field>СтатусВУчете</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус в учете</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗаводскойНомер</dcssch:dataPath>
+					<dcssch:field>ЗаводскойНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИнвентарныйНомер</dcssch:dataPath>
+					<dcssch:field>ИнвентарныйНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КодПоОКОФ</dcssch:dataPath>
+					<dcssch:field>КодПоОКОФ</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РеквизитДопУпорядочивания</dcssch:dataPath>
+					<dcssch:field>РеквизитДопУпорядочивания</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизит доп упорядочивания</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Родитель</dcssch:dataPath>
+					<dcssch:field>Родитель</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КонтрагентИсполнительРемонта</dcssch:dataPath>
+					<dcssch:field>КонтрагентИсполнительРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КартинкаОтображаемая</dcssch:dataPath>
+					<dcssch:field>КартинкаОтображаемая</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка отображаемая</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Направление</dcssch:dataPath>
+					<dcssch:field>Направление</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭтоСоставной</dcssch:dataPath>
+					<dcssch:field>ЭтоСоставной</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это составной</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НеУчаствуетВПланировании</dcssch:dataPath>
+					<dcssch:field>НеУчаствуетВПланировании</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПодразделениеИсполнитель</dcssch:dataPath>
+					<dcssch:field>ПодразделениеИсполнитель</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Приоритет</dcssch:dataPath>
+					<dcssch:field>Приоритет</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТехНомер</dcssch:dataPath>
+					<dcssch:field>ТехНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьНормативы</dcssch:dataPath>
+					<dcssch:field>ЕстьНормативы</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть нормативы</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТиповойОР</dcssch:dataPath>
+					<dcssch:field>ТиповойОР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭтоАктив</dcssch:dataPath>
+					<dcssch:field>ЭтоАктив</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЕстьФайлы</dcssch:dataPath>
+					<dcssch:field>ЕстьФайлы</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть файлы</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ФайлКартинки</dcssch:dataPath>
+					<dcssch:field>ФайлКартинки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УсловиеРемонта</dcssch:dataPath>
+					<dcssch:field>УсловиеРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ШтрихКод</dcssch:dataPath>
+					<dcssch:field>ШтрихКод</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипОбъекта</dcssch:dataPath>
+					<dcssch:field>ТипОбъекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЭтоГруппа</dcssch:dataPath>
+					<dcssch:field>ЭтоГруппа</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьВестиУчетСерийныхЗапчастей</dcssch:dataPath>
+					<dcssch:field>УдалитьВестиУчетСерийныхЗапчастей</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УсловияЭксплуатации</dcssch:dataPath>
+					<dcssch:field>УсловияЭксплуатации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СпособСогласования</dcssch:dataPath>
+					<dcssch:field>СпособСогласования</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусСогласования</dcssch:dataPath>
+					<dcssch:field>СтатусСогласования</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус согласования</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НеИспользоватьВПодборах</dcssch:dataPath>
+					<dcssch:field>НеИспользоватьВПодборах</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не использовать в подборах</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<MainTable>Catalog.торо_ОбъектыРемонта</MainTable>
+				<GetInvisibleFieldPresentations>false</GetInvisibleFieldPresentations>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>РеквизитДопУпорядочивания</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+							<dcsset:viewMode>Inaccessible</dcsset:viewMode>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ИерархияДляВводаНовыхОР" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Иерархия для ввода новых ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.торо_СтруктурыОР</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекСтруктураИерархии" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура иерархии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.торо_СтруктурыОР</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПустойРодитель" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пустой родитель</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Дерево" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дерево</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Ссылка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_СтруктурыОР</v8:Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПометкаУдаления" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пометка удаления</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РеквизитДопУпорядочивания" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизит доп упорядочивания</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>5</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЭтоГруппа" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это группа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СвязиОбновлялись" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Связи обновлялись</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КартинкаОтображаемая" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка отображаемая</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипОбъекта" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип объекта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_ТипыОбъектовRCM</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Приоритет" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ПриоритетыОбъектовРемонта</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеИспользоватьВПодборах" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не использовать в подборах</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВключенИерархическийПросмотр" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включен иерархический просмотр</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаРодителейОР" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица родителей ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Уровень" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Уровень</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Родитель" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Родитель</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+					</Type>
+				</Column>
+				<Column name="ИндексКартинки" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Индекс картинки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Представление" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Представление</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КартинкаОтображаемая" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка отображаемая</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СтрокаПутьКОР" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строка путь КОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктураПараметровИерархии" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура параметров иерархии</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПравоИнтерактивнаяПометкаУдаления" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Право интерактивная пометка удаления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПравоИнтерактивноеДобавление" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Право интерактивное добавление</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПравоРедактирование" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Право редактирование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьВыборКорняИерархии" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить выбор корня иерархии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВернутьИерархию" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вернуть иерархию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокСтатусов" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список статусов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:EnumRef.торо_СтатусыОРВУчете</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ОтборОбъектРемонта" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор объект ремонта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокОР" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрНаработки" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр наработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПараметрыВыработкиОС</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОИспользоватьДокументыЖЦОборудования" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать документы ЖЦОборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РодительПриОткрытии" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Родитель при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭлементПриОткрытии" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Родитель при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ДеревоПолное" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дерево</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Ссылка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+						<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:CatalogRef.торо_СтруктурыОР</v8:Type>
+						<v8:TypeSet>cfg:CatalogRef</v8:TypeSet>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>0</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПометкаУдаления" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пометка удаления</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РеквизитДопУпорядочивания" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизит доп упорядочивания</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>5</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЭтоГруппа" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это группа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СвязиОбновлялись" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Связи обновлялись</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КартинкаОтображаемая" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка отображаемая</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипОбъекта" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип объекта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_ТипыОбъектовRCM</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Приоритет" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ПриоритетыОбъектовРемонта</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеИспользоватьВПодборах" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не использовать в подборах</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="КореньПолногоДерева" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Корень полного дерева</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПолучатьСтатусыВУчетеДляДерева" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получать статусы в учете для дерева</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВариантУчетаИерархииЭлементов" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вариант учета иерархии элементов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.торо_ВариантыУчетаИерархииЭлементовПриПодборе</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьВариантУчетаИерархииЭлементов" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать вариант учета иерархии элементов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктураПараметровИерархииПолноеДерево" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура параметров иерархии</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="РазрешитьПеретаскиваниеОРВИерархии" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить перетаскивание ОРВИерархии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьКартинкиТОР" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать картинки ТОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьВыборФМ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Разрешить выбор функциональных мест</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоФМ" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только ФМ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НеОтображатьГруппы" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не отображать группы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборПоНормативам" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по нормативам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВключеноСогласование" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включено согласование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ИзменитьТекущийЭлемент" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить текущий элемент</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Change</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзменитьТекущийЭлемент</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Выбрать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ChooseValue</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Выбрать</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьПолноеДерево" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить дерево</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьПолноеДерево</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПереключитьНаОбычныйВид" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>К полному виду</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>К виду со списком и деревом</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Back</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереключитьНаОбычныйВид</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПереключитьНаВидДерева" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать ОР целиком</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать ОР с подчиненными в одном дереве</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ListViewModeHierarchicalList</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереключитьНаВидДерева</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПолноеДерево_Скопировать" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скопировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новый элемент копированием текущего</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CloneListItem</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПолноеДерево_Скопировать</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПолноеДерево_Создать" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новый элемент списка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПолноеДерево_Создать</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПолноеДерево_СоздатьГруппу" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать группу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новую группу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CreateFolder</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПолноеДерево_СоздатьГруппу</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьИзДругойИерархии" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить из другой иерархии</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить из другой иерархии</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьИзДругойИерархии</Action>
+		</Command>
+		<Command name="ДобавитьНовоеФМ" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новое</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить новое ФМ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьНовоеФМ</Action>
+		</Command>
+		<Command name="НеОтображатьГруппы" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не отображать группы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не отображать группы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НеОтображатьГруппы</Action>
+		</Command>
+		<Command name="ИерархическийПросмотр" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Иерархический просмотр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Иерархический просмотр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ListViewMode</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИерархическийПросмотр</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>Report.торо_СписокОборудования.StandardCommand.Open</Command>
+				<Type>Added</Type>
+				<CommandGroup>CommandGroup.торо_Перейти</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.Напомнить</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>Catalog.торо_ОбъектыРемонта.Command.ОткрытьРазузловкуОР</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

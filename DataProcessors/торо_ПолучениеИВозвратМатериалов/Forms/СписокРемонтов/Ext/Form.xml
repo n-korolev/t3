@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Ремонты" id="1">
+			<Footer>true</Footer>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Ремонты</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>OutputList</ExcludedCommand>
+				<ExcludedCommand>SelectAll</ExcludedCommand>
+			</CommandSet>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="РемонтыКонтекстноеМеню" id="2">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="РемонтыКонтекстноеМенюНайти" id="54">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.Find</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюНайтиРасширеннаяПодсказка" id="55"/>
+					</Button>
+					<Button name="РемонтыКонтекстноеМенюОтменитьПоиск" id="56">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.CancelSearch</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="57"/>
+					</Button>
+					<Button name="РемонтыКонтекстноеМенюПереместитьВверх" id="58">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.MoveUp</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюПереместитьВверхРасширеннаяПодсказка" id="59"/>
+					</Button>
+					<Button name="РемонтыКонтекстноеМенюПереместитьВниз" id="60">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.MoveDown</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюПереместитьВнизРасширеннаяПодсказка" id="61"/>
+					</Button>
+					<Button name="РемонтыКонтекстноеМенюСортироватьСписокПоВозрастанию" id="62">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.SortListAsc</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="63"/>
+					</Button>
+					<Button name="РемонтыКонтекстноеМенюСортироватьСписокПоУбыванию" id="64">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Ремонты.StandardCommand.SortListDesc</CommandName>
+						<ExtendedTooltip name="РемонтыКонтекстноеМенюСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="65"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="РемонтыКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="РемонтыРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="РемонтыСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>Ремонты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РемонтыСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="РемонтыСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="РемонтыСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Ремонты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РемонтыСостояниеПросмотраКонтекстноеМеню" id="13"/>
+				<ExtendedTooltip name="РемонтыСостояниеПросмотраРасширеннаяПодсказка" id="14"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="РемонтыУправлениеПоиском" id="15">
+				<AdditionSource>
+					<Item>Ремонты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="РемонтыУправлениеПоискомКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="РемонтыУправлениеПоискомРасширеннаяПодсказка" id="19"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">РемонтыВыбор</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="РемонтыДокумент" id="23">
+					<DataPath>Объект.Ремонты.ДокументОснование</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основание</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РемонтыДокументКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="РемонтыДокументРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="РемонтыДокументПлановыхДат" id="69">
+					<DataPath>Объект.Ремонты.ДокументПлановыхДат</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РемонтыДокументПлановыхДатКонтекстноеМеню" id="70"/>
+					<ExtendedTooltip name="РемонтыДокументПлановыхДатРасширеннаяПодсказка" id="71"/>
+				</InputField>
+				<ColumnGroup name="ОбъектРемонтаВидДатаНачала" id="50">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект ремонта вид дата начала</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект ремонта вид дата начала</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОбъектРемонтаВидДатаНачалаРасширеннаяПодсказка" id="51"/>
+					<ChildItems>
+						<InputField name="РемонтыОбъектРемонта" id="26">
+							<DataPath>Объект.Ремонты.ОбъектРемонта</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="РемонтыОбъектРемонтаКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="РемонтыОбъектРемонтаРасширеннаяПодсказка" id="28"/>
+						</InputField>
+						<InputField name="РемонтыВидРемонта" id="29">
+							<DataPath>Объект.Ремонты.ВидРемонта</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ShowInFooter>false</ShowInFooter>
+							<ContextMenu name="РемонтыВидРемонтаКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="РемонтыВидРемонтаРасширеннаяПодсказка" id="31"/>
+						</InputField>
+						<InputField name="РемонтыДатаНачала" id="32">
+							<DataPath>Объект.Ремонты.ДатаНачала</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ShowInFooter>false</ShowInFooter>
+							<ContextMenu name="РемонтыДатаНачалаКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="РемонтыДатаНачалаРасширеннаяПодсказка" id="34"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="РемонтыВыпЕстьДокЗаказаВсяНоменкл" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выполняется / Есть заказы / Вся номенклатура в заказе</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонты вып есть док заказа вся номенкл</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>20</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ExtendedTooltip name="РемонтыВыпЕстьДокЗаказаВсяНоменклРасширеннаяПодсказка" id="53"/>
+					<ChildItems>
+						<PictureField name="РемонтыРемонтВыполняется" id="35">
+							<DataPath>Объект.Ремонты.РемонтВыполняется</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<FooterHorizontalAlign>Right</FooterHorizontalAlign>
+							<Width>20</Width>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.Успешно</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="РемонтыРемонтВыполняетсяКонтекстноеМеню" id="36"/>
+							<ExtendedTooltip name="РемонтыРемонтВыполняетсяРасширеннаяПодсказка" id="37"/>
+						</PictureField>
+						<CheckBoxField name="РемонтыЕстьДокументыЗаказа" id="38">
+							<DataPath>Объект.Ремонты.ЕстьДокументыЗаказа</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ShowInFooter>false</ShowInFooter>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РемонтыЕстьДокументыЗаказаКонтекстноеМеню" id="39"/>
+							<ExtendedTooltip name="РемонтыЕстьДокументыЗаказаРасширеннаяПодсказка" id="40"/>
+						</CheckBoxField>
+						<CheckBoxField name="РемонтыВЗаказеЕстьВсеПозиции" id="41">
+							<DataPath>Объект.Ремонты.ВЗаказеЕстьВсеПозиции</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Есть номенклатура в заказе</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ShowInFooter>false</ShowInFooter>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РемонтыВЗаказеЕстьВсеПозицииКонтекстноеМеню" id="42"/>
+							<ExtendedTooltip name="РемонтыВЗаказеЕстьВсеПозицииРасширеннаяПодсказка" id="43"/>
+						</CheckBoxField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="РемонтыТребуемоеКоличество" id="66">
+					<DataPath>Объект.Ремонты.ТребуемоеКоличество</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.Ремонты.TotalТребуемоеКоличество</FooterDataPath>
+					<FooterText>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Требуется всего:</v8:content>
+						</v8:item>
+					</FooterText>
+					<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+					<ContextMenu name="РемонтыТребуемоеКоличествоКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="РемонтыТребуемоеКоличествоРасширеннаяПодсказка" id="68"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_ПолучениеИВозвратМатериалов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+</Form>

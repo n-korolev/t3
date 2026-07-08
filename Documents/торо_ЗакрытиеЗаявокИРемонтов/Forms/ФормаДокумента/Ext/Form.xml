@@ -1,0 +1,530 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<AutoTime>DontUse</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ДатаИНомер" id="78">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата и номер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата и номер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДатаИНомерРасширеннаяПодсказка" id="79"/>
+			<ChildItems>
+				<InputField name="Номер" id="4">
+					<DataPath>Объект.Number</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Дата" id="7">
+					<DataPath>Объект.Date</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ссылка" id="1">
+			<DataPath>Объект.Ref</DataPath>
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="СсылкаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<UsualGroup name="ОрганизацияИДатаАктуальности" id="80">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация и дата актуальности</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация и дата актуальности</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОрганизацияИДатаАктуальностиРасширеннаяПодсказка" id="81"/>
+			<ChildItems>
+				<InputField name="Организация" id="19">
+					<DataPath>Объект.Организация</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ДатаАктуальности" id="10">
+					<DataPath>Объект.ДатаАктуальности</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаАктуальностиКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаАктуальностиРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<Page name="ГруппаЗакрываемыеРемонты" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрываемые ремонты</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.ЗакрываемыеРемонты.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаЗакрываемыеРемонтыРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<Table name="ЗакрываемыеРемонты" id="41">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ЗакрываемыеРемонты</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗакрываемыеРемонтыКонтекстноеМеню" id="42"/>
+							<AutoCommandBar name="ЗакрываемыеРемонтыКоманднаяПанель" id="43"/>
+							<ExtendedTooltip name="ЗакрываемыеРемонтыРасширеннаяПодсказка" id="44"/>
+							<SearchStringAddition name="ЗакрываемыеРемонтыСтрокаПоиска" id="84">
+								<AdditionSource>
+									<Item>ЗакрываемыеРемонты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеРемонтыСтрокаПоискаКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ЗакрываемыеРемонтыСтрокаПоискаРасширеннаяПодсказка" id="86"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗакрываемыеРемонтыСостояниеПросмотра" id="87">
+								<AdditionSource>
+									<Item>ЗакрываемыеРемонты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеРемонтыСостояниеПросмотраКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="ЗакрываемыеРемонтыСостояниеПросмотраРасширеннаяПодсказка" id="89"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗакрываемыеРемонтыУправлениеПоиском" id="90">
+								<AdditionSource>
+									<Item>ЗакрываемыеРемонты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеРемонтыУправлениеПоискомКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="ЗакрываемыеРемонтыУправлениеПоискомРасширеннаяПодсказка" id="92"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ЗакрываемыеРемонтыВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ЗакрываемыеРемонтыНомерСтроки" id="45">
+									<DataPath>Объект.ЗакрываемыеРемонты.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыНомерСтрокиКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыНомерСтрокиРасширеннаяПодсказка" id="47"/>
+								</LabelField>
+								<InputField name="ЗакрываемыеРемонтыID" id="48">
+									<DataPath>Объект.ЗакрываемыеРемонты.ID</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыIDКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыIDРасширеннаяПодсказка" id="50"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыОбъектРемонта" id="51">
+									<DataPath>Объект.ЗакрываемыеРемонты.ОбъектРемонта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыОбъектРемонтаКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыОбъектРемонтаРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыВидРемонта" id="54">
+									<DataPath>Объект.ЗакрываемыеРемонты.ВидРемонта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыВидРемонтаКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыВидРемонтаРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыДатаНачала" id="57">
+									<DataPath>Объект.ЗакрываемыеРемонты.ДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыДатаНачалаКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыДатаНачалаРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыДатаОкончания" id="60">
+									<DataPath>Объект.ЗакрываемыеРемонты.ДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыДатаОкончанияКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыДатаОкончанияРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<CheckBoxField name="ЗакрываемыеРемонтыОтменен" id="63">
+									<DataPath>Объект.ЗакрываемыеРемонты.Отменен</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗакрываемыеРемонтыОтмененКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыОтмененРасширеннаяПодсказка" id="65"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЗакрываемыеРемонтыПеренесен" id="66">
+									<DataPath>Объект.ЗакрываемыеРемонты.Перенесен</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗакрываемыеРемонтыПеренесенКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыПеренесенРасширеннаяПодсказка" id="68"/>
+								</CheckBoxField>
+								<InputField name="ЗакрываемыеРемонтыНоваяДатаНачала" id="69">
+									<DataPath>Объект.ЗакрываемыеРемонты.НоваяДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыНоваяДатаНачалаКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыНоваяДатаНачалаРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыНоваяДатаОкончания" id="72">
+									<DataPath>Объект.ЗакрываемыеРемонты.НоваяДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыНоваяДатаОкончанияКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыНоваяДатаОкончанияРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыПричинаЗакрытия" id="75">
+									<DataPath>Объект.ЗакрываемыеРемонты.ПричинаЗакрытия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыПричинаЗакрытияКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыПричинаЗакрытияРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ЗакрываемыеРемонтыДокументОснование" id="104">
+									<DataPath>Объект.ЗакрываемыеРемонты.ДокументОснование</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеРемонтыДокументОснованиеКонтекстноеМеню" id="105"/>
+									<ExtendedTooltip name="ЗакрываемыеРемонтыДокументОснованиеРасширеннаяПодсказка" id="106"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаЗакрываемыеЗаявки" id="24">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрываемые заявки</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.ЗакрываемыеЗаявки.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаЗакрываемыеЗаявкиРасширеннаяПодсказка" id="25"/>
+					<ChildItems>
+						<Table name="ЗакрываемыеЗаявки" id="26">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ЗакрываемыеЗаявки</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗакрываемыеЗаявкиКонтекстноеМеню" id="27"/>
+							<AutoCommandBar name="ЗакрываемыеЗаявкиКоманднаяПанель" id="28"/>
+							<ExtendedTooltip name="ЗакрываемыеЗаявкиРасширеннаяПодсказка" id="29"/>
+							<SearchStringAddition name="ЗакрываемыеЗаявкиСтрокаПоиска" id="93">
+								<AdditionSource>
+									<Item>ЗакрываемыеЗаявки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеЗаявкиСтрокаПоискаКонтекстноеМеню" id="94"/>
+								<ExtendedTooltip name="ЗакрываемыеЗаявкиСтрокаПоискаРасширеннаяПодсказка" id="95"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗакрываемыеЗаявкиСостояниеПросмотра" id="96">
+								<AdditionSource>
+									<Item>ЗакрываемыеЗаявки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеЗаявкиСостояниеПросмотраКонтекстноеМеню" id="97"/>
+								<ExtendedTooltip name="ЗакрываемыеЗаявкиСостояниеПросмотраРасширеннаяПодсказка" id="98"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗакрываемыеЗаявкиУправлениеПоиском" id="99">
+								<AdditionSource>
+									<Item>ЗакрываемыеЗаявки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеЗаявкиУправлениеПоискомКонтекстноеМеню" id="100"/>
+								<ExtendedTooltip name="ЗакрываемыеЗаявкиУправлениеПоискомРасширеннаяПодсказка" id="101"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ЗакрываемыеЗаявкиВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ЗакрываемыеЗаявкиНомерСтроки" id="30">
+									<DataPath>Объект.ЗакрываемыеЗаявки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеЗаявкиНомерСтрокиКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ЗакрываемыеЗаявкиНомерСтрокиРасширеннаяПодсказка" id="32"/>
+								</LabelField>
+								<InputField name="ЗакрываемыеЗаявкиЗаявка" id="33">
+									<DataPath>Объект.ЗакрываемыеЗаявки.Заявка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеЗаявкиЗаявкаКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ЗакрываемыеЗаявкиЗаявкаРасширеннаяПодсказка" id="35"/>
+								</InputField>
+								<InputField name="ЗакрываемыеЗаявкиПричинаЗакрытия" id="36">
+									<DataPath>Объект.ЗакрываемыеЗаявки.ПричинаЗакрытия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеЗаявкиПричинаЗакрытияКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ЗакрываемыеЗаявкиПричинаЗакрытияРасширеннаяПодсказка" id="38"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаЗакрываемыеНаряды" id="110">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрываемые наряды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрываемые наряды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.ЗакрываемыеНаряды.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаЗакрываемыеНарядыРасширеннаяПодсказка" id="111"/>
+					<ChildItems>
+						<Table name="ЗакрываемыеНаряды" id="112">
+							<ReadOnly>true</ReadOnly>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ЗакрываемыеНаряды</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗакрываемыеНарядыКонтекстноеМеню" id="113"/>
+							<AutoCommandBar name="ЗакрываемыеНарядыКоманднаяПанель" id="114">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ЗакрываемыеНарядыРасширеннаяПодсказка" id="115"/>
+							<SearchStringAddition name="ЗакрываемыеНарядыСтрокаПоиска" id="116">
+								<AdditionSource>
+									<Item>ЗакрываемыеНаряды</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеНарядыСтрокаПоискаКонтекстноеМеню" id="117"/>
+								<ExtendedTooltip name="ЗакрываемыеНарядыСтрокаПоискаРасширеннаяПодсказка" id="118"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗакрываемыеНарядыСостояниеПросмотра" id="119">
+								<AdditionSource>
+									<Item>ЗакрываемыеНаряды</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеНарядыСостояниеПросмотраКонтекстноеМеню" id="120"/>
+								<ExtendedTooltip name="ЗакрываемыеНарядыСостояниеПросмотраРасширеннаяПодсказка" id="121"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗакрываемыеНарядыУправлениеПоиском" id="122">
+								<AdditionSource>
+									<Item>ЗакрываемыеНаряды</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗакрываемыеНарядыУправлениеПоискомКонтекстноеМеню" id="123"/>
+								<ExtendedTooltip name="ЗакрываемыеНарядыУправлениеПоискомРасширеннаяПодсказка" id="124"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ЗакрываемыеНарядыВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ЗакрываемыеНарядыНомерСтроки" id="125">
+									<DataPath>Объект.ЗакрываемыеНаряды.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеНарядыНомерСтрокиКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="ЗакрываемыеНарядыНомерСтрокиРасширеннаяПодсказка" id="127"/>
+								</LabelField>
+								<InputField name="ЗакрываемыеНарядыНаряд" id="128">
+									<DataPath>Объект.ЗакрываемыеНаряды.Наряд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗакрываемыеНарядыНарядКонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="ЗакрываемыеНарядыНарядРасширеннаяПодсказка" id="130"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительныеРеквизиты" id="102">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="103"/>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ППРИнициаторИОтветственный" id="82">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ППРИнициатор и ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ППРИнициатор и ответственный</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ППРИнициаторИОтветственныйРасширеннаяПодсказка" id="83"/>
+			<ChildItems>
+				<InputField name="ДокументОснование" id="16">
+					<DataPath>Объект.ДокументОснование</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ-основание</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="Ответственный" id="13">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Автор" id="107">
+					<DataPath>Объект.Автор</DataPath>
+					<Enabled>false</Enabled>
+					<ContextMenu name="АвторКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="109"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.торо_ЗакрытиеЗаявокИРемонтов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="ЗапретитьРедактирование" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запретить редактирование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.торо_ОтмененныеЗаявки.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>InformationRegister.торо_ОтмененныеРемонты.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>2:f2e2fba1-b0a2-4779-88fb-cb26592aff2e</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+		<CommandBar>
+			<Item>
+				<Command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

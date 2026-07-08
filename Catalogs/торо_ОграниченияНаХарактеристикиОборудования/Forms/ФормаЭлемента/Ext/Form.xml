@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Описание" id="10">
+			<DataPath>Объект.Описание</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<HorizontalStretch>true</HorizontalStretch>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ОписаниеКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<Table name="СписокОграничений" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.СписокОграничений</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокОграниченийКонтекстноеМеню" id="17"/>
+			<AutoCommandBar name="СписокОграниченийКоманднаяПанель" id="18"/>
+			<ExtendedTooltip name="СписокОграниченийРасширеннаяПодсказка" id="19"/>
+			<SearchStringAddition name="СписокОграниченийСтрокаПоиска" id="20">
+				<AdditionSource>
+					<Item>СписокОграничений</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокОграниченийСтрокаПоискаКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="СписокОграниченийСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокОграниченийСостояниеПросмотра" id="23">
+				<AdditionSource>
+					<Item>СписокОграничений</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокОграниченийСостояниеПросмотраКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="СписокОграниченийСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокОграниченийУправлениеПоиском" id="26">
+				<AdditionSource>
+					<Item>СписокОграничений</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокОграниченийУправлениеПоискомКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="СписокОграниченийУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="BeforeRowChange">СписокОграниченийПередНачаломИзменения</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="СписокОграниченийХарактеристика" id="38">
+					<DataPath>Объект.СписокОграничений.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="СписокОграниченийХарактеристикаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="СписокОграниченийХарактеристикаРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">СписокОграниченийХарактеристикаПриИзменении</Event>
+						<Event name="StartChoice">СписокОграниченийХарактеристикаНачалоВыбора</Event>
+						<Event name="ChoiceProcessing">СписокОграниченийХарактеристикаОбработкаВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="СписокОграниченийВидСравнения" id="35">
+					<DataPath>Объект.СписокОграничений.ВидСравнения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="СписокОграниченийВидСравненияКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="СписокОграниченийВидСравненияРасширеннаяПодсказка" id="37"/>
+					<Events>
+						<Event name="StartChoice">СписокОграниченийВидСравненияНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="СписокОграниченийЗначение" id="49">
+					<DataPath>Объект.СписокОграничений.Значение</DataPath>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<QuickChoice>false</QuickChoice>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ChoiceParameterLinks>
+						<xr:Link>
+							<xr:Name>Отбор.Владелец</xr:Name>
+							<xr:DataPath xsi:type="xs:string">Items.СписокОграничений.CurrentData.Характеристика</xr:DataPath>
+							<xr:ValueChange>Clear</xr:ValueChange>
+						</xr:Link>
+					</ChoiceParameterLinks>
+					<TypeLink>
+						<xr:DataPath>Items.СписокОграничений.CurrentData.Характеристика</xr:DataPath>
+						<xr:LinkItem>0</xr:LinkItem>
+					</TypeLink>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="СписокОграниченийЗначениеКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="СписокОграниченийЗначениеРасширеннаяПодсказка" id="51"/>
+					<Events>
+						<Event name="OnChange">СписокОграниченийЗначениеПриИзменении</Event>
+						<Event name="ChoiceProcessing">СписокОграниченийЗначениеОбработкаВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="13">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<HorizontalStretch>true</HorizontalStretch>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_ОграниченияНаХарактеристикиОборудования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

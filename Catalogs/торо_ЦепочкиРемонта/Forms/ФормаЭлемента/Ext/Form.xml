@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Ссылка" id="1">
+			<DataPath>Объект.Ref</DataPath>
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СсылкаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Родитель" id="10">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="РодительКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<UsualGroup name="НаименованиеИКод" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование и код</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование и код</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="НаименованиеИКодРасширеннаяПодсказка" id="54"/>
+			<ChildItems>
+				<InputField name="Код" id="4">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Наименование" id="7">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="СпособУчетаДатыОтсчета" id="13">
+			<DataPath>Объект.СпособУчетаДатыОтсчета</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ContextMenu name="СпособУчетаДатыОтсчетаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="СпособУчетаДатыОтсчетаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Table name="ПоследовательностьРемонтов" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ПоследовательностьРемонтов</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учитывать простои</v8:content>
+				</v8:item>
+			</Title>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПоследовательностьРемонтовКонтекстноеМеню" id="17"/>
+			<AutoCommandBar name="ПоследовательностьРемонтовКоманднаяПанель" id="18"/>
+			<ExtendedTooltip name="ПоследовательностьРемонтовРасширеннаяПодсказка" id="19"/>
+			<SearchStringAddition name="ПоследовательностьРемонтовСтрокаПоиска" id="55">
+				<AdditionSource>
+					<Item>ПоследовательностьРемонтов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоследовательностьРемонтовСтрокаПоискаКонтекстноеМеню" id="56"/>
+				<ExtendedTooltip name="ПоследовательностьРемонтовСтрокаПоискаРасширеннаяПодсказка" id="57"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПоследовательностьРемонтовСостояниеПросмотра" id="58">
+				<AdditionSource>
+					<Item>ПоследовательностьРемонтов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоследовательностьРемонтовСостояниеПросмотраКонтекстноеМеню" id="59"/>
+				<ExtendedTooltip name="ПоследовательностьРемонтовСостояниеПросмотраРасширеннаяПодсказка" id="60"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПоследовательностьРемонтовУправлениеПоиском" id="61">
+				<AdditionSource>
+					<Item>ПоследовательностьРемонтов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПоследовательностьРемонтовУправлениеПоискомКонтекстноеМеню" id="62"/>
+				<ExtendedTooltip name="ПоследовательностьРемонтовУправлениеПоискомРасширеннаяПодсказка" id="63"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnStartEdit">ПоследовательностьРемонтовПриНачалеРедактирования</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ПоследовательностьРемонтовНомерСтроки" id="20">
+					<DataPath>Объект.ПоследовательностьРемонтов.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>3</Width>
+					<ContextMenu name="ПоследовательностьРемонтовНомерСтрокиКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовНомерСтрокиРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<InputField name="ПоследовательностьРемонтовВидРемонта" id="23">
+					<DataPath>Объект.ПоследовательностьРемонтов.ВидРемонта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>20</Width>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="ПоследовательностьРемонтовВидРемонтаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовВидРемонтаРасширеннаяПодсказка" id="25"/>
+					<Events>
+						<Event name="ChoiceProcessing">ПоследовательностьРемонтовВидРемонтаОбработкаВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПоследовательностьРемонтовНормативныйРемонт" id="26">
+					<DataPath>Объект.ПоследовательностьРемонтов.НормативныйРемонт</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Технологическая карта</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>20</Width>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<TextEdit>false</TextEdit>
+					<ChoiceParameters>
+						<app:item name="Отбор.Статус">
+							<app:value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">Enum.торо_СтатусыНормативныхРемонтовИТехКарт.EnumValue.Действует</Value>
+							</app:value>
+						</app:item>
+					</ChoiceParameters>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="ПоследовательностьРемонтовНормативныйРемонтКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовНормативныйРемонтРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ПоследовательностьРемонтовСпособПланирования" id="29">
+					<DataPath>Объект.ПоследовательностьРемонтов.СпособПланирования</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>20</Width>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="ПоследовательностьРемонтовСпособПланированияКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовСпособПланированияРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ПоследовательностьРемонтовГрафикРемонтныхРабот" id="32">
+					<DataPath>Объект.ПоследовательностьРемонтов.ГрафикРемонтныхРабот</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>20</Width>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="ПоследовательностьРемонтовГрафикРемонтныхРаботКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовГрафикРемонтныхРаботРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ПоследовательностьРемонтовСпособВыполнения" id="35">
+					<DataPath>Объект.ПоследовательностьРемонтов.СпособВыполнения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>20</Width>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="ПоследовательностьРемонтовСпособВыполненияКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовСпособВыполненияРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<CheckBoxField name="ПоследовательностьРемонтовРазрешитьСокращатьМежремонтныйПериодПриПланировании" id="38">
+					<DataPath>Объект.ПоследовательностьРемонтов.РазрешитьСокращатьМежремонтныйПериодПриПланировании</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СМИ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разрешить сокращать межремонтный интервал</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоследовательностьРемонтовРазрешитьСокращатьМежремонтныйПериодПриПланированииКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовРазрешитьСокращатьМежремонтныйПериодПриПланированииРасширеннаяПодсказка" id="40"/>
+				</CheckBoxField>
+				<CheckBoxField name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРаботыОборудования" id="41">
+					<DataPath>Объект.ПоследовательностьРемонтов.НеУчитыватьПриПланированииГрафикРаботыОборудования</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не учитывать ГРО</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не учитывать график работы оборудования</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРаботыОборудованияКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРаботыОборудованияРасширеннаяПодсказка" id="43"/>
+				</CheckBoxField>
+				<CheckBoxField name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРемонтныхРабот" id="44">
+					<DataPath>Объект.ПоследовательностьРемонтов.НеУчитыватьПриПланированииГрафикРемонтныхРабот</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не учитывать ГРР</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не учитывать график ремонтных работ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРемонтныхРаботКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовНеУчитыватьПриПланированииГрафикРемонтныхРаботРасширеннаяПодсказка" id="46"/>
+				</CheckBoxField>
+				<CheckBoxField name="ПоследовательностьРемонтовНеУчитыватьПродолжительность" id="47">
+					<DataPath>Объект.ПоследовательностьРемонтов.НеУчитыватьПродолжительность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоследовательностьРемонтовНеУчитыватьПродолжительностьКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовНеУчитыватьПродолжительностьРасширеннаяПодсказка" id="49"/>
+				</CheckBoxField>
+				<CheckBoxField name="ПоследовательностьРемонтовИспользоватьКоэффициентыРемонтныхОсобенностей" id="64">
+					<DataPath>Объект.ПоследовательностьРемонтов.ИспользоватьКоэффициентыРемонтныхОсобенностей</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Использовать КРО</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Использовать коэффициенты ремонтных особенностей</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПоследовательностьРемонтовИспользоватьКоэффициентыРемонтныхОсобенностейКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ПоследовательностьРемонтовИспользоватьКоэффициентыРемонтныхОсобенностейРасширеннаяПодсказка" id="66"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_ЦепочкиРемонта</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.торо_РемонтныеЦиклыОборудования.StandardCommand.OpenByValue.ВидЦепочки</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

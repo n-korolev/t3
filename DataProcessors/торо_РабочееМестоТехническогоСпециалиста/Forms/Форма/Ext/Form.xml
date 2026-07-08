@@ -1,0 +1,3578 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<CommandBarLocation>None</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<CommandBar name="Группа3" id="194">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<CommandSource>Form</CommandSource>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="195"/>
+			<ChildItems>
+				<Button name="ФормаСправка" id="196">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.StandardCommand.Help</CommandName>
+					<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+					<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="197"/>
+				</Button>
+				<Button name="ФормаНастройкиОтбора" id="198">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.НастройкиОтбора</CommandName>
+					<Picture>
+						<xr:Ref>CommonPicture.торо_НастройкиРабочегоМеста</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаНастройкиОтбораРасширеннаяПодсказка" id="199"/>
+				</Button>
+				<Button name="ФормаОбновитьРемонты" id="446">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.ОбновитьРемонты</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.Refresh</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаОбновитьРемонтыРасширеннаяПодсказка" id="447"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="Группа6" id="543">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отборы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отборы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<CollapsedRepresentationTitle>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отборы</v8:content>
+				</v8:item>
+			</CollapsedRepresentationTitle>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="544"/>
+			<ChildItems>
+				<UsualGroup name="Группа2" id="186">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация / Исполнитель / Статус ОР</v8:content>
+						</v8:item>
+					</Title>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="187"/>
+					<ChildItems>
+						<InputField name="Организация" id="188">
+							<DataPath>Объект.Организация</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="189"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="190"/>
+							<Events>
+								<Event name="OnChange">ОрганизацияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="ГруппаПодразделение" id="528">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделение</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подразделение</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>StrongSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаПодразделениеРасширеннаяПодсказка" id="529"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьОтборПоПодразделению" id="548">
+									<DataPath>Объект.ИспользоватьОтборПоПодразделению</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подразделение</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Left</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользоватьОтборПоПодразделениюКонтекстноеМеню" id="549"/>
+									<ExtendedTooltip name="ИспользоватьОтборПоПодразделениюРасширеннаяПодсказка" id="550"/>
+									<Events>
+										<Event name="OnChange">ИспользоватьОтборПоПодразделениюПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ПодразделениеИнициатор" id="191">
+									<DataPath>Объект.ПодразделениеИнициатор</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ContextMenu name="ПодразделениеИнициаторКонтекстноеМеню" id="192"/>
+									<ExtendedTooltip name="ПодразделениеИнициаторРасширеннаяПодсказка" id="193"/>
+									<Events>
+										<Event name="OnChange">ПодразделениеИнициаторПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОтборовДляАдресации" id="578">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнитель</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа отборов для адресации</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОтборовДляАдресацииРасширеннаяПодсказка" id="579"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПодразделениеБригада" id="596">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подразделение бригада</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подразделение бригада</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>StrongSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ThroughAlign>Use</ThroughAlign>
+							<ExtendedTooltip name="ГруппаПодразделениеБригадаРасширеннаяПодсказка" id="597"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаИсполнитель" id="600">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус документа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус документа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>33</Width>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаИсполнительРасширеннаяПодсказка" id="601"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоПодразделениюИсполнителю" id="608">
+											<DataPath>Объект.ИспользоватьОтборПоПодразделениюИсполнителю</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подразделение-исполнитель</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоПодразделениюИсполнителюКонтекстноеМеню" id="609"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоПодразделениюИсполнителюРасширеннаяПодсказка" id="610"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоПодразделениюИсполнителюПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="ПодразделениеИсполнитель" id="611">
+											<DataPath>Объект.ПодразделениеИсполнитель</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ПодразделениеИсполнительКонтекстноеМеню" id="612"/>
+											<ExtendedTooltip name="ПодразделениеИсполнительРасширеннаяПодсказка" id="613"/>
+											<Events>
+												<Event name="OnChange">ПодразделениеПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаБригада" id="559">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус документа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус документа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>33</Width>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ГруппаБригадаРасширеннаяПодсказка" id="560"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоБригаде" id="567">
+											<DataPath>Объект.ИспользоватьОтборПоБригаде</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Бригада</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоБригадеКонтекстноеМеню" id="568"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоБригадеРасширеннаяПодсказка" id="569"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоБригадеПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="Бригада" id="570">
+											<DataPath>Объект.Бригада</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Бригада</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<ContextMenu name="БригадаКонтекстноеМеню" id="571"/>
+											<ExtendedTooltip name="БригадаРасширеннаяПодсказка" id="572"/>
+											<Events>
+												<Event name="OnChange">ОтборПоБригадеПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКонтрагентыДоговор" id="598">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа контрагенты договор</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа контрагенты договор</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>StrongSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКонтрагентыДоговорРасширеннаяПодсказка" id="599"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКонтрагент" id="580">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контрагент</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа контрагент</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонтрагентРасширеннаяПодсказка" id="581"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоКонтграгенту" id="584">
+											<DataPath>Объект.ИспользоватьОтборПоКонтрагенту</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Контрагент</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоКонтграгентуКонтекстноеМеню" id="585"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоКонтграгентуРасширеннаяПодсказка" id="586"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоКонтграгентуПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="Контагент" id="590">
+											<DataPath>Объект.Контрагент</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="КонтагентКонтекстноеМеню" id="591"/>
+											<ExtendedTooltip name="КонтагентРасширеннаяПодсказка" id="592"/>
+											<Events>
+												<Event name="OnChange">КонтагентПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДоговор" id="582">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа договор</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа договор</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДоговорРасширеннаяПодсказка" id="583"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоДоговору" id="587">
+											<DataPath>Объект.ИспользоватьОтборПоДоговору</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Договор</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоДоговоруКонтекстноеМеню" id="588"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоДоговоруРасширеннаяПодсказка" id="589"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоДоговоруПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="Договор" id="593">
+											<DataPath>Объект.Договор</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ДоговорКонтекстноеМеню" id="594"/>
+											<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="595"/>
+											<Events>
+												<Event name="OnChange">ДоговорПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСтатусРемонтаТипДокумента" id="651">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа статус ремонта тип документа</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа статус ремонта тип документа</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>StrongSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСтатусРемонтаТипДокументаРасширеннаяПодсказка" id="652"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСтатусРемонта" id="524">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус Ремонта</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус ремонта</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>33</Width>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСтатусРемонтаРасширеннаяПодсказка" id="525"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоСтатусуРемонта" id="200">
+											<DataPath>ИспользоватьОтборПоСтатусуРемонта</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статус ремонта</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоСтатусуРемонтаКонтекстноеМеню" id="201"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоСтатусуРемонтаРасширеннаяПодсказка" id="202"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоСтатусуРемонтаПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="СтатусРемонта" id="203">
+											<DataPath>СтатусРемонта</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статус ремонта</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<Width>10</Width>
+											<ChoiceButton>true</ChoiceButton>
+											<ClearButton>true</ClearButton>
+											<TextEdit>false</TextEdit>
+											<ContextMenu name="СтатусРемонтаКонтекстноеМеню" id="204"/>
+											<ExtendedTooltip name="СтатусРемонтаРасширеннаяПодсказка" id="205"/>
+											<Events>
+												<Event name="StartChoice">СтатусРемонтаНачалоВыбора</Event>
+												<Event name="Clearing">СтатусРемонтаОчистка</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСтатусМероприятия" id="658">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус Мероприятия</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа статус ремонта</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>33</Width>
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСтатусМероприятияРасширеннаяПодсказка" id="659"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоСтатусуМероприятия" id="660">
+											<DataPath>ИспользоватьОтборПоСтатусуМероприятия</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статус мероприятия</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоСтатусуМероприятияКонтекстноеМеню" id="661"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоСтатусуМероприятияРасширеннаяПодсказка" id="662"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоСтатусуМероприятияПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="СтатусМероприятия" id="663">
+											<DataPath>СтатусМероприятия</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статус ремонта</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<Width>10</Width>
+											<ChoiceButton>true</ChoiceButton>
+											<ClearButton>true</ClearButton>
+											<TextEdit>false</TextEdit>
+											<ContextMenu name="СтатусМероприятияКонтекстноеМеню" id="664"/>
+											<ExtendedTooltip name="СтатусМероприятияРасширеннаяПодсказка" id="665"/>
+											<Events>
+												<Event name="StartChoice">СтатусМероприятияНачалоВыбора</Event>
+												<Event name="Clearing">СтатусМероприятияОчистка</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаТипДокумента" id="639">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа тип документа</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа тип документа</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаТипДокументаРасширеннаяПодсказка" id="640"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборТипДокумента" id="641">
+											<DataPath>Объект.ИспользоватьОтборТипДокумента</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Тип документа</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборТипДокументаКонтекстноеМеню" id="642"/>
+											<ExtendedTooltip name="ИспользоватьОтборТипДокументаРасширеннаяПодсказка" id="643"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборТипДокументаПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<InputField name="ТипДокумента" id="644">
+											<DataPath>Объект.ТипДокумента</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.торо_ВидыДокументовНачалаЦепочкиРемонтов.EnumValue.ВнешнееОснованиеДляРабот</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.торо_ВидыДокументовНачалаЦепочкиРемонтов.EnumValue.ВыявленныйДефект</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.торо_ВидыДокументовНачалаЦепочкиРемонтов.EnumValue.ПланГрафикППР</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="ТипДокументаКонтекстноеМеню" id="645"/>
+											<ExtendedTooltip name="ТипДокументаРасширеннаяПодсказка" id="646"/>
+											<Events>
+												<Event name="OnChange">ТипДокументаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа5" id="637">
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="638"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОстановочные" id="526">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Остановочные</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа остановочные</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОстановочныеРасширеннаяПодсказка" id="527"/>
+							<ChildItems>
+								<CheckBoxField name="флОстановочные" id="518">
+									<DataPath>флОстановочные</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="флОстановочныеКонтекстноеМеню" id="519"/>
+									<ExtendedTooltip name="флОстановочныеРасширеннаяПодсказка" id="520"/>
+									<Events>
+										<Event name="OnChange">флОстановочныеПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="ДокументОстановочного" id="521">
+									<DataPath>ДокументОстановочного</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ClearButton>true</ClearButton>
+									<OpenButton>false</OpenButton>
+									<ContextMenu name="ДокументОстановочногоКонтекстноеМеню" id="522"/>
+									<ExtendedTooltip name="ДокументОстановочногоРасширеннаяПодсказка" id="523"/>
+									<Events>
+										<Event name="OnChange">ДокументОстановочногоПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="2"/>
+			<Events>
+				<Event name="OnCurrentPageChange">СтраницыПриСменеСтраницы</Event>
+			</Events>
+			<ChildItems>
+				<Page name="СтраницаРемонты" id="180">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаРемонтыРасширеннаяПодсказка" id="181"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРемонты" id="3">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ремонты</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРемонтыРасширеннаяПодсказка" id="4"/>
+							<ChildItems>
+								<Table name="Ремонты" id="232">
+									<RowSelectionMode>Row</RowSelectionMode>
+									<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<EnableStartDrag>true</EnableStartDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Ремонты</DataPath>
+									<RowPictureDataPath>~Ремонты.DefaultPicture</RowPictureDataPath>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<AutoRefresh>true</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="РемонтыКонтекстноеМеню" id="233"/>
+									<AutoCommandBar name="РемонтыКоманднаяПанель" id="234">
+										<ChildItems>
+											<Button name="ФормаОткрытьЗакрытиеЗаявокИРемонтов" id="614">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОткрытьЗакрытиеЗаявокИРемонтов</CommandName>
+												<ExtendedTooltip name="ФормаОткрытьЗакрытиеЗаявокИРемонтовРасширеннаяПодсказка" id="615"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="РемонтыРасширеннаяПодсказка" id="235"/>
+									<SearchStringAddition name="РемонтыСтрокаПоиска" id="452">
+										<AdditionSource>
+											<Item>Ремонты</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="РемонтыСтрокаПоискаКонтекстноеМеню" id="453"/>
+										<ExtendedTooltip name="РемонтыСтрокаПоискаРасширеннаяПодсказка" id="454"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="РемонтыСостояниеПросмотра" id="455">
+										<AdditionSource>
+											<Item>Ремонты</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="РемонтыСостояниеПросмотраКонтекстноеМеню" id="456"/>
+										<ExtendedTooltip name="РемонтыСостояниеПросмотраРасширеннаяПодсказка" id="457"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="РемонтыУправлениеПоиском" id="458">
+										<AdditionSource>
+											<Item>Ремонты</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="РемонтыУправлениеПоискомКонтекстноеМеню" id="459"/>
+										<ExtendedTooltip name="РемонтыУправлениеПоискомРасширеннаяПодсказка" id="460"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">РемонтыВыбор</Event>
+										<Event name="OnActivateRow">РемонтыПриАктивизацииСтроки</Event>
+									</Events>
+									<ChildItems>
+										<CheckBoxField name="РемонтыОбеспечен" id="625">
+											<DataPath>Ремонты.Обеспечен</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Обеспечен</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HeaderPicture>
+												<xr:Ref>CommonPicture.торо_Обеспечен</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</HeaderPicture>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РемонтыОбеспеченКонтекстноеМеню" id="626"/>
+											<ExtendedTooltip name="РемонтыОбеспеченРасширеннаяПодсказка" id="627"/>
+										</CheckBoxField>
+										<CheckBoxField name="РемонтыВведенаЗаявка" id="239">
+											<DataPath>Ремонты.ВведенаЗаявка</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>З</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По ремонту имеются проведенные Заявки</v8:content>
+												</v8:item>
+											</ToolTip>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РемонтыВведенаЗаявкаКонтекстноеМеню" id="240"/>
+											<ExtendedTooltip name="РемонтыВведенаЗаявкаРасширеннаяПодсказка" id="241"/>
+										</CheckBoxField>
+										<CheckBoxField name="РемонтыГарантийныйРемонт" id="515">
+											<DataPath>Ремонты.ГарантийныйРемонт</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>На дату ремонта для объекта имеется действующая гарантия</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HeaderPicture>
+												<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</HeaderPicture>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РемонтыГарантийныйРемонтКонтекстноеМеню" id="516"/>
+											<ExtendedTooltip name="РемонтыГарантийныйРемонтРасширеннаяПодсказка" id="517"/>
+										</CheckBoxField>
+										<LabelField name="РемонтыПланируемаяДатаНачалаРемонта" id="269">
+											<DataPath>Ремонты.ПланируемаяДатаНачалаРемонта</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РемонтыПланируемаяДатаНачалаРемонтаКонтекстноеМеню" id="270"/>
+											<ExtendedTooltip name="РемонтыПланируемаяДатаНачалаРемонтаРасширеннаяПодсказка" id="271"/>
+										</LabelField>
+										<LabelField name="РемонтыПланируемаяДатаОкончанияРемонта" id="272">
+											<DataPath>Ремонты.ПланируемаяДатаОкончанияРемонта</DataPath>
+											<UserVisible>
+												<xr:Common>false</xr:Common>
+											</UserVisible>
+											<ContextMenu name="РемонтыПланируемаяДатаОкончанияРемонтаКонтекстноеМеню" id="273"/>
+											<ExtendedTooltip name="РемонтыПланируемаяДатаОкончанияРемонтаРасширеннаяПодсказка" id="274"/>
+										</LabelField>
+										<LabelField name="РемонтыДокумент" id="245">
+											<DataPath>Ремонты.Документ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Основание</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РемонтыДокументКонтекстноеМеню" id="246"/>
+											<ExtendedTooltip name="РемонтыДокументРасширеннаяПодсказка" id="247"/>
+										</LabelField>
+										<LabelField name="РемонтыДокументПлановыхДат" id="616">
+											<DataPath>Ремонты.ДокументПлановыхДат</DataPath>
+											<ContextMenu name="РемонтыДокументПлановыхДатКонтекстноеМеню" id="617"/>
+											<ExtendedTooltip name="РемонтыДокументПлановыхДатРасширеннаяПодсказка" id="618"/>
+										</LabelField>
+										<LabelField name="РемонтыОбъектРемонта" id="257">
+											<DataPath>Ремонты.ОбъектРемонта</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Объект ремонта</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РемонтыОбъектРемонтаКонтекстноеМеню" id="258"/>
+											<ExtendedTooltip name="РемонтыОбъектРемонтаРасширеннаяПодсказка" id="259"/>
+										</LabelField>
+										<LabelField name="РемонтыВидРемонта" id="242">
+											<DataPath>Ремонты.ВидРемонта</DataPath>
+											<ContextMenu name="РемонтыВидРемонтаКонтекстноеМеню" id="243"/>
+											<ExtendedTooltip name="РемонтыВидРемонтаРасширеннаяПодсказка" id="244"/>
+										</LabelField>
+										<LabelField name="РемонтыОписаниеДефекта" id="622">
+											<DataPath>Ремонты.ОписаниеДефекта</DataPath>
+											<ContextMenu name="РемонтыОписаниеДефектаКонтекстноеМеню" id="623"/>
+											<ExtendedTooltip name="РемонтыОписаниеДефектаРасширеннаяПодсказка" id="624"/>
+										</LabelField>
+										<LabelField name="РемонтыИсполнитель" id="251">
+											<DataPath>Ремонты.Исполнитель</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Планируемый исполнитель</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Top</TitleLocation>
+											<ContextMenu name="РемонтыИсполнительКонтекстноеМеню" id="252"/>
+											<ExtendedTooltip name="РемонтыИсполнительРасширеннаяПодсказка" id="253"/>
+										</LabelField>
+										<LabelField name="РемонтыБригада" id="573">
+											<DataPath>Ремонты.Бригада</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Бригада / Договор</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Top</TitleLocation>
+											<ContextMenu name="РемонтыБригадаКонтекстноеМеню" id="574"/>
+											<ExtendedTooltip name="РемонтыБригадаРасширеннаяПодсказка" id="575"/>
+										</LabelField>
+										<LabelField name="РемонтыКритичностьДефекта" id="254">
+											<DataPath>Ремонты.КритичностьДефекта</DataPath>
+											<ContextMenu name="РемонтыКритичностьДефектаКонтекстноеМеню" id="255"/>
+											<ExtendedTooltip name="РемонтыКритичностьДефектаРасширеннаяПодсказка" id="256"/>
+										</LabelField>
+										<LabelField name="РемонтыСтатусРемонта" id="631">
+											<DataPath>Ремонты.СтатусРемонта</DataPath>
+											<ContextMenu name="РемонтыСтатусРемонтаКонтекстноеМеню" id="632"/>
+											<ExtendedTooltip name="РемонтыСтатусРемонтаРасширеннаяПодсказка" id="633"/>
+										</LabelField>
+										<LabelField name="РемонтыПодразделение" id="275">
+											<DataPath>Ремонты.Подразделение</DataPath>
+											<ContextMenu name="РемонтыПодразделениеКонтекстноеМеню" id="276"/>
+											<ExtendedTooltip name="РемонтыПодразделениеРасширеннаяПодсказка" id="277"/>
+										</LabelField>
+										<LabelField name="РемонтыСостояниеОР" id="281">
+											<DataPath>Ремонты.СостояниеОР</DataPath>
+											<ContextMenu name="РемонтыСостояниеОРКонтекстноеМеню" id="282"/>
+											<ExtendedTooltip name="РемонтыСостояниеОРРасширеннаяПодсказка" id="283"/>
+										</LabelField>
+										<LabelField name="РемонтыПриоритетОР" id="278">
+											<DataPath>Ремонты.ПриоритетОР</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Критичность ОР</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РемонтыПриоритетОРКонтекстноеМеню" id="279"/>
+											<ExtendedTooltip name="РемонтыПриоритетОРРасширеннаяПодсказка" id="280"/>
+										</LabelField>
+										<ColumnGroup name="ГруппаСлужебныеКолонки" id="332">
+											<Visible>false</Visible>
+											<Enabled>false</Enabled>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Служебные колонки</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа служебные колонки</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаСлужебныеКолонкиРасширеннаяПодсказка" id="333"/>
+											<ChildItems>
+												<CheckBoxField name="РемонтыЗавершенные" id="329">
+													<DataPath>Ремонты.Завершенные</DataPath>
+													<Visible>false</Visible>
+													<Enabled>false</Enabled>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="РемонтыЗавершенныеКонтекстноеМеню" id="330"/>
+													<ExtendedTooltip name="РемонтыЗавершенныеРасширеннаяПодсказка" id="331"/>
+												</CheckBoxField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа1" id="184">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Заявки / Наряды / Акты</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ChildItemsWidth>Equal</ChildItemsWidth>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="185"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗаявкиНаРемонт" id="102">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сметы ремонта (заявки на ремонт)</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+									<VerticalStretch>true</VerticalStretch>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаЗаявкиНаРемонтРасширеннаяПодсказка" id="103"/>
+									<ChildItems>
+										<Table name="ЗаявкиНаРемонт" id="300">
+											<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>ЗаявкиНаРемонт</DataPath>
+											<RowPictureDataPath>ЗаявкиНаРемонт.Картинка</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="ЗаявкиНаРемонтКонтекстноеМеню" id="301"/>
+											<AutoCommandBar name="ЗаявкиНаРемонтКоманднаяПанель" id="302">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ЗаявкиНаРемонтДобавитьЗаявку" id="327">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ДобавитьЗаявку</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Добавить заявку</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ЗаявкиНаРемонтДобавитьЗаявкуРасширеннаяПодсказка" id="328"/>
+													</Button>
+													<Button name="ЗаявкиНаРемонтОбновить" id="334">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<Representation>Picture</Representation>
+														<CommandName>Form.Item.ЗаявкиНаРемонт.StandardCommand.Refresh</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ЗаявкиНаРемонтОбновитьРасширеннаяПодсказка" id="335"/>
+													</Button>
+													<Button name="ЗаявкиНаРемонтНайти" id="336">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.ЗаявкиНаРемонт.StandardCommand.Find</CommandName>
+														<ExtendedTooltip name="ЗаявкиНаРемонтНайтиРасширеннаяПодсказка" id="337"/>
+													</Button>
+													<Button name="ЗаявкиНаРемонтОтменитьПоиск" id="338">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.ЗаявкиНаРемонт.StandardCommand.CancelSearch</CommandName>
+														<ExtendedTooltip name="ЗаявкиНаРемонтОтменитьПоискРасширеннаяПодсказка" id="339"/>
+													</Button>
+													<Button name="ЗаявкиНаРемонтВывестиСписок" id="340">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ЗаявкиНаРемонт.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="ЗаявкиНаРемонтВывестиСписокРасширеннаяПодсказка" id="341"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ЗаявкиНаРемонтРасширеннаяПодсказка" id="303"/>
+											<SearchStringAddition name="ЗаявкиНаРемонтСтрокаПоиска" id="461">
+												<AdditionSource>
+													<Item>ЗаявкиНаРемонт</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ЗаявкиНаРемонтСтрокаПоискаКонтекстноеМеню" id="462"/>
+												<ExtendedTooltip name="ЗаявкиНаРемонтСтрокаПоискаРасширеннаяПодсказка" id="463"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ЗаявкиНаРемонтСостояниеПросмотра" id="464">
+												<AdditionSource>
+													<Item>ЗаявкиНаРемонт</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ЗаявкиНаРемонтСостояниеПросмотраКонтекстноеМеню" id="465"/>
+												<ExtendedTooltip name="ЗаявкиНаРемонтСостояниеПросмотраРасширеннаяПодсказка" id="466"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ЗаявкиНаРемонтУправлениеПоиском" id="467">
+												<AdditionSource>
+													<Item>ЗаявкиНаРемонт</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ЗаявкиНаРемонтУправлениеПоискомКонтекстноеМеню" id="468"/>
+												<ExtendedTooltip name="ЗаявкиНаРемонтУправлениеПоискомРасширеннаяПодсказка" id="469"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">ЗаявкиНаРемонтВыбор</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="ЗаявкиНаРемонтДокументЗаявка" id="307">
+													<DataPath>ЗаявкиНаРемонт.ДокументЗаявка</DataPath>
+													<Hiperlink>true</Hiperlink>
+													<ContextMenu name="ЗаявкиНаРемонтДокументЗаявкаКонтекстноеМеню" id="308"/>
+													<ExtendedTooltip name="ЗаявкиНаРемонтДокументЗаявкаРасширеннаяПодсказка" id="309"/>
+												</LabelField>
+												<LabelField name="ЗаявкиНаРемонтСтатус" id="545">
+													<DataPath>ЗаявкиНаРемонт.Статус</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Статус</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Статус заявки в приложении "Мобильные бригады"</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ContextMenu name="ЗаявкиНаРемонтСтатусКонтекстноеМеню" id="546"/>
+													<ExtendedTooltip name="ЗаявкиНаРемонтСтатусРасширеннаяПодсказка" id="547"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаНарядыНаРемонт" id="72">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Наряды на ремонт</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+									<VerticalStretch>true</VerticalStretch>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаНарядыНаРемонтРасширеннаяПодсказка" id="73"/>
+									<ChildItems>
+										<Table name="НарядыНаРемонт" id="313">
+											<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>НарядыНаРемонт</DataPath>
+											<RowPictureDataPath>НарядыНаРемонт.Картинка</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="НарядыНаРемонтКонтекстноеМеню" id="314"/>
+											<AutoCommandBar name="НарядыНаРемонтКоманднаяПанель" id="315">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="НарядыНаРемонтДобавитьНаряд" id="323">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ДобавитьНаряд</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="НарядыНаРемонтДобавитьНарядРасширеннаяПодсказка" id="324"/>
+													</Button>
+													<Button name="НарядыНаРемонтОбновить" id="416">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<Representation>Picture</Representation>
+														<CommandName>Form.Item.НарядыНаРемонт.StandardCommand.Refresh</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="НарядыНаРемонтОбновитьРасширеннаяПодсказка" id="417"/>
+													</Button>
+													<Button name="НарядыНаРемонтНайти" id="418">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.НарядыНаРемонт.StandardCommand.Find</CommandName>
+														<ExtendedTooltip name="НарядыНаРемонтНайтиРасширеннаяПодсказка" id="419"/>
+													</Button>
+													<Button name="НарядыНаРемонтОтменитьПоиск" id="420">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.НарядыНаРемонт.StandardCommand.CancelSearch</CommandName>
+														<ExtendedTooltip name="НарядыНаРемонтОтменитьПоискРасширеннаяПодсказка" id="421"/>
+													</Button>
+													<Button name="НарядыНаРемонтВывестиСписок" id="422">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.НарядыНаРемонт.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="НарядыНаРемонтВывестиСписокРасширеннаяПодсказка" id="423"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="НарядыНаРемонтРасширеннаяПодсказка" id="316"/>
+											<SearchStringAddition name="НарядыНаРемонтСтрокаПоиска" id="470">
+												<AdditionSource>
+													<Item>НарядыНаРемонт</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаРемонтСтрокаПоискаКонтекстноеМеню" id="471"/>
+												<ExtendedTooltip name="НарядыНаРемонтСтрокаПоискаРасширеннаяПодсказка" id="472"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="НарядыНаРемонтСостояниеПросмотра" id="473">
+												<AdditionSource>
+													<Item>НарядыНаРемонт</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаРемонтСостояниеПросмотраКонтекстноеМеню" id="474"/>
+												<ExtendedTooltip name="НарядыНаРемонтСостояниеПросмотраРасширеннаяПодсказка" id="475"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="НарядыНаРемонтУправлениеПоиском" id="476">
+												<AdditionSource>
+													<Item>НарядыНаРемонт</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаРемонтУправлениеПоискомКонтекстноеМеню" id="477"/>
+												<ExtendedTooltip name="НарядыНаРемонтУправлениеПоискомРасширеннаяПодсказка" id="478"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">НарядыНаРемонтВыбор</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="НарядыНаРемонтДокументНаряд" id="320">
+													<DataPath>НарядыНаРемонт.ДокументНаряд</DataPath>
+													<ContextMenu name="НарядыНаРемонтДокументНарядКонтекстноеМеню" id="321"/>
+													<ExtendedTooltip name="НарядыНаРемонтДокументНарядРасширеннаяПодсказка" id="322"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаАктыПоРемонту" id="87">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Акты по ремонту</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+									<VerticalStretch>true</VerticalStretch>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаАктыПоРемонтуРасширеннаяПодсказка" id="88"/>
+									<ChildItems>
+										<Table name="АктыНаРемонт" id="287">
+											<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>АктыНаРемонт</DataPath>
+											<RowPictureDataPath>АктыНаРемонт.Картинка</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="АктыНаРемонтКонтекстноеМеню" id="288"/>
+											<AutoCommandBar name="АктыНаРемонтКоманднаяПанель" id="289">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="АктыНаРемонтДобавитьАкт" id="325">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ДобавитьАкт</CommandName>
+														<ExtendedTooltip name="АктыНаРемонтДобавитьАктРасширеннаяПодсказка" id="326"/>
+													</Button>
+													<Button name="АктыНаРемонтОбновить" id="424">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<Representation>Picture</Representation>
+														<CommandName>Form.Item.АктыНаРемонт.StandardCommand.Refresh</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="АктыНаРемонтОбновитьРасширеннаяПодсказка" id="425"/>
+													</Button>
+													<Button name="АктыНаРемонтНайти" id="426">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.АктыНаРемонт.StandardCommand.Find</CommandName>
+														<ExtendedTooltip name="АктыНаРемонтНайтиРасширеннаяПодсказка" id="427"/>
+													</Button>
+													<Button name="АктыНаРемонтОтменитьПоиск" id="428">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.АктыНаРемонт.StandardCommand.CancelSearch</CommandName>
+														<ExtendedTooltip name="АктыНаРемонтОтменитьПоискРасширеннаяПодсказка" id="429"/>
+													</Button>
+													<Button name="АктыНаРемонтВывестиСписок" id="430">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.АктыНаРемонт.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="АктыНаРемонтВывестиСписокРасширеннаяПодсказка" id="431"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="АктыНаРемонтРасширеннаяПодсказка" id="290"/>
+											<SearchStringAddition name="АктыНаРемонтСтрокаПоиска" id="479">
+												<AdditionSource>
+													<Item>АктыНаРемонт</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыНаРемонтСтрокаПоискаКонтекстноеМеню" id="480"/>
+												<ExtendedTooltip name="АктыНаРемонтСтрокаПоискаРасширеннаяПодсказка" id="481"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="АктыНаРемонтСостояниеПросмотра" id="482">
+												<AdditionSource>
+													<Item>АктыНаРемонт</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыНаРемонтСостояниеПросмотраКонтекстноеМеню" id="483"/>
+												<ExtendedTooltip name="АктыНаРемонтСостояниеПросмотраРасширеннаяПодсказка" id="484"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="АктыНаРемонтУправлениеПоиском" id="485">
+												<AdditionSource>
+													<Item>АктыНаРемонт</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыНаРемонтУправлениеПоискомКонтекстноеМеню" id="486"/>
+												<ExtendedTooltip name="АктыНаРемонтУправлениеПоискомРасширеннаяПодсказка" id="487"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">АктыНаРемонтВыбор</Event>
+											</Events>
+											<ChildItems>
+												<CheckBoxField name="АктыНаРемонтЗавершенные" id="653">
+													<DataPath>АктыНаРемонт.Завершенные</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="АктыНаРемонтЗавершенныеКонтекстноеМеню" id="654"/>
+													<ExtendedTooltip name="АктыНаРемонтЗавершенныеРасширеннаяПодсказка" id="655"/>
+												</CheckBoxField>
+												<LabelField name="АктыНаРемонтДокументАкт" id="410">
+													<DataPath>АктыНаРемонт.ДокументАкт</DataPath>
+													<ContextMenu name="АктыНаРемонтДокументАктКонтекстноеМеню" id="411"/>
+													<ExtendedTooltip name="АктыНаРемонтДокументАктРасширеннаяПодсказка" id="412"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаРегламентныеМероприятия" id="182">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Регламентные мероприятия</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Регламентные мероприятия</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаРегламентныеМероприятияРасширеннаяПодсказка" id="183"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаМероприятия" id="114">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Мероприятия</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаМероприятияРасширеннаяПодсказка" id="115"/>
+							<ChildItems>
+								<Table name="Мероприятия" id="342">
+									<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<EnableStartDrag>true</EnableStartDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Мероприятия</DataPath>
+									<RowPictureDataPath>~Мероприятия.DefaultPicture</RowPictureDataPath>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<AutoRefresh>false</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="МероприятияКонтекстноеМеню" id="343"/>
+									<AutoCommandBar name="МероприятияКоманднаяПанель" id="344">
+										<ChildItems>
+											<Button name="МероприятияОткрытьЗакрытиеЗаявокИРемонтов" id="656">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОткрытьЗакрытиеЗаявокИРемонтов</CommandName>
+												<ExtendedTooltip name="МероприятияОткрытьЗакрытиеЗаявокИРемонтовРасширеннаяПодсказка" id="657"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="МероприятияРасширеннаяПодсказка" id="345"/>
+									<SearchStringAddition name="МероприятияСтрокаПоиска" id="488">
+										<AdditionSource>
+											<Item>Мероприятия</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="МероприятияСтрокаПоискаКонтекстноеМеню" id="489"/>
+										<ExtendedTooltip name="МероприятияСтрокаПоискаРасширеннаяПодсказка" id="490"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="МероприятияСостояниеПросмотра" id="491">
+										<AdditionSource>
+											<Item>Мероприятия</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="МероприятияСостояниеПросмотраКонтекстноеМеню" id="492"/>
+										<ExtendedTooltip name="МероприятияСостояниеПросмотраРасширеннаяПодсказка" id="493"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="МероприятияУправлениеПоиском" id="494">
+										<AdditionSource>
+											<Item>Мероприятия</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="МероприятияУправлениеПоискомКонтекстноеМеню" id="495"/>
+										<ExtendedTooltip name="МероприятияУправлениеПоискомРасширеннаяПодсказка" id="496"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">МероприятияВыбор</Event>
+										<Event name="OnActivateRow">МероприятияПриАктивизацииСтроки</Event>
+									</Events>
+									<ChildItems>
+										<CheckBoxField name="МероприятияОбеспечено" id="628">
+											<DataPath>Мероприятия.Обеспечен</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<TitleLocation>None</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Обеспечено</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HeaderPicture>
+												<xr:Ref>CommonPicture.торо_Обеспечен</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</HeaderPicture>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="МероприятияОбеспеченоКонтекстноеМеню" id="629"/>
+											<ExtendedTooltip name="МероприятияОбеспеченоРасширеннаяПодсказка" id="630"/>
+										</CheckBoxField>
+										<LabelField name="МероприятияПланируемаяДатаНачалаРемонта" id="367">
+											<DataPath>Мероприятия.ПланируемаяДатаНачалаРемонта</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="МероприятияПланируемаяДатаНачалаРемонтаКонтекстноеМеню" id="368"/>
+											<ExtendedTooltip name="МероприятияПланируемаяДатаНачалаРемонтаРасширеннаяПодсказка" id="369"/>
+										</LabelField>
+										<LabelField name="МероприятияПланируемаяДатаОкончанияРемонта" id="370">
+											<DataPath>Мероприятия.ПланируемаяДатаОкончанияРемонта</DataPath>
+											<ContextMenu name="МероприятияПланируемаяДатаОкончанияРемонтаКонтекстноеМеню" id="371"/>
+											<ExtendedTooltip name="МероприятияПланируемаяДатаОкончанияРемонтаРасширеннаяПодсказка" id="372"/>
+										</LabelField>
+										<LabelField name="МероприятияДокумент" id="352">
+											<DataPath>Мероприятия.Документ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Основание</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="МероприятияДокументКонтекстноеМеню" id="353"/>
+											<ExtendedTooltip name="МероприятияДокументРасширеннаяПодсказка" id="354"/>
+										</LabelField>
+										<LabelField name="МероприятияДокументПлановыхДат" id="619">
+											<DataPath>Мероприятия.ДокументПлановыхДат</DataPath>
+											<ContextMenu name="МероприятияДокументПлановыхДатКонтекстноеМеню" id="620"/>
+											<ExtendedTooltip name="МероприятияДокументПлановыхДатРасширеннаяПодсказка" id="621"/>
+										</LabelField>
+										<LabelField name="МероприятияОбъектРемонта" id="361">
+											<DataPath>Мероприятия.ОбъектРемонта</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Маршрут обхода</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="МероприятияОбъектРемонтаКонтекстноеМеню" id="362"/>
+											<ExtendedTooltip name="МероприятияОбъектРемонтаРасширеннаяПодсказка" id="363"/>
+										</LabelField>
+										<LabelField name="МероприятияВидРемонта" id="349">
+											<DataPath>Мероприятия.ВидРемонта</DataPath>
+											<ContextMenu name="МероприятияВидРемонтаКонтекстноеМеню" id="350"/>
+											<ExtendedTooltip name="МероприятияВидРемонтаРасширеннаяПодсказка" id="351"/>
+										</LabelField>
+										<LabelField name="МероприятияИсполнитель" id="358">
+											<DataPath>Мероприятия.Исполнитель</DataPath>
+											<ContextMenu name="МероприятияИсполнительКонтекстноеМеню" id="359"/>
+											<ExtendedTooltip name="МероприятияИсполнительРасширеннаяПодсказка" id="360"/>
+										</LabelField>
+										<LabelField name="МероприятияСтатусРемонта" id="634">
+											<DataPath>Мероприятия.СтатусРемонта</DataPath>
+											<ContextMenu name="МероприятияСтатусРемонтаКонтекстноеМеню" id="635"/>
+											<ExtendedTooltip name="МероприятияСтатусРемонтаРасширеннаяПодсказка" id="636"/>
+										</LabelField>
+										<LabelField name="МероприятияПодразделение" id="373">
+											<DataPath>Мероприятия.Подразделение</DataPath>
+											<ContextMenu name="МероприятияПодразделениеКонтекстноеМеню" id="374"/>
+											<ExtendedTooltip name="МероприятияПодразделениеРасширеннаяПодсказка" id="375"/>
+										</LabelField>
+										<ColumnGroup name="ГруппаСлужебные" id="379">
+											<Visible>false</Visible>
+											<Enabled>false</Enabled>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Служебные колонки</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа служебные</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаСлужебныеРасширеннаяПодсказка" id="380"/>
+											<ChildItems>
+												<LabelField name="МероприятияID_Ремонта" id="346">
+													<DataPath>Мероприятия.ID_Ремонта</DataPath>
+													<ContextMenu name="МероприятияID_РемонтаКонтекстноеМеню" id="347"/>
+													<ExtendedTooltip name="МероприятияID_РемонтаРасширеннаяПодсказка" id="348"/>
+												</LabelField>
+												<LabelField name="МероприятияОрганизация" id="364">
+													<DataPath>Мероприятия.Организация</DataPath>
+													<ContextMenu name="МероприятияОрганизацияКонтекстноеМеню" id="365"/>
+													<ExtendedTooltip name="МероприятияОрганизацияРасширеннаяПодсказка" id="366"/>
+												</LabelField>
+												<CheckBoxField name="МероприятияЗавершенные" id="395">
+													<DataPath>Мероприятия.Завершенные</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="МероприятияЗавершенныеКонтекстноеМеню" id="396"/>
+													<ExtendedTooltip name="МероприятияЗавершенныеРасширеннаяПодсказка" id="397"/>
+												</CheckBoxField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа4" id="212">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Наряды / Акты</v8:content>
+								</v8:item>
+							</Title>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ChildItemsWidth>Equal</ChildItemsWidth>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="213"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаНарядыНаМероприятия" id="448">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Наряды на регламентное мероприятие</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа наряды на мероприятия</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ExtendedTooltip name="ГруппаНарядыНаМероприятияРасширеннаяПодсказка" id="449"/>
+									<ChildItems>
+										<Table name="НарядыНаМероприятия" id="381">
+											<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>НарядыНаМероприятия</DataPath>
+											<RowPictureDataPath>НарядыНаМероприятия.Картинка</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Наряды на регламентное мероприятие</v8:content>
+												</v8:item>
+											</Title>
+											<TitleTextColor>web:Peru</TitleTextColor>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="НарядыНаМероприятияКонтекстноеМеню" id="382"/>
+											<AutoCommandBar name="НарядыНаМероприятияКоманднаяПанель" id="383">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="НарядыНаМероприятияДобавитьНарядНаМероприятие" id="391">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ДобавитьНарядНаМероприятие</CommandName>
+														<ExtendedTooltip name="НарядыНаМероприятияДобавитьНарядНаМероприятиеРасширеннаяПодсказка" id="392"/>
+													</Button>
+													<Button name="НарядыНаМероприятияОбновить" id="393">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<Representation>Picture</Representation>
+														<CommandName>Form.Item.НарядыНаМероприятия.StandardCommand.Refresh</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="НарядыНаМероприятияОбновитьРасширеннаяПодсказка" id="394"/>
+													</Button>
+													<Button name="НарядыНаМероприятияНайти" id="432">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.НарядыНаМероприятия.StandardCommand.Find</CommandName>
+														<ExtendedTooltip name="НарядыНаМероприятияНайтиРасширеннаяПодсказка" id="433"/>
+													</Button>
+													<Button name="НарядыНаМероприятияОтменитьПоиск" id="434">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.НарядыНаМероприятия.StandardCommand.CancelSearch</CommandName>
+														<ExtendedTooltip name="НарядыНаМероприятияОтменитьПоискРасширеннаяПодсказка" id="435"/>
+													</Button>
+													<Button name="НарядыНаМероприятияВывестиСписок" id="436">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.НарядыНаМероприятия.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="НарядыНаМероприятияВывестиСписокРасширеннаяПодсказка" id="437"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="НарядыНаМероприятияРасширеннаяПодсказка" id="384"/>
+											<SearchStringAddition name="НарядыНаМероприятияСтрокаПоиска" id="497">
+												<AdditionSource>
+													<Item>НарядыНаМероприятия</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаМероприятияСтрокаПоискаКонтекстноеМеню" id="498"/>
+												<ExtendedTooltip name="НарядыНаМероприятияСтрокаПоискаРасширеннаяПодсказка" id="499"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="НарядыНаМероприятияСостояниеПросмотра" id="500">
+												<AdditionSource>
+													<Item>НарядыНаМероприятия</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаМероприятияСостояниеПросмотраКонтекстноеМеню" id="501"/>
+												<ExtendedTooltip name="НарядыНаМероприятияСостояниеПросмотраРасширеннаяПодсказка" id="502"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="НарядыНаМероприятияУправлениеПоиском" id="503">
+												<AdditionSource>
+													<Item>НарядыНаМероприятия</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="НарядыНаМероприятияУправлениеПоискомКонтекстноеМеню" id="504"/>
+												<ExtendedTooltip name="НарядыНаМероприятияУправлениеПоискомРасширеннаяПодсказка" id="505"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">НарядыНаМероприятияВыбор</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="НарядыНаМероприятияДокументНаряд" id="413">
+													<DataPath>НарядыНаМероприятия.ДокументНаряд</DataPath>
+													<ContextMenu name="НарядыНаМероприятияДокументНарядКонтекстноеМеню" id="414"/>
+													<ExtendedTooltip name="НарядыНаМероприятияДокументНарядРасширеннаяПодсказка" id="415"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаАктыПоМероприятию" id="450">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Акты по регламентному мероприятию</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа акты по мероприятию</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<ExtendedTooltip name="ГруппаАктыПоМероприятиюРасширеннаяПодсказка" id="451"/>
+									<ChildItems>
+										<Table name="АктыПоМероприятию" id="398">
+											<HorizontalScrollBar>UseAlways</HorizontalScrollBar>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<EnableStartDrag>true</EnableStartDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>АктыПоМероприятию</DataPath>
+											<RowPictureDataPath>АктыПоМероприятию.Картинка</RowPictureDataPath>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Акты на регламентное мероприятие</v8:content>
+												</v8:item>
+											</Title>
+											<TitleTextColor>web:Peru</TitleTextColor>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<AutoRefresh>false</AutoRefresh>
+											<AutoRefreshPeriod>60</AutoRefreshPeriod>
+											<Period>
+												<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+												<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+												<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+											</Period>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<RestoreCurrentRow>false</RestoreCurrentRow>
+											<TopLevelParent xsi:nil="true"/>
+											<ShowRoot>true</ShowRoot>
+											<AllowRootChoice>false</AllowRootChoice>
+											<UpdateOnDataChange>Auto</UpdateOnDataChange>
+											<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+											<ContextMenu name="АктыПоМероприятиюКонтекстноеМеню" id="399"/>
+											<AutoCommandBar name="АктыПоМероприятиюКоманднаяПанель" id="400">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="АктыПоМероприятиюДобавитьАктНаМероприятие" id="408">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ДобавитьАктНаМероприятие</CommandName>
+														<ExtendedTooltip name="АктыПоМероприятиюДобавитьАктНаМероприятиеРасширеннаяПодсказка" id="409"/>
+													</Button>
+													<Button name="АктыПоМероприятиюОбновить" id="438">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<Representation>Picture</Representation>
+														<CommandName>Form.Item.АктыПоМероприятию.StandardCommand.Refresh</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="АктыПоМероприятиюОбновитьРасширеннаяПодсказка" id="439"/>
+													</Button>
+													<Button name="АктыПоМероприятиюНайти" id="440">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.АктыПоМероприятию.StandardCommand.Find</CommandName>
+														<ExtendedTooltip name="АктыПоМероприятиюНайтиРасширеннаяПодсказка" id="441"/>
+													</Button>
+													<Button name="АктыПоМероприятиюОтменитьПоиск" id="442">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Item.АктыПоМероприятию.StandardCommand.CancelSearch</CommandName>
+														<ExtendedTooltip name="АктыПоМероприятиюОтменитьПоискРасширеннаяПодсказка" id="443"/>
+													</Button>
+													<Button name="АктыПоМероприятиюВывестиСписок" id="444">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.АктыПоМероприятию.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="АктыПоМероприятиюВывестиСписокРасширеннаяПодсказка" id="445"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="АктыПоМероприятиюРасширеннаяПодсказка" id="401"/>
+											<SearchStringAddition name="АктыПоМероприятиюСтрокаПоиска" id="506">
+												<AdditionSource>
+													<Item>АктыПоМероприятию</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыПоМероприятиюСтрокаПоискаКонтекстноеМеню" id="507"/>
+												<ExtendedTooltip name="АктыПоМероприятиюСтрокаПоискаРасширеннаяПодсказка" id="508"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="АктыПоМероприятиюСостояниеПросмотра" id="509">
+												<AdditionSource>
+													<Item>АктыПоМероприятию</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыПоМероприятиюСостояниеПросмотраКонтекстноеМеню" id="510"/>
+												<ExtendedTooltip name="АктыПоМероприятиюСостояниеПросмотраРасширеннаяПодсказка" id="511"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="АктыПоМероприятиюУправлениеПоиском" id="512">
+												<AdditionSource>
+													<Item>АктыПоМероприятию</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="АктыПоМероприятиюУправлениеПоискомКонтекстноеМеню" id="513"/>
+												<ExtendedTooltip name="АктыПоМероприятиюУправлениеПоискомРасширеннаяПодсказка" id="514"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">АктыПоМероприятиюВыбор</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="АктыПоМероприятиюДокументАкт" id="405">
+													<DataPath>АктыПоМероприятию.ДокументАкт</DataPath>
+													<ContextMenu name="АктыПоМероприятиюДокументАктКонтекстноеМеню" id="406"/>
+													<ExtendedTooltip name="АктыПоМероприятиюДокументАктРасширеннаяПодсказка" id="407"/>
+												</LabelField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_РабочееМестоТехническогоСпециалиста</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>1/0:46c8ee37-69c0-4f8f-ab76-5386c237e515</Field>
+				<Field>1/0:4f2b4734-e1e4-4853-a2a6-df53cb17714b</Field>
+				<Field>1/0:9b277112-9b3d-404e-ab5c-af1e0d7e7dfa</Field>
+				<Field>1/0:b0245685-0bbe-49fe-b5f1-03b93669a58a</Field>
+			</UseAlways>
+			<Save>
+				<Field>Объект.Бригада</Field>
+				<Field>Объект.ДатаОтбора</Field>
+				<Field>Объект.Договор</Field>
+				<Field>Объект.ИспользоватьОтборПоБригаде</Field>
+				<Field>Объект.ИспользоватьОтборПоДоговору</Field>
+				<Field>Объект.ИспользоватьОтборПоКонтрагенту</Field>
+				<Field>Объект.ИспользоватьОтборПоПодразделению</Field>
+				<Field>Объект.ИспользоватьОтборПоПодразделениюИсполнителю</Field>
+				<Field>Объект.ИспользоватьОтборТипДокумента</Field>
+				<Field>Объект.Контрагент</Field>
+				<Field>Объект.НеОтображатьРемонтыРаньшеДаты</Field>
+				<Field>Объект.Организация</Field>
+				<Field>Объект.ПодразделениеИнициатор</Field>
+				<Field>Объект.ПодразделениеИсполнитель</Field>
+				<Field>Объект.ТекущейДаты</Field>
+				<Field>Объект.ТипДокумента</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользоватьОтборПоСтатусуРемонта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать отбор по статусу ремонта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ИспользоватьОтборПоСтатусуРемонта</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СтатусРемонта" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус ремонта</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="мТекущийРемонтID" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>М текущий ремонт ID</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="мТекущееМероприятиеID" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>М текущее мероприятие ID</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимВыделенияСтрок" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Режим выделения строк</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Ремонты" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ремонты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>Ремонты.ID_Ремонта</Field>
+				<Field>Ремонты.IDОсновного</Field>
+				<Field>Ремонты.Бригада</Field>
+				<Field>Ремонты.ВидРемонта</Field>
+				<Field>Ремонты.Документ</Field>
+				<Field>Ремонты.Завершенные</Field>
+				<Field>Ремонты.Исполнитель</Field>
+				<Field>Ремонты.ОбъектРемонта</Field>
+				<Field>Ремонты.ОписаниеДефекта</Field>
+				<Field>Ремонты.Организация</Field>
+				<Field>Ремонты.ПланируемаяДатаНачалаРемонта</Field>
+				<Field>Ремонты.ПланируемаяДатаОкончанияРемонта</Field>
+				<Field>Ремонты.Подразделение</Field>
+				<Field>Ремонты.СпособВыполнения</Field>
+				<Field>Ремонты.ТипДокумента</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ИнтеграцияДокументов.ID КАК ID,
+	МИНИМУМ(ВЫБОР
+			КОГДА ЕСТЬNULL(ЗаказыОстатки.КОформлениюОстаток, 0) - ЕСТЬNULL(Резервы.КоличествоОстаток, 0) - ЕСТЬNULL(НаРуках.КоличествоОстаток, 0) &lt;= 0
+				ТОГДА ИСТИНА
+			ИНАЧЕ ЛОЖЬ
+		КОНЕЦ) КАК Обеспечен
+ПОМЕСТИТЬ Обеспечение
+ИЗ
+	РегистрСведений.торо_ИнтеграцияДокументов КАК ИнтеграцияДокументов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрНакопления.ЗаказыНаВнутреннееПотребление.Остатки КАК ЗаказыОстатки
+		ПО (ТИПЗНАЧЕНИЯ(ИнтеграцияДокументов.ДокументЕРП) = ТИП(Документ.ЗаказНаВнутреннееПотребление))
+			И ИнтеграцияДокументов.ДокументЕРП = ЗаказыОстатки.ЗаказНаВнутреннееПотребление
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_РезервыНаСкладах.Остатки КАК Резервы
+		ПО (ЗаказыОстатки.ЗаказНаВнутреннееПотребление = Резервы.ЗаказНаВнутреннееПотребление)
+			И (ЗаказыОстатки.Номенклатура = Резервы.Номенклатура)
+			И (ЗаказыОстатки.Характеристика = Резервы.Характеристика)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_ТоварыНаРуках.Остатки КАК НаРуках
+		ПО (ЗаказыОстатки.ЗаказНаВнутреннееПотребление = НаРуках.ЗаказНаВнутреннееПотребление)
+			И (ЗаказыОстатки.Номенклатура = НаРуках.Номенклатура)
+			И (ЗаказыОстатки.Характеристика = НаРуках.Характеристика)
+
+СГРУППИРОВАТЬ ПО
+	ИнтеграцияДокументов.ID
+
+ИНДЕКСИРОВАТЬ ПО
+	ID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	торо_ОбщиеДанныеПоРемонтам.IDРемонта КАК ID_Ремонта,
+	торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки КАК ТипДокумента,
+	торо_ОбщиеДанныеПоРемонтам.ДокументНачалаЦепочки КАК Документ,
+	ВЫРАЗИТЬ(торо_ОбщиеДанныеПоРемонтам.ОбъектРемонта КАК Справочник.торо_ОбъектыРемонта) КАК ОбъектРемонта,
+	торо_ОбъектыРемонта.Приоритет КАК ПриоритетОР,
+	ВЫБОР
+		КОГДА торо_ОбщиеДанныеПоРемонтам.ВидРемонта = ЗНАЧЕНИЕ(Справочник.торо_ВидыРемонтов.ПустаяСсылка)
+				И торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки = ЗНАЧЕНИЕ(Перечисление.торо_ВидыДокументовНачалаЦепочкиРемонтов.ВыявленныйДефект)
+			ТОГДА &amp;торо_ВидРемонтаВД
+		КОГДА торо_ОбщиеДанныеПоРемонтам.ВидРемонта = ЗНАЧЕНИЕ(Справочник.торо_ВидыРемонтов.ПустаяСсылка)
+				И торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки = ЗНАЧЕНИЕ(Перечисление.торо_ВидыДокументовНачалаЦепочкиРемонтов.ВнешнееОснованиеДляРабот)
+			ТОГДА &amp;торо_ВидРемонтаВО
+		ИНАЧЕ торо_ОбщиеДанныеПоРемонтам.ВидРемонта
+	КОНЕЦ КАК ВидРемонта,
+	торо_АктуальныеПлановыеДатыРемонтов.ДокументОснование КАК ДокументПлановыхДат,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала КАК ПланируемаяДатаНачалаРемонта,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания КАК ПланируемаяДатаОкончанияРемонта,
+	ЕСТЬNULL(торо_ПлановыеИсполнителиРемонтов.СпособВыполнения, НЕОПРЕДЕЛЕНО) КАК СпособВыполнения,
+	ЕСТЬNULL(торо_ПлановыеИсполнителиРемонтов.Исполнитель, НЕОПРЕДЕЛЕНО) КАК Исполнитель,
+	ЕСТЬNULL(торо_ПлановыеИсполнителиРемонтов.УточнениеИсполнителя, НЕОПРЕДЕЛЕНО) КАК Бригада,
+	торо_ОбщиеДанныеПоРемонтам.Организация КАК Организация,
+	торо_ОбщиеДанныеПоРемонтам.ПодразделениеИнициатор КАК Подразделение,
+	торо_ОбщиеДанныеПоРемонтам.ЕстьЗаявка КАК ВведенаЗаявка,
+	ВЫБОР
+		КОГДА торо_ТекущееСостояниеОРСрезПоследних.ВидЭксплуатации = ЗНАЧЕНИЕ(Справочник.торо_ВидыЭксплуатации.ПустаяСсылка)
+			ТОГДА "Не установлено"
+		ИНАЧЕ торо_ТекущееСостояниеОРСрезПоследних.ВидЭксплуатации
+	КОНЕЦ КАК СостояниеОР,
+	торо_ОбщиеДанныеПоРемонтам.Завершен КАК Завершенные,
+	торо_ОбщиеДанныеПоРемонтам.Статус КАК СтатусРемонта,
+	торо_ГарантийностьРемонтов.Гарантийный КАК ГарантийныйРемонт,
+	ЕСТЬNULL(Обеспечение.Обеспечен, ЛОЖЬ) КАК Обеспечен,
+	торо_ОстановочныеРемонтыСрезПоследних.IDОсновного КАК IDОсновного,
+	торо_ВыявленныеДефекты.ДефектОписание КАК ОписаниеДефекта,
+	торо_ВыявленныеДефекты.КритичностьДефекта КАК КритичностьДефекта
+ИЗ
+	РегистрСведений.торо_ОбщиеДанныеПоРемонтам КАК торо_ОбщиеДанныеПоРемонтам
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.торо_АктуальныеПлановыеДатыРемонтов КАК торо_АктуальныеПлановыеДатыРемонтов
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_АктуальныеПлановыеДатыРемонтов.IDРемонта
+			И (торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки В (&amp;СписокВидовИсточников))
+			И (торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала &lt;= &amp;ПлановыйПериод)
+			И (НЕ торо_ОбщиеДанныеПоРемонтам.Отменен)
+			И (торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала &gt; &amp;ДатаОтбораСнизу)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ПлановыеИсполнителиРемонтов КАК торо_ПлановыеИсполнителиРемонтов
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_ПлановыеИсполнителиРемонтов.IDРемонта
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ТекущееСостояниеОР.СрезПоследних(, ) КАК торо_ТекущееСостояниеОРСрезПоследних
+		ПО торо_ОбщиеДанныеПоРемонтам.ОбъектРемонта = торо_ТекущееСостояниеОРСрезПоследних.ОбъектРемонта
+		ЛЕВОЕ СОЕДИНЕНИЕ Обеспечение КАК Обеспечение
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = Обеспечение.ID
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ОстановочныеРемонты.СрезПоследних КАК торо_ОстановочныеРемонтыСрезПоследних
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_ОстановочныеРемонтыСрезПоследних.IDЗависимого
+			И (НЕ торо_ОстановочныеРемонтыСрезПоследних.Отвязан)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ВыявленныеДефекты КАК торо_ВыявленныеДефекты
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_ВыявленныеДефекты.ID
+			И торо_ОбщиеДанныеПоРемонтам.ДокументНачалаЦепочки = торо_ВыявленныеДефекты.Регистратор
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ГарантийностьРемонтов.СрезПоследних КАК торо_ГарантийностьРемонтов
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_ГарантийностьРемонтов.IDРемонта
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.торо_ОбъектыРемонта КАК торо_ОбъектыРемонта
+		ПО торо_ОбщиеДанныеПоРемонтам.ОбъектРемонта = торо_ОбъектыРемонта.Ссылка
+ГДЕ
+	(&amp;ОтображатьЗаверешенные = ИСТИНА
+			ИЛИ НЕ торо_ОбщиеДанныеПоРемонтам.Завершен)
+	И торо_ОбщиеДанныеПоРемонтам.Замещен = ЛОЖЬ</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗаказНаВнутреннееПотребление</dcssch:dataPath>
+					<dcssch:field>ЗаказНаВнутреннееПотребление</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Серия</dcssch:dataPath>
+					<dcssch:field>Серия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номенклатура</dcssch:dataPath>
+					<dcssch:field>Номенклатура</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КодСтроки</dcssch:dataPath>
+					<dcssch:field>КодСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Характеристика</dcssch:dataPath>
+					<dcssch:field>Характеристика</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументРезерв</dcssch:dataPath>
+					<dcssch:field>ДокументРезерв</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Склад</dcssch:dataPath>
+					<dcssch:field>Склад</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьСерия</dcssch:dataPath>
+					<dcssch:field>УдалитьСерия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОписаниеДефекта</dcssch:dataPath>
+					<dcssch:field>ОписаниеДефекта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание дефекта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ID_Ремонта</dcssch:dataPath>
+					<dcssch:field>ID_Ремонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>I d ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипДокумента</dcssch:dataPath>
+					<dcssch:field>ТипДокумента</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип документа</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Документ</dcssch:dataPath>
+					<dcssch:field>Документ</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>ОбъектРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Исполнитель</dcssch:dataPath>
+					<dcssch:field>Исполнитель</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнитель</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПриоритетОР</dcssch:dataPath>
+					<dcssch:field>ПриоритетОР</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Приоритет ОР</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидРемонта</dcssch:dataPath>
+					<dcssch:field>ВидРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументПлановыхДат</dcssch:dataPath>
+					<dcssch:field>ДокументПлановыхДат</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ плановых дат</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПланируемаяДатаНачалаРемонта</dcssch:dataPath>
+					<dcssch:field>ПланируемаяДатаНачалаРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Планируемая дата начала ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПланируемаяДатаОкончанияРемонта</dcssch:dataPath>
+					<dcssch:field>ПланируемаяДатаОкончанияРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Планируемая дата окончания ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>IDОсновного</dcssch:dataPath>
+					<dcssch:field>IDОсновного</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СпособВыполнения</dcssch:dataPath>
+					<dcssch:field>СпособВыполнения</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способ выполнения</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Бригада</dcssch:dataPath>
+					<dcssch:field>Бригада</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бригада</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусРемонта</dcssch:dataPath>
+					<dcssch:field>СтатусРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВведенаЗаявка</dcssch:dataPath>
+					<dcssch:field>ВведенаЗаявка</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Введена заявка</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СостояниеОР</dcssch:dataPath>
+					<dcssch:field>СостояниеОР</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние ОР</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Завершенные</dcssch:dataPath>
+					<dcssch:field>Завершенные</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Завершенные</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ГарантийныйРемонт</dcssch:dataPath>
+					<dcssch:field>ГарантийныйРемонт</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Гарантийный ремонт</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>IDЗависимого</dcssch:dataPath>
+					<dcssch:field>IDЗависимого</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Обеспечен</dcssch:dataPath>
+					<dcssch:field>Обеспечен</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обеспечен</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КритичностьДефекта</dcssch:dataPath>
+					<dcssch:field>КритичностьДефекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>IDРемонта</dcssch:dataPath>
+					<dcssch:field>IDРемонта</dcssch:field>
+				</Field>
+				<Parameter>
+					<dcssch:name>Период</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>false</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ДатаОтбораСнизу</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата отбора снизу</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ОтображатьЗаверешенные</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отображать заверешенные</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:boolean</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:boolean">false</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ПлановыйПериод</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Плановый период</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>СписокВидовИсточников</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список видов источников</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>cfg:EnumRef.торо_ВидыДокументовНачалаЦепочкиРемонтов</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+					<dcssch:valueListAllowed>true</dcssch:valueListAllowed>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>торо_ВидРемонтаВД</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Торо вид ремонта ВД</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>торо_ВидРемонтаВО</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Торо вид ремонта ВО</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<GetInvisibleFieldPresentations>false</GetInvisibleFieldPresentations>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:dataParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>СписокВидовИсточников</dcscor:parameter>
+						</dcscor:item>
+					</dcsset:dataParameters>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ПланируемаяДатаНачалаРемонта</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ЗаявкиНаРемонт" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заявки на ремонт</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>ЗаявкиНаРемонт.ID_Ремонта</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ * ИЗ
+(ВЫБРАТЬ РАЗЛИЧНЫЕ
+	"Колонка 1" КАК ID_Ремонта,
+	"Колонка 2" КАК ДокументЗаявка,
+	"Колонка 3" КАК Картинка,
+	"Колонка 4" КАК Статус) Как Таблица</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ИтогоПлановыхДней" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итого плановых дней</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НарядыНаРемонт" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наряды на ремонт</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>НарядыНаРемонт.ID_Ремонта</Field>
+				<Field>НарядыНаРемонт.Картинка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ * ИЗ
+(ВЫБРАТЬ РАЗЛИЧНЫЕ
+	"Колонка 1" КАК ID_Ремонта,
+	"Колонка 2" КАК ДокументНаряд,
+	"Колонка 3" КАК Картинка) КАК Таблица </QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="АктыНаРемонт" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Акты на ремонт</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>АктыНаРемонт.ID_Ремонта</Field>
+				<Field>АктыНаРемонт.ДокументАкт</Field>
+				<Field>АктыНаРемонт.Картинка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ * ИЗ
+(ВЫБРАТЬ РАЗЛИЧНЫЕ
+	"Колонка 1" КАК ID_Ремонта,
+	"Колонка 2" КАК ДокументАкт,
+	"Колонка 3" КАК Картинка,
+	Ложь КАК Завершенные) КАК Таблица </QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Мероприятия" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>Мероприятия.ID_Ремонта</Field>
+				<Field>Мероприятия.ВидРемонта</Field>
+				<Field>Мероприятия.Документ</Field>
+				<Field>Мероприятия.Завершенные</Field>
+				<Field>Мероприятия.Исполнитель</Field>
+				<Field>Мероприятия.ОбъектРемонта</Field>
+				<Field>Мероприятия.ПланируемаяДатаНачалаРемонта</Field>
+				<Field>Мероприятия.СтатусРемонта</Field>
+				<Field>Мероприятия.ТипДокумента</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ИнтеграцияДокументов.ID КАК ID,
+	МИНИМУМ(ВЫБОР
+			КОГДА ЕСТЬNULL(ЗаказыОстатки.КОформлениюОстаток, 0) - ЕСТЬNULL(Резервы.КоличествоОстаток, 0) - ЕСТЬNULL(НаРуках.КоличествоОстаток, 0) &lt;= 0
+				ТОГДА ИСТИНА
+			ИНАЧЕ ЛОЖЬ
+		КОНЕЦ) КАК Обеспечен
+ПОМЕСТИТЬ Обеспечение
+ИЗ
+	РегистрСведений.торо_ИнтеграцияДокументов КАК ИнтеграцияДокументов
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрНакопления.ЗаказыНаВнутреннееПотребление.Остатки КАК ЗаказыОстатки
+		ПО (ТИПЗНАЧЕНИЯ(ИнтеграцияДокументов.ДокументЕРП) = ТИП(Документ.ЗаказНаВнутреннееПотребление))
+			И ИнтеграцияДокументов.ДокументЕРП = ЗаказыОстатки.ЗаказНаВнутреннееПотребление
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_РезервыНаСкладах.Остатки КАК Резервы
+		ПО (ЗаказыОстатки.ЗаказНаВнутреннееПотребление = Резервы.ЗаказНаВнутреннееПотребление)
+			И (ЗаказыОстатки.Номенклатура = Резервы.Номенклатура)
+			И (ЗаказыОстатки.Характеристика = Резервы.Характеристика)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.торо_ТоварыНаРуках.Остатки КАК НаРуках
+		ПО (ЗаказыОстатки.ЗаказНаВнутреннееПотребление = НаРуках.ЗаказНаВнутреннееПотребление)
+			И (ЗаказыОстатки.Номенклатура = НаРуках.Номенклатура)
+			И (ЗаказыОстатки.Характеристика = НаРуках.Характеристика)
+
+СГРУППИРОВАТЬ ПО
+	ИнтеграцияДокументов.ID
+
+ИНДЕКСИРОВАТЬ ПО
+	ID
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	торо_ОбщиеДанныеПоРемонтам.IDРемонта КАК ID_Ремонта,
+	торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки КАК ТипДокумента,
+	торо_ОбщиеДанныеПоРемонтам.ДокументНачалаЦепочки КАК Документ,
+	ВЫРАЗИТЬ(торо_ОбщиеДанныеПоРемонтам.ОбъектРемонта КАК Справочник.торо_МаршрутыОбходов) КАК ОбъектРемонта,
+	торо_ОбщиеДанныеПоРемонтам.ВидРемонта КАК ВидРемонта,
+	торо_АктуальныеПлановыеДатыРемонтов.ДокументОснование КАК ДокументПлановыхДат,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала КАК ПланируемаяДатаНачалаРемонта,
+	торо_АктуальныеПлановыеДатыРемонтов.ДатаОкончания КАК ПланируемаяДатаОкончанияРемонта,
+	ЕСТЬNULL(торо_ПлановыеИсполнителиРемонтов.СпособВыполнения, НЕОПРЕДЕЛЕНО) КАК СпособВыполнения,
+	ЕСТЬNULL(торо_ПлановыеИсполнителиРемонтов.Исполнитель, НЕОПРЕДЕЛЕНО) КАК Исполнитель,
+	торо_ОбщиеДанныеПоРемонтам.Организация КАК Организация,
+	торо_ОбщиеДанныеПоРемонтам.ПодразделениеИнициатор КАК Подразделение,
+	торо_ОбщиеДанныеПоРемонтам.Завершен КАК Завершенные,
+	торо_ОбщиеДанныеПоРемонтам.Статус КАК СтатусРемонта,
+	ЕСТЬNULL(Обеспечение.Обеспечен, ЛОЖЬ) КАК Обеспечен
+ИЗ
+	РегистрСведений.торо_ОбщиеДанныеПоРемонтам КАК торо_ОбщиеДанныеПоРемонтам
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.торо_АктуальныеПлановыеДатыРемонтов КАК торо_АктуальныеПлановыеДатыРемонтов
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_АктуальныеПлановыеДатыРемонтов.IDРемонта
+			И (ВЫБОР
+				КОГДА торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки = ЗНАЧЕНИЕ(Перечисление.торо_ВидыДокументовНачалаЦепочкиРемонтов.ГрафикРегламентныхМероприятий)
+					ТОГДА &amp;ФОИспользоватьРегламентныеМероприятия
+				КОГДА торо_ОбщиеДанныеПоРемонтам.ВидДокументаНачалаЦепочки = ЗНАЧЕНИЕ(Перечисление.торо_ВидыДокументовНачалаЦепочкиРемонтов.ВнеплановыйОбход)
+					ТОГДА &amp;ФОИспользоватьВнеплановыеОбходы
+				ИНАЧЕ ЛОЖЬ
+			КОНЕЦ)
+			И (торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала &lt;= &amp;ПлановыйПериод)
+			И (НЕ торо_ОбщиеДанныеПоРемонтам.Отменен)
+			И (торо_АктуальныеПлановыеДатыРемонтов.ДатаНачала &gt; &amp;ДатаОтбораСнизу)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.торо_ПлановыеИсполнителиРемонтов КАК торо_ПлановыеИсполнителиРемонтов
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = торо_ПлановыеИсполнителиРемонтов.IDРемонта
+		ЛЕВОЕ СОЕДИНЕНИЕ Обеспечение КАК Обеспечение
+		ПО торо_ОбщиеДанныеПоРемонтам.IDРемонта = Обеспечение.ID
+ГДЕ
+	(&amp;ОтображатьЗаверешенные = ИСТИНА
+			ИЛИ НЕ торо_ОбщиеДанныеПоРемонтам.Завершен)</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗаказНаВнутреннееПотребление</dcssch:dataPath>
+					<dcssch:field>ЗаказНаВнутреннееПотребление</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Серия</dcssch:dataPath>
+					<dcssch:field>Серия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номенклатура</dcssch:dataPath>
+					<dcssch:field>Номенклатура</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КодСтроки</dcssch:dataPath>
+					<dcssch:field>КодСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Характеристика</dcssch:dataPath>
+					<dcssch:field>Характеристика</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументРезерв</dcssch:dataPath>
+					<dcssch:field>ДокументРезерв</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Склад</dcssch:dataPath>
+					<dcssch:field>Склад</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УдалитьСерия</dcssch:dataPath>
+					<dcssch:field>УдалитьСерия</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ID_Ремонта</dcssch:dataPath>
+					<dcssch:field>ID_Ремонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>I d ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТипДокумента</dcssch:dataPath>
+					<dcssch:field>ТипДокумента</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип документа</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Документ</dcssch:dataPath>
+					<dcssch:field>Документ</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>ОбъектРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидРемонта</dcssch:dataPath>
+					<dcssch:field>ВидРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументПлановыхДат</dcssch:dataPath>
+					<dcssch:field>ДокументПлановыхДат</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ плановых дат</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПланируемаяДатаНачалаРемонта</dcssch:dataPath>
+					<dcssch:field>ПланируемаяДатаНачалаРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Планируемая дата начала ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПланируемаяДатаОкончанияРемонта</dcssch:dataPath>
+					<dcssch:field>ПланируемаяДатаОкончанияРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Планируемая дата окончания ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СпособВыполнения</dcssch:dataPath>
+					<dcssch:field>СпособВыполнения</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способ выполнения</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Исполнитель</dcssch:dataPath>
+					<dcssch:field>Исполнитель</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнитель</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>СтатусРемонта</dcssch:dataPath>
+					<dcssch:field>СтатусРемонта</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус ремонта</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Завершенные</dcssch:dataPath>
+					<dcssch:field>Завершенные</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Завершенные</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Обеспечен</dcssch:dataPath>
+					<dcssch:field>Обеспечен</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обеспечен</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Parameter>
+					<dcssch:name>Период</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>false</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ДатаОтбораСнизу</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата отбора снизу</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ОтображатьЗаверешенные</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отображать заверешенные</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:boolean</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:boolean">false</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ПлановыйПериод</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Плановый период</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ФОИспользоватьВнеплановыеОбходы</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ФОИспользовать внеплановые обходы</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<Parameter>
+					<dcssch:name>ФОИспользоватьРегламентныеМероприятия</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ФОИспользовать регламентные мероприятия</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:dataParameters/>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="НарядыНаМероприятия" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наряды на мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>НарядыНаМероприятия.ID_Ремонта</Field>
+				<Field>НарядыНаМероприятия.Картинка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗЛИЧНЫЕ * ИЗ(ВЫБРАТЬ
+	"Колонка1" КАК ID_Ремонта,
+	"Колонка2" КАК ДокументНаряд,
+	"Колонка3" КАК Картинка) КАК Таблица
+</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="АктыПоМероприятию" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Акты по мероприятию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<UseAlways>
+				<Field>АктыПоМероприятию.Картинка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ РАЗРЕШЕННЫЕ * ИЗ
+(ВЫБРАТЬ
+	"Колонка1" КАК ID_Ремонта,
+	"Колонка2" КАК ДокументАкт,
+	"Колонка3" КАК Картинка) КАК Таблица
+</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ИспользоватьРегламентныеМероприятия" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать регламентные мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьППР" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать ППР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьСметы" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать сметы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьНаряды" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать наряды</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьДефекты" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать дефекты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьВнешниеОснования" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать внешние основания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьУправлениеРемонтами" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать управление ремонтами</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВводНаОсновании" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ввод на основании</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ДокументОснование" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ основание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДокументВводимый" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ вводимый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>50</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="флОстановочные" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остановочные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>флОстановочные</Field>
+			</Save>
+			<FunctionalOptions>
+				<Item>FunctionalOption.торо_ИспользоватьОстановочныеРемонты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ДокументОстановочного" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ остановочного</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.торо_ОстановочныеРемонты</v8:Type>
+			</Type>
+			<Save>
+				<Field>ДокументОстановочного</Field>
+			</Save>
+			<FunctionalOptions>
+				<Item>FunctionalOption.торо_ИспользоватьОстановочныеРемонты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СтатусыРемонта" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус ОР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>СтатусыРемонта</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользоватьОтборПоСтатусуДокумента" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ИспользоватьОтборПоСтатусуДокумента</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ОтборПоСтатусуДокумента" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по статусу документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.торо_СтатусыРемонтов</v8:Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>ОтборПоСтатусуДокумента</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ФОИспользоватьСтатусыДокументов" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать статусы документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктураВыделенныхСтрок" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура выделенных строк</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СтруктураТекущихСтрок" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура текущих строк</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ФлагПереходаСтраницы" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Флаг перехода страницы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьНарядыНаРегламентныеМероприятия" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать наряды на регламентные мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборПоБригаде" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Бригада</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.торо_РемонтныеБригады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборПоКонтрагенту" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборПоДоговору" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОИспользоватьГарантии" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОИспользовать гарантии</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьЦветовоеОформление" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать цветовое оформление</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьВнеплановыеОбходы" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать внеплановые обходы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьАктыРР" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать акты РР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьАктыРМ" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать акты РМ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьГрафикиРегламентныхМероприятий" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать графики регламентных мероприятий</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПравоЧтенияВД" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Право чтения ВД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусМероприятия" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СтатусыМероприятия" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус Мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>СтатусыМероприятия</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользоватьОтборПоСтатусуМероприятия" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать отбор по статусу мероприятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ИспользоватьОтборПоСтатусуМероприятия</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользоватьОформлениеДокументовВД" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформление документов ВД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьОформлениеДокументовППРиВО" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформление документов ППР и ВО</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НастройкиОтбора" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки рабочего места</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки рабочего места</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиОтбора</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьЗаявку" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить заявку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить заявку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьЗаявку</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьНаряд" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить наряд</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить наряд</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьНаряд</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьАкт" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить акт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить акт</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьАкт</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьНарядНаМероприятие" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить наряд</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить наряд на мероприятие</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьНарядНаМероприятие</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДобавитьАктНаМероприятие" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить акт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить акт на мероприятие</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьАктНаМероприятие</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьРемонты" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить ремонты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить ремонты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьРемонты</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьЗакрытиеЗаявокИРемонтов" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрытие заявок и ремонтов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть закрытие заявок и ремонтов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьЗакрытиеЗаявокИРемонтов</Action>
+		</Command>
+	</Commands>
+</Form>

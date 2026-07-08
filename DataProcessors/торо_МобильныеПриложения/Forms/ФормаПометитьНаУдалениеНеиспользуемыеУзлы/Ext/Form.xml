@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Пометка на удаление неиспользуемых узлов</v8:content>
+		</v8:item>
+	</Title>
+	<Width>75</Width>
+	<WindowOpeningMode>LockWholeInterface</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="Сохранить" id="34">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.СохранитьИЗакрыть</CommandName>
+				<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="35"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="МобильноеПриложение" id="1">
+			<HorizontalStretch>false</HorizontalStretch>
+			<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>%Мобильное приложение%</v8:content>
+				</v8:item>
+			</Title>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<ContextMenu name="МобильноеПриложениеКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="МобильноеПриложениеРасширеннаяПодсказка" id="3"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаДекорация" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа декорация</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа декорация</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДекорацияРасширеннаяПодсказка" id="53"/>
+			<ChildItems>
+				<LabelDecoration name="ДекорацияУсловие" id="49">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удалять узлы, подключение к которым выполнялось больше</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияУсловиеКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ДекорацияУсловиеРасширеннаяПодсказка" id="51"/>
+				</LabelDecoration>
+				<InputField name="СрокПодключения" id="54">
+					<DataPath>СрокПоследнегоПодключения</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СрокПодключенияКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="СрокПодключенияРасширеннаяПодсказка" id="56"/>
+				</InputField>
+				<LabelDecoration name="ДекорацияПродолжение" id="57">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>месяцев назад.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияПродолжениеКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="ДекорацияПродолжениеРасширеннаяПодсказка" id="59"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Узлы" id="4">
+			<Representation>List</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Узлы</DataPath>
+			<RowPictureDataPath>Узлы.Картинка</RowPictureDataPath>
+			<RowsPicture>
+				<xr:Ref>CommonPicture.торо_КоллекцияПланыОбмена</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</RowsPicture>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="УзлыКонтекстноеМеню" id="5"/>
+			<AutoCommandBar name="УзлыКоманднаяПанель" id="6">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="УзлыРасширеннаяПодсказка" id="7"/>
+			<SearchStringAddition name="УзлыСтрокаПоиска" id="8">
+				<AdditionSource>
+					<Item>Узлы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="УзлыСтрокаПоискаКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="УзлыСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="УзлыСостояниеПросмотра" id="11">
+				<AdditionSource>
+					<Item>Узлы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="УзлыСостояниеПросмотраКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="УзлыСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="УзлыУправлениеПоиском" id="14">
+				<AdditionSource>
+					<Item>Узлы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="УзлыУправлениеПоискомКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="УзлыУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<CheckBoxField name="УзлыПометка" id="29">
+					<DataPath>Узлы.Пометка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="УзлыПометкаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="УзлыПометкаРасширеннаяПодсказка" id="31"/>
+					<Events>
+						<Event name="OnChange">УзлыПометкаПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<InputField name="УзлыИмяУстройства" id="23">
+					<DataPath>Узлы.ИмяУстройства</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="УзлыИмяУстройстваКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="УзлыИмяУстройстваРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<CheckBoxField name="УзлыИспользуется" id="36">
+					<DataPath>Узлы.Используется</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="УзлыИспользуетсяКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="УзлыИспользуетсяРасширеннаяПодсказка" id="38"/>
+				</CheckBoxField>
+				<InputField name="УзлыПоследнийПользователь" id="26">
+					<DataPath>Узлы.ПоследнийПользователь</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пользователь</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="УзлыПоследнийПользовательКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="УзлыПоследнийПользовательРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="УзлыДатаПоследнегоСоединения" id="46">
+					<DataPath>Узлы.ДатаПоследнегоСоединения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УзлыДатаПоследнегоСоединенияКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="УзлыДатаПоследнегоСоединенияРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="УзлыУзел" id="17">
+					<DataPath>Узлы.Узел</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="УзлыУзелКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="УзлыУзелРасширеннаяПодсказка" id="19"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Button name="СнятьПометкиСИспользуемыхУзлов" id="32">
+			<Type>UsualButton</Type>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<CommandName>Form.Command.СнятьПометкиСИспользуемыхУзлов</CommandName>
+			<ExtendedTooltip name="СнятьПометкиСИспользуемыхУзловРасширеннаяПодсказка" id="33"/>
+		</Button>
+		<Button name="ПометитьНаУдалениеНеиспользуемыеУзлы" id="39">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПометитьНаУдалениеНеиспользуемыеУзлы</CommandName>
+			<ExtendedTooltip name="ПометитьНаУдалениеНеиспользуемыеУзлыРасширеннаяПодсказка" id="40"/>
+		</Button>
+		<Button name="ВосстановитьНеиспользуемыеУзлы" id="41">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ВосстановитьНеиспользуемыеУзлы</CommandName>
+			<ExtendedTooltip name="ВосстановитьНеиспользуемыеУзлыРасширеннаяПодсказка" id="42"/>
+		</Button>
+		<LabelDecoration name="Предупреждение" id="43">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Title formatted="true">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;b&gt;Внимание!&lt;/&gt;
+
+Среди помеченных узлов могут быть узлы, созданные при использовании токена в мобильном приложении. При удалении этих узлов, устройство с токеном не сможет получить измененные объекты из ТОиР (будет возможность выполнить только полный обмен данными, в результате которого будет заново создан узел в ТОиР).</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПредупреждениеКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ПредупреждениеРасширеннаяПодсказка" id="45"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_МобильныеПриложения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Узлы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Узлы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Узел" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Узел</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ExchangePlanRef.mobileBrigades</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИмяУстройства" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя устройства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПоследнийПользователь" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Последний пользователь</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Пометка" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пометка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрежняяПометка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прежняя пометка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Используется" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Используется</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДатаПоследнегоСоединения" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата последнего соединения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СрокПоследнегоПодключения" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Срок последнего подключения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СнятьПометкиСИспользуемыхУзлов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять пометки с используемых узлов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять пометки с используемых узлов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.AppearanceCheckIcon</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СнятьПометкиСИспользуемыхУзлов</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="СохранитьИЗакрыть" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить и закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьИЗакрыть</Action>
+		</Command>
+		<Command name="ПометитьНаУдалениеНеиспользуемыеУзлы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить на удаление неиспользуемые узлы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить на удаление неиспользуемые узлы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПометитьНаУдалениеНеиспользуемыеУзлы</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ВосстановитьНеиспользуемыеУзлы" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Восстановить неиспользуемые узлы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Восстановить неиспользуемые узлы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.RestoreValues</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВосстановитьНеиспользуемыеУзлы</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="МобильноеПриложение">
+			<Type>
+				<v8:Type>cfg:EnumRef.торо_МобильноеПриложение</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

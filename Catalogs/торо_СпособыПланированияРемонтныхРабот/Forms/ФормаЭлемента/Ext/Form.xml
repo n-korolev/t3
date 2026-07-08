@@ -1,0 +1,852 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Ссылка" id="104">
+			<DataPath>Объект.Ref</DataPath>
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<ContextMenu name="СсылкаКонтекстноеМеню" id="105"/>
+			<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="106"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="ГруппаКодНаименование" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код наименование</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код наименование</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКодНаименованиеРасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Настройки" id="73">
+			<EnableContentChange>true</EnableContentChange>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<CollapsedRepresentationTitle>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки</v8:content>
+				</v8:item>
+			</CollapsedRepresentationTitle>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>StrongSeparation</Representation>
+			<ShowLeftMargin>false</ShowLeftMargin>
+			<ExtendedTooltip name="НастройкиРасширеннаяПодсказка" id="74"/>
+			<ChildItems>
+				<UsualGroup name="ЛеваяКолонка" id="96">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Левая колонка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Левая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЛеваяКолонкаРасширеннаяПодсказка" id="97"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьПериодичность" id="31">
+							<DataPath>Объект.ИспользоватьПериодичность</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>При установке признака для способа расчета графика ППР становится доступной закладка "Периодичность планирования".</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>CheckBox</CheckBoxType>
+							<ContextMenu name="ИспользоватьПериодичностьКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ИспользоватьПериодичностьРасширеннаяПодсказка" id="33">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<TextColor>#455185</TextColor>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">ИспользоватьПериодичностьПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ПодчиненнаяГруппаПериодичность" id="100">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подчиненная группа периодичность</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:FormBackColor</TitleTextColor>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подчиненная группа периодичность</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>StrongSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ПодчиненнаяГруппаПериодичностьРасширеннаяПодсказка" id="101"/>
+							<ChildItems>
+								<CheckBoxField name="УчитыватьДеньНедели" id="77">
+									<DataPath>УчитыватьДеньНедели</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Признак планирования ремонта при расчете ППР в определенный день недели. </v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>CheckBox</CheckBoxType>
+									<ContextMenu name="УчитыватьДеньНеделиКонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="УчитыватьДеньНеделиРасширеннаяПодсказка" id="79">
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>#455185</TextColor>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="OnChange">УчитыватьДеньНеделиПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа1" id="127">
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="128"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьПараметрыНаработки" id="28">
+									<DataPath>Объект.ИспользоватьПараметрыНаработки</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При установке признака для способа расчета графика ППР становится доступной закладка "Параметры наработки". </v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>CheckBox</CheckBoxType>
+									<ContextMenu name="ИспользоватьПараметрыНаработкиКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ИспользоватьПараметрыНаработкиРасширеннаяПодсказка" id="30">
+										<AutoMaxWidth>false</AutoMaxWidth>
+										<TextColor>#455185</TextColor>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="OnChange">ИспользоватьПараметрыНаработкиПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<UsualGroup name="ПодчиненнаяНруппаНаработка" id="102">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подчиненная нруппа наработка</v8:content>
+										</v8:item>
+									</Title>
+									<TitleTextColor>style:FormBackColor</TitleTextColor>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подчиненная нруппа наработка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>StrongSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПодчиненнаяНруппаНаработкаРасширеннаяПодсказка" id="103"/>
+									<ChildItems>
+										<CheckBoxField name="СписокПараметровНаработки" id="85">
+											<DataPath>СписокПараметровНаработки</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Признак устанавливается, если необходимо задать способ планирования по нескольким показателям наработки оборудования.</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>CheckBox</CheckBoxType>
+											<ContextMenu name="СписокПараметровНаработкиКонтекстноеМеню" id="86"/>
+											<ExtendedTooltip name="СписокПараметровНаработкиРасширеннаяПодсказка" id="87">
+												<AutoMaxWidth>false</AutoMaxWidth>
+												<TextColor>#455185</TextColor>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="OnChange">СписокПараметровНаработкиПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<Page name="ГруппаПериодичность" id="69">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Периодичность планирования</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа периодичность</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПериодичностьРасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНастройкаПериодичности" id="80">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройка периодичности</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройка периодичности</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаНастройкаПериодичностиРасширеннаяПодсказка" id="81"/>
+							<ChildItems>
+								<InputField name="КоличествоПериодов" id="16">
+									<DataPath>Объект.КоличествоПериодов</DataPath>
+									<TitleHeight>1</TitleHeight>
+									<EditMode>EnterOnInput</EditMode>
+									<SpinButton>true</SpinButton>
+									<MinValue xsi:type="xs:decimal">1</MinValue>
+									<ContextMenu name="КоличествоПериодовКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="КоличествоПериодовРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="ПериодичностьРемонтныхРабот" id="22">
+									<DataPath>Объект.ПериодичностьРемонтныхРабот</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПериодичностьРемонтныхРаботКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ПериодичностьРемонтныхРаботРасширеннаяПодсказка" id="24"/>
+									<Events>
+										<Event name="OnChange">ПериодичностьРемонтныхРаботПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДеньНедели" id="75">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>День недели</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>web:Peru</TitleTextColor>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа день недели</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДеньНеделиРасширеннаяПодсказка" id="76"/>
+							<ChildItems>
+								<InputField name="ДеньНедели" id="10">
+									<DataPath>Объект.ДеньНедели</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДеньНеделиКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ДеньНеделиРасширеннаяПодсказка" id="12"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Pages name="ГруппаИнфоОПочасовомПланировании" id="140">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа инфо о почасовом планировании</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа инфо о почасовом планировании</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>true</HorizontalStretch>
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="ГруппаИнфоОПочасовомПланированииРасширеннаяПодсказка" id="141"/>
+							<ChildItems>
+								<Page name="ГруппаПочасовоеПланированиеОтключено" id="142">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование отключено</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование отключено</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<ExtendedTooltip name="ГруппаПочасовоеПланированиеОтключеноРасширеннаяПодсказка" id="143"/>
+									<ChildItems>
+										<PictureDecoration name="КартинкаПочасовоеПланированиеОшибка" id="137">
+											<Width>2</Width>
+											<Height>1</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Картинка почасовое планирование ошибка</v8:content>
+												</v8:item>
+											</Title>
+											<PictureSize>Stretch</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.Ошибка32</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="КартинкаПочасовоеПланированиеОшибкаКонтекстноеМеню" id="138"/>
+											<ExtendedTooltip name="КартинкаПочасовоеПланированиеОшибкаРасширеннаяПодсказка" id="139"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПочасовоеПланированиеОшибка" id="132">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<TextColor>style:ПоясняющийОшибкуТекст</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В настройках системы отключена возможность планирования с точностью до часов. Укажите другое значение периодичности ремонтных работ.</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<ContextMenu name="НадписьПочасовоеПланированиеОшибкаКонтекстноеМеню" id="133"/>
+											<ExtendedTooltip name="НадписьПочасовоеПланированиеОшибкаРасширеннаяПодсказка" id="134"/>
+										</LabelDecoration>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаПочасовоеПланированиеВключеноЧастично" id="144">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование включено частично</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование отключено</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<ExtendedTooltip name="ГруппаПочасовоеПланированиеВключеноЧастичноРасширеннаяПодсказка" id="145"/>
+									<ChildItems>
+										<PictureDecoration name="КартинкаПочасовоеПланированиеПредупреждение" id="146">
+											<Width>2</Width>
+											<Height>1</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Картинка почасовое планирование предупреждение</v8:content>
+												</v8:item>
+											</Title>
+											<PictureSize>Stretch</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.Предупреждение32</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="КартинкаПочасовоеПланированиеПредупреждениеКонтекстноеМеню" id="147"/>
+											<ExtendedTooltip name="КартинкаПочасовоеПланированиеПредупреждениеРасширеннаяПодсказка" id="148"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПочасовоеПланированиеПредупреждение" id="149">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Расчет с точностью до часов доступен только для графиков регламентных мероприятий. 
+Если необходимо использовать данный способ планирования для план-графиков ППР, измените настройки системы.</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<ContextMenu name="НадписьПочасовоеПланированиеПредупреждениеКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="НадписьПочасовоеПланированиеПредупреждениеРасширеннаяПодсказка" id="151"/>
+										</LabelDecoration>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаПочасовоеПланированиеВключено" id="152">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование включено</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа почасовое планирование отключено</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>AlwaysHorizontal</Group>
+									<ExtendedTooltip name="ГруппаПочасовоеПланированиеВключеноРасширеннаяПодсказка" id="153"/>
+									<ChildItems>
+										<PictureDecoration name="КартинкаПочасовоеПланированиеНетПроблем" id="154">
+											<Width>2</Width>
+											<Height>1</Height>
+											<PictureSize>Stretch</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.ИнформацияНовости32Статичная</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ContextMenu name="КартинкаПочасовоеПланированиеНетПроблемКонтекстноеМеню" id="155"/>
+											<ExtendedTooltip name="КартинкаПочасовоеПланированиеНетПроблемРасширеннаяПодсказка" id="156"/>
+										</PictureDecoration>
+										<LabelDecoration name="НадписьПочасовоеПланированиеНетПроблем" id="157">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Расчет с точностью до часов доступен для план-графиков ППР и для графиков регламентных мероприятий.</v8:content>
+												</v8:item>
+											</Title>
+											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<ContextMenu name="НадписьПочасовоеПланированиеНетПроблемКонтекстноеМеню" id="158"/>
+											<ExtendedTooltip name="НадписьПочасовоеПланированиеНетПроблемРасширеннаяПодсказка" id="159"/>
+										</LabelDecoration>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+						<CheckBoxField name="ВыполнятьОднократно" id="129">
+							<DataPath>Объект.ВыполнятьОднократно</DataPath>
+							<Visible>false</Visible>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВыполнятьОднократноКонтекстноеМеню" id="130"/>
+							<ExtendedTooltip name="ВыполнятьОднократноРасширеннаяПодсказка" id="131"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПараметрыНаработки" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры наработки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПараметрыНаработкиРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<Table name="ПараметрыНаработки" id="41">
+							<Representation>List</Representation>
+							<Visible>false</Visible>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ПараметрыНаработки</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПараметрыНаработкиКонтекстноеМеню" id="42"/>
+							<AutoCommandBar name="ПараметрыНаработкиКоманднаяПанель" id="43"/>
+							<ExtendedTooltip name="ПараметрыНаработкиРасширеннаяПодсказка" id="44"/>
+							<SearchStringAddition name="ПараметрыНаработкиСтрокаПоиска" id="107">
+								<AdditionSource>
+									<Item>ПараметрыНаработки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыНаработкиСтрокаПоискаКонтекстноеМеню" id="108"/>
+								<ExtendedTooltip name="ПараметрыНаработкиСтрокаПоискаРасширеннаяПодсказка" id="109"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПараметрыНаработкиСостояниеПросмотра" id="110">
+								<AdditionSource>
+									<Item>ПараметрыНаработки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыНаработкиСостояниеПросмотраКонтекстноеМеню" id="111"/>
+								<ExtendedTooltip name="ПараметрыНаработкиСостояниеПросмотраРасширеннаяПодсказка" id="112"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПараметрыНаработкиУправлениеПоиском" id="113">
+								<AdditionSource>
+									<Item>ПараметрыНаработки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПараметрыНаработкиУправлениеПоискомКонтекстноеМеню" id="114"/>
+								<ExtendedTooltip name="ПараметрыНаработкиУправлениеПоискомРасширеннаяПодсказка" id="115"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeEditEnd">ПараметрыНаработкиПередОкончаниемРедактирования</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ПараметрыНаработкиНомерСтроки" id="45">
+									<DataPath>Объект.ПараметрыНаработки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПараметрыНаработкиНомерСтрокиКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="ПараметрыНаработкиНомерСтрокиРасширеннаяПодсказка" id="47"/>
+								</LabelField>
+								<InputField name="ПараметрыНаработкиПараметрНаработки" id="51">
+									<DataPath>Объект.ПараметрыНаработки.ПараметрНаработки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ПараметрыНаработкиПараметрНаработкиКонтекстноеМеню" id="52"/>
+									<ExtendedTooltip name="ПараметрыНаработкиПараметрНаработкиРасширеннаяПодсказка" id="53"/>
+								</InputField>
+								<InputField name="ПараметрыНаработкиЗначениеПараметраНаработки" id="48">
+									<DataPath>Объект.ПараметрыНаработки.ЗначениеПараметраНаработки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПараметрыНаработкиЗначениеПараметраНаработкиКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ПараметрыНаработкиЗначениеПараметраНаработкиРасширеннаяПодсказка" id="50"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<UsualGroup name="ГруппаПараметрНаработки" id="94">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа параметр наработки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа параметр наработки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПараметрНаработкиРасширеннаяПодсказка" id="95"/>
+							<ChildItems>
+								<InputField name="ПараметрНаработки" id="91">
+									<DataPath>ПараметрНаработки</DataPath>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<TextEdit>false</TextEdit>
+									<ContextMenu name="ПараметрНаработкиКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ПараметрНаработкиРасширеннаяПодсказка" id="93"/>
+									<Events>
+										<Event name="ChoiceProcessing">ПараметрНаработкиОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+								<InputField name="ЗначениеПараметраНаработки" id="88">
+									<DataPath>ЗначениеПараметраНаработки</DataPath>
+									<ContextMenu name="ЗначениеПараметраНаработкиКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ЗначениеПараметраНаработкиРасширеннаяПодсказка" id="90"/>
+									<Events>
+										<Event name="OnChange">ЗначениеПараметраНаработкиПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСезонность" id="54">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сезонность</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСезонностьРасширеннаяПодсказка" id="55"/>
+					<ChildItems>
+						<Table name="Сезонность" id="56">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Сезонность</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СезонностьКонтекстноеМеню" id="57"/>
+							<AutoCommandBar name="СезонностьКоманднаяПанель" id="58"/>
+							<ExtendedTooltip name="СезонностьРасширеннаяПодсказка" id="59"/>
+							<SearchStringAddition name="СезонностьСтрокаПоиска" id="116">
+								<AdditionSource>
+									<Item>Сезонность</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СезонностьСтрокаПоискаКонтекстноеМеню" id="117"/>
+								<ExtendedTooltip name="СезонностьСтрокаПоискаРасширеннаяПодсказка" id="118"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СезонностьСостояниеПросмотра" id="119">
+								<AdditionSource>
+									<Item>Сезонность</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СезонностьСостояниеПросмотраКонтекстноеМеню" id="120"/>
+								<ExtendedTooltip name="СезонностьСостояниеПросмотраРасширеннаяПодсказка" id="121"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СезонностьУправлениеПоиском" id="122">
+								<AdditionSource>
+									<Item>Сезонность</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СезонностьУправлениеПоискомКонтекстноеМеню" id="123"/>
+								<ExtendedTooltip name="СезонностьУправлениеПоискомРасширеннаяПодсказка" id="124"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СезонностьНомерСтроки" id="60">
+									<DataPath>Объект.Сезонность.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СезонностьНомерСтрокиКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="СезонностьНомерСтрокиРасширеннаяПодсказка" id="62"/>
+								</LabelField>
+								<InputField name="СезонностьСезонДатаНачала" id="63">
+									<DataPath>Объект.Сезонность.СезонДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СезонностьСезонДатаНачалаКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="СезонностьСезонДатаНачалаРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="СезонностьСезонДатаОкончания" id="66">
+									<DataPath>Объект.Сезонность.СезонДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СезонностьСезонДатаОкончанияКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="СезонностьСезонДатаОкончанияРасширеннаяПодсказка" id="68"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаОбщихНастроек" id="98">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общих настроек</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общих настроек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбщихНастроекРасширеннаяПодсказка" id="99"/>
+			<ChildItems>
+				<CheckBoxField name="НеУчитыватьПриПланированииГрафикРаботыОборудования" id="34">
+					<DataPath>Объект.НеУчитыватьПриПланированииГрафикРаботыОборудования</DataPath>
+					<Visible>false</Visible>
+					<TitleLocation>Right</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеУчитыватьПриПланированииГрафикРаботыОборудованияКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="НеУчитыватьПриПланированииГрафикРаботыОборудованияРасширеннаяПодсказка" id="36"/>
+				</CheckBoxField>
+				<UsualGroup name="ГруппаДополнительныеРеквизиты" id="125">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительные реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="126"/>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="19">
+			<DataPath>Объект.Комментарий</DataPath>
+			<TitleLocation>Left</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<AutoMaxHeight>false</AutoMaxHeight>
+			<MaxHeight>5</MaxHeight>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="21"/>
+			<Events>
+				<Event name="StartChoice">КомментарийНачалоВыбора</Event>
+			</Events>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.торо_СпособыПланированияРемонтныхРабот</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="УчитыватьДеньНедели" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учитывать день недели</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СписокПараметровНаработки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список параметров наработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.торо_УчетНаработкиОборудования</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПараметрНаработки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметр наработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПараметрыВыработкиОС</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ЗначениеПараметраНаработки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение параметра наработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>3</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ФОУчетНаработкиОборудования" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОУчет наработки оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОПочасовоеПланированиеППР" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОПочасовое планирование ППР</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФОПочасовоеПланированиеГрафиковРМ" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФОПочасовое планирование графиков РМ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

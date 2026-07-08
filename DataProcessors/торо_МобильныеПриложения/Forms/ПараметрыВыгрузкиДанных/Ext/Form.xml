@@ -1,0 +1,928 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Параметры выгрузки данных</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницы" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="69"/>
+			<ChildItems>
+				<Page name="ГруппаПараметрыВыгрузки" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отборы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры выгрузки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Picture>
+						<xr:Ref>StdPicture.CustomizeList</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ГруппаПараметрыВыгрузкиРасширеннаяПодсказка" id="73"/>
+					<ChildItems>
+						<InputField name="РазмерПакета" id="62">
+							<DataPath>РазмерПакета</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Количество объектов в одном пакете при обмене данными.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<ContextMenu name="РазмерПакетаКонтекстноеМеню" id="63"/>
+							<ExtendedTooltip name="РазмерПакетаРасширеннаяПодсказка" id="64"/>
+							<Events>
+								<Event name="OnChange">РазмерПакетаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПериодЗагрузкиДокументов" id="65">
+							<DataPath>ПериодЗагрузкиДокументов</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Период загрузки документов (д.)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Загрузка документов "Заявки" и "Обходы" в мобильное приложение за указанное количество дней. Дата отсчета - текущая дата. При значении равном "0" загрузятся все документы.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<ContextMenu name="ПериодЗагрузкиДокументовКонтекстноеМеню" id="66"/>
+							<ExtendedTooltip name="ПериодЗагрузкиДокументовРасширеннаяПодсказка" id="67"/>
+							<Events>
+								<Event name="OnChange">ПериодЗагрузкиДокументовПриИзменении</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="ГруппаОтборНоменклатура" id="80">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номенклатура</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отбор номенклатура</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Collapsible</Behavior>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="ГруппаОтборНоменклатураРасширеннаяПодсказка" id="81"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаОтборВидыНоменклатуры" id="101">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отбор виды номенклатуры</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отбор виды номенклатуры</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОтборВидыНоменклатурыРасширеннаяПодсказка" id="102"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоВидамНоменклатуры" id="98">
+											<DataPath>ИспользоватьОтборПоВидамНоменклатуры</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоВидамНоменклатурыКонтекстноеМеню" id="99"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоВидамНоменклатурыРасширеннаяПодсказка" id="100"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоВидамНоменклатурыПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<Table name="ОтборВидыНоменклатуры" id="82">
+											<Representation>List</Representation>
+											<Header>false</Header>
+											<HorizontalLines>false</HorizontalLines>
+											<VerticalLines>false</VerticalLines>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<DataPath>ОтборВидыНоменклатуры</DataPath>
+											<RowPictureDataPath>ОтборВидыНоменклатуры.Picture</RowPictureDataPath>
+											<ContextMenu name="ОтборВидыНоменклатурыКонтекстноеМеню" id="83"/>
+											<AutoCommandBar name="ОтборВидыНоменклатурыКоманднаяПанель" id="84">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ОтборВидыНоменклатурыДобавить" id="130">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ОтборВидыНоменклатуры.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ОтборВидыНоменклатурыДобавитьРасширеннаяПодсказка" id="131"/>
+													</Button>
+													<Button name="ОтборВидыНоменклатурыПодбор" id="132">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ОтборВидыНоменклатуры.StandardCommand.Pickup</CommandName>
+														<ExtendedTooltip name="ОтборВидыНоменклатурыПодборРасширеннаяПодсказка" id="133"/>
+													</Button>
+													<ButtonGroup name="ОтборВидыНоменклатурыГруппа1" id="107">
+														<Representation>Compact</Representation>
+														<ExtendedTooltip name="ОтборВидыНоменклатурыГруппа1РасширеннаяПодсказка" id="108"/>
+														<ChildItems>
+															<Button name="ОтборВидыНоменклатурыПереместитьВверх" id="103">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ОтборВидыНоменклатуры.StandardCommand.MoveUp</CommandName>
+																<ExtendedTooltip name="ОтборВидыНоменклатурыПереместитьВверхРасширеннаяПодсказка" id="104"/>
+															</Button>
+															<Button name="ОтборВидыНоменклатурыПереместитьВниз" id="105">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ОтборВидыНоменклатуры.StandardCommand.MoveDown</CommandName>
+																<ExtendedTooltip name="ОтборВидыНоменклатурыПереместитьВнизРасширеннаяПодсказка" id="106"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ОтборВидыНоменклатурыРасширеннаяПодсказка" id="85"/>
+											<SearchStringAddition name="ОтборВидыНоменклатурыСтрокаПоиска" id="86">
+												<AdditionSource>
+													<Item>ОтборВидыНоменклатуры</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборВидыНоменклатурыСтрокаПоискаКонтекстноеМеню" id="87"/>
+												<ExtendedTooltip name="ОтборВидыНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="88"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ОтборВидыНоменклатурыСостояниеПросмотра" id="89">
+												<AdditionSource>
+													<Item>ОтборВидыНоменклатуры</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборВидыНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="90"/>
+												<ExtendedTooltip name="ОтборВидыНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="91"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ОтборВидыНоменклатурыУправлениеПоиском" id="92">
+												<AdditionSource>
+													<Item>ОтборВидыНоменклатуры</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборВидыНоменклатурыУправлениеПоискомКонтекстноеМеню" id="93"/>
+												<ExtendedTooltip name="ОтборВидыНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="94"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="ChoiceProcessing">ОтборВидыНоменклатурыОбработкаВыбора</Event>
+												<Event name="OnChange">ОтборВидыНоменклатурыПриИзменении</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ОтборВидыНоменклатурыЗначение" id="95">
+													<DataPath>ОтборВидыНоменклатуры.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ОтборВидыНоменклатурыЗначениеКонтекстноеМеню" id="96"/>
+													<ExtendedTooltip name="ОтборВидыНоменклатурыЗначениеРасширеннаяПодсказка" id="97"/>
+													<Events>
+														<Event name="TextEditEnd">ОтборВидыНоменклатурыЗначениеОкончаниеВводаТекста</Event>
+														<Event name="ChoiceProcessing">ОтборВидыНоменклатурыЗначениеОбработкаВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаотборИерархияНоменклатуры" id="109">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группаотбор иерархия номенклатуры</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группаотбор иерархия номенклатуры</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаотборИерархияНоменклатурыРасширеннаяПодсказка" id="110"/>
+									<ChildItems>
+										<CheckBoxField name="ИспользоватьОтборПоИерархииНоменклатуры" id="111">
+											<DataPath>ИспользоватьОтборПоИерархииНоменклатуры</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИспользоватьОтборПоИерархииНоменклатурыКонтекстноеМеню" id="112"/>
+											<ExtendedTooltip name="ИспользоватьОтборПоИерархииНоменклатурыРасширеннаяПодсказка" id="113"/>
+											<Events>
+												<Event name="OnChange">ИспользоватьОтборПоИерархииНоменклатурыПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<Table name="ОтборИерархияНоменклатуры" id="114">
+											<Representation>List</Representation>
+											<Header>false</Header>
+											<HorizontalLines>false</HorizontalLines>
+											<VerticalLines>false</VerticalLines>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<DataPath>ОтборИерархияНоменклатуры</DataPath>
+											<RowPictureDataPath>ОтборИерархияНоменклатуры.Picture</RowPictureDataPath>
+											<ContextMenu name="ОтборИерархияНоменклатурыКонтекстноеМеню" id="115"/>
+											<AutoCommandBar name="ОтборИерархияНоменклатурыКоманднаяПанель" id="116">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ОтборИерархияНоменклатурыДобавить" id="140">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ОтборИерархияНоменклатуры.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ОтборИерархияНоменклатурыДобавитьРасширеннаяПодсказка" id="141"/>
+													</Button>
+													<Button name="ОтборИерархияНоменклатурыПодбор" id="142">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ОтборИерархияНоменклатуры.StandardCommand.Pickup</CommandName>
+														<ExtendedTooltip name="ОтборИерархияНоменклатурыПодборРасширеннаяПодсказка" id="143"/>
+													</Button>
+													<ButtonGroup name="ОтборИерархияНоменклатурыГруппа1" id="134">
+														<Representation>Compact</Representation>
+														<ExtendedTooltip name="ОтборИерархияНоменклатурыГруппа1РасширеннаяПодсказка" id="135"/>
+														<ChildItems>
+															<Button name="ОтборИерархияНоменклатурыПереместитьВверх" id="136">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ОтборИерархияНоменклатуры.StandardCommand.MoveUp</CommandName>
+																<ExtendedTooltip name="ОтборИерархияНоменклатурыПереместитьВверхРасширеннаяПодсказка" id="137"/>
+															</Button>
+															<Button name="ОтборИерархияНоменклатурыПереместитьВниз" id="138">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Item.ОтборИерархияНоменклатуры.StandardCommand.MoveDown</CommandName>
+																<ExtendedTooltip name="ОтборИерархияНоменклатурыПереместитьВнизРасширеннаяПодсказка" id="139"/>
+															</Button>
+														</ChildItems>
+													</ButtonGroup>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ОтборИерархияНоменклатурыРасширеннаяПодсказка" id="117"/>
+											<SearchStringAddition name="ОтборИерархияНоменклатурыСтрокаПоиска" id="118">
+												<AdditionSource>
+													<Item>ОтборИерархияНоменклатуры</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборИерархияНоменклатурыСтрокаПоискаКонтекстноеМеню" id="119"/>
+												<ExtendedTooltip name="ОтборИерархияНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="120"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ОтборИерархияНоменклатурыСостояниеПросмотра" id="121">
+												<AdditionSource>
+													<Item>ОтборИерархияНоменклатуры</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборИерархияНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="122"/>
+												<ExtendedTooltip name="ОтборИерархияНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="123"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ОтборИерархияНоменклатурыУправлениеПоиском" id="124">
+												<AdditionSource>
+													<Item>ОтборИерархияНоменклатуры</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ОтборИерархияНоменклатурыУправлениеПоискомКонтекстноеМеню" id="125"/>
+												<ExtendedTooltip name="ОтборИерархияНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="126"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="ChoiceProcessing">ОтборИерархияНоменклатурыОбработкаВыбора</Event>
+												<Event name="OnChange">ОтборИерархияНоменклатурыПриИзменении</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ОтборИерархияНоменклатурыЗначение" id="127">
+													<DataPath>ОтборИерархияНоменклатуры.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
+													<ContextMenu name="ОтборИерархияНоменклатурыЗначениеКонтекстноеМеню" id="128"/>
+													<ExtendedTooltip name="ОтборИерархияНоменклатурыЗначениеРасширеннаяПодсказка" id="129"/>
+													<Events>
+														<Event name="TextEditEnd">ОтборИерархияНоменклатурыЗначениеОкончаниеВводаТекста</Event>
+														<Event name="ChoiceProcessing">ОтборИерархияНоменклатурыЗначениеОбработкаВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<Button name="Сохранить" id="144">
+							<Type>UsualButton</Type>
+							<DefaultButton>true</DefaultButton>
+							<Enabled>false</Enabled>
+							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+							<CommandName>Form.Command.СохранитьОтборы</CommandName>
+							<ExtendedTooltip name="СохранитьРасширеннаяПодсказка" id="145"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОбщиеПараметрыУстройств" id="76">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки по умолчанию</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общие параметры устройств</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Picture>
+						<xr:Ref>StdPicture.Setting</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ГруппаОбщиеПараметрыУстройствРасширеннаяПодсказка" id="77"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаГеолокация" id="78">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Геолокация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа геолокация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаГеолокацияРасширеннаяПодсказка" id="79"/>
+							<ChildItems>
+								<InputField name="ОбновляемоеРасстояниеПоУмолчанию" id="34">
+									<DataPath>ОбновляемоеРасстояниеПоУмолчанию</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Обновляемое расстояние (м.)</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расстояние, при перемещении на которое происходит обновление местоположения сотрудника.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ContextMenu name="ОбновляемоеРасстояниеПоУмолчаниюКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ОбновляемоеРасстояниеПоУмолчаниюРасширеннаяПодсказка" id="36"/>
+									<Events>
+										<Event name="OnChange">ОбновляемоеРасстояниеПоУмолчаниюПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ПогрешностьГеоконтроляПоУмолчанию" id="49">
+									<DataPath>ПогрешностьГеоконтроляПоУмолчанию</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расстояние возможной погрешности между определением координат GPS и фактическим нахождением сотрудника.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ContextMenu name="ПогрешностьГеоконтроляПоУмолчаниюКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="ПогрешностьГеоконтроляПоУмолчаниюРасширеннаяПодсказка" id="51"/>
+									<Events>
+										<Event name="OnChange">ПогрешностьГеоконтроляПоУмолчаниюПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="МетодКонтроляПрисутствияПоУмолчанию" id="52">
+									<DataPath>МетодКонтроляПрисутствияПоУмолчанию</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Метод контроля присутсвия сотрудника на объекте для выполнения обходов и ремонтных работ.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ContextMenu name="МетодКонтроляПрисутствияПоУмолчаниюКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="МетодКонтроляПрисутствияПоУмолчаниюРасширеннаяПодсказка" id="54"/>
+									<Events>
+										<Event name="OnChange">МетодКонтроляПрисутствияПоУмолчаниюПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПараметрыУстройств" id="70">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Индивидуальные настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры устройств</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Picture>
+						<xr:Ref>CommonPicture.КомпьютерКлиент</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ГруппаПараметрыУстройствРасширеннаяПодсказка" id="71"/>
+					<ChildItems>
+						<Table name="Узлы" id="1">
+							<Representation>List</Representation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<RowSelectionMode>Row</RowSelectionMode>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Узлы</DataPath>
+							<RowPictureDataPath>Узлы.Картинка</RowPictureDataPath>
+							<RowsPicture>
+								<xr:Ref>CommonPicture.торо_КоллекцияПланыОбмена</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</RowsPicture>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="УзлыКонтекстноеМеню" id="2">
+								<Autofill>false</Autofill>
+							</ContextMenu>
+							<AutoCommandBar name="УзлыКоманднаяПанель" id="3">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ФормаОбновить" id="32">
+										<Type>CommandBarButton</Type>
+										<Representation>PictureAndText</Representation>
+										<CommandName>Form.Command.Обновить</CommandName>
+										<ExtendedTooltip name="ФормаОбновитьРасширеннаяПодсказка" id="33"/>
+									</Button>
+									<Button name="УзлыПометитьНаУдалениеНеиспользуемыеУзлы" id="58">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПометитьНаУдалениеНеиспользуемыеУзлы</CommandName>
+										<ExtendedTooltip name="УзлыПометитьНаУдалениеНеиспользуемыеУзлыРасширеннаяПодсказка" id="59"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="УзлыРасширеннаяПодсказка" id="4"/>
+							<SearchStringAddition name="УзлыСтрокаПоиска" id="5">
+								<AdditionSource>
+									<Item>Узлы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УзлыСтрокаПоискаКонтекстноеМеню" id="6"/>
+								<ExtendedTooltip name="УзлыСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="УзлыСостояниеПросмотра" id="8">
+								<AdditionSource>
+									<Item>Узлы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УзлыСостояниеПросмотраКонтекстноеМеню" id="9"/>
+								<ExtendedTooltip name="УзлыСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="УзлыУправлениеПоиском" id="11">
+								<AdditionSource>
+									<Item>Узлы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="УзлыУправлениеПоискомКонтекстноеМеню" id="12"/>
+								<ExtendedTooltip name="УзлыУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="УзлыНаименование" id="14">
+									<DataPath>Узлы.Наименование</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыНаименованиеКонтекстноеМеню" id="15"/>
+									<ExtendedTooltip name="УзлыНаименованиеРасширеннаяПодсказка" id="16"/>
+								</InputField>
+								<InputField name="УзлыОбновляемоеРасстояние" id="37">
+									<DataPath>Узлы.ОбновляемоеРасстояние</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыОбновляемоеРасстояниеКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="УзлыОбновляемоеРасстояниеРасширеннаяПодсказка" id="39"/>
+									<Events>
+										<Event name="OnChange">УзлыОбновляемоеРасстояниеПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="УзлыИмяУстройства" id="20">
+									<DataPath>Узлы.ИмяУстройства</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыИмяУстройстваКонтекстноеМеню" id="21"/>
+									<ExtendedTooltip name="УзлыИмяУстройстваРасширеннаяПодсказка" id="22"/>
+								</InputField>
+								<InputField name="УзлыПоследнийПользователь" id="23">
+									<DataPath>Узлы.ПоследнийПользователь</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыПоследнийПользовательКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="УзлыПоследнийПользовательРасширеннаяПодсказка" id="25"/>
+								</InputField>
+								<InputField name="УзлыДатаПоследнегоСоединения" id="26">
+									<DataPath>Узлы.ДатаПоследнегоСоединения</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыДатаПоследнегоСоединенияКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="УзлыДатаПоследнегоСоединенияРасширеннаяПодсказка" id="28"/>
+								</InputField>
+								<InputField name="УзлыУзел" id="29">
+									<DataPath>Узлы.Узел</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыУзелКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="УзлыУзелРасширеннаяПодсказка" id="31"/>
+								</InputField>
+								<InputField name="УзлыМетодКонтроляПрисутствия" id="55">
+									<DataPath>Узлы.МетодКонтроляПрисутствия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыМетодКонтроляПрисутствияКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="УзлыМетодКонтроляПрисутствияРасширеннаяПодсказка" id="57"/>
+									<Events>
+										<Event name="OnChange">УзлыМетодКонтроляПрисутствияПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="УзлыПогрешность" id="46">
+									<DataPath>Узлы.Погрешность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УзлыПогрешностьКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="УзлыПогрешностьРасширеннаяПодсказка" id="48"/>
+									<Events>
+										<Event name="OnChange">УзлыПогрешностьПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.торо_МобильныеПриложения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Узлы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Узлы</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Узел" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Узел</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ExchangePlanRef.mobileBrigades</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИмяУстройства" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя устройства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДатаПоследнегоСоединения" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата последнего соединения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПоследнийПользователь" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Последний пользователь</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ОбновляемоеРасстояние" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обновляемое расстояние</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Погрешность" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Погрешность геоконтроля (м.)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="МетодКонтроляПрисутствия" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контроль присутствия на объекте</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_МетодыКонтроляПрисутствияНаОбъекте</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИДМобильногоУстройства" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИДМобильного устройства</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ОбновляемоеРасстояниеПоУмолчанию" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновляемое расстояние (м.)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПогрешностьГеоконтроляПоУмолчанию" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Погрешность геоконтроля (м.)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МетодКонтроляПрисутствияПоУмолчанию" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Метод контроля присутствия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.торо_МетодыКонтроляПрисутствияНаОбъекте</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РазмерПакета" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Размер пакета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодЗагрузкиДокументов" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период загрузки документов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборВидыНоменклатуры" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор виды номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.ВидыНоменклатуры</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="ИспользоватьОтборПоВидамНоменклатуры" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по видам номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьОтборПоИерархииНоменклатуры" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по папкам (с вложенными)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтборИерархияНоменклатуры" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор иерархия номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Обновить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Обновить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПометитьНаУдалениеНеиспользуемыеУзлы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить на удаление неиспользуемые узлы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить на удаление неиспользуемые узлы, а также снять пометку на удаление с узлов, которые прикреплены к устройству</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПометитьНаУдалениеНеиспользуемыеУзлы</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="СохранитьОтборы" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить изменения отборов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить отборы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Write</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СохранитьОтборы</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>
