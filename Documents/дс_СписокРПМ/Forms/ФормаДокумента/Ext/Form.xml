@@ -501,6 +501,7 @@
 								</InputField>
 								<InputField name="СписокРПМНоменклатураАртикул" id="137">
 									<DataPath>СписокРПМ.Номенклатура.Артикул</DataPath>
+									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
 									<ContextMenu name="СписокРПМНоменклатураАртикулКонтекстноеМеню" id="138"/>
 									<ExtendedTooltip name="СписокРПМНоменклатураАртикулРасширеннаяПодсказка" id="139"/>
@@ -508,6 +509,12 @@
 								<InputField name="СписокРПМНоменклатура" id="110">
 									<DataPath>СписокРПМ.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>false</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
+									<CreateButton>false</CreateButton>
+									<QuickChoice>false</QuickChoice>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
 									<ContextMenu name="СписокРПМНоменклатураКонтекстноеМеню" id="111"/>
 									<ExtendedTooltip name="СписокРПМНоменклатураРасширеннаяПодсказка" id="112"/>
 									<Events>
@@ -776,6 +783,72 @@
 						</v8:item>
 					</ToolTip>
 					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="731"/>
+				</Page>
+				<Page name="СкладыДляКонтроляОстатка" id="784">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады для контроля остатка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады для контроля остатка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СкладыДляКонтроляОстаткаРасширеннаяПодсказка" id="785"/>
+					<ChildItems>
+						<Table name="Склады" id="765">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Склады</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СкладыКонтекстноеМеню" id="766"/>
+							<AutoCommandBar name="СкладыКоманднаяПанель" id="767"/>
+							<ExtendedTooltip name="СкладыРасширеннаяПодсказка" id="768"/>
+							<SearchStringAddition name="СкладыСтрокаПоиска" id="769">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыСтрокаПоискаКонтекстноеМеню" id="770"/>
+								<ExtendedTooltip name="СкладыСтрокаПоискаРасширеннаяПодсказка" id="771"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СкладыСостояниеПросмотра" id="772">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыСостояниеПросмотраКонтекстноеМеню" id="773"/>
+								<ExtendedTooltip name="СкладыСостояниеПросмотраРасширеннаяПодсказка" id="774"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СкладыУправлениеПоиском" id="775">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыУправлениеПоискомКонтекстноеМеню" id="776"/>
+								<ExtendedTooltip name="СкладыУправлениеПоискомРасширеннаяПодсказка" id="777"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СкладыНомерСтроки" id="778">
+									<DataPath>Объект.Склады.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СкладыНомерСтрокиКонтекстноеМеню" id="779"/>
+									<ExtendedTooltip name="СкладыНомерСтрокиРасширеннаяПодсказка" id="780"/>
+								</LabelField>
+								<InputField name="СкладыСклад" id="781">
+									<DataPath>Объект.Склады.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СкладыСкладКонтекстноеМеню" id="782"/>
+									<ExtendedTooltip name="СкладыСкладРасширеннаяПодсказка" id="783"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
 				</Page>
 			</ChildItems>
 		</Pages>

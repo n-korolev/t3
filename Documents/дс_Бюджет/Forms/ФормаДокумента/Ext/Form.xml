@@ -59,18 +59,42 @@
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="20"/>
 					<ChildItems>
-						<LabelDecoration name="БюджетныйПериодЗаголовок" id="21">
-							<TextColor>style:AccentColor</TextColor>
-							<Font ref="style:NormalTextFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
-							<Title formatted="false">
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Бюджетный период</v8:content>
-								</v8:item>
-							</Title>
-							<ContextMenu name="БюджетныйПериодЗаголовокКонтекстноеМеню" id="22"/>
-							<ExtendedTooltip name="БюджетныйПериодЗаголовокРасширеннаяПодсказка" id="23"/>
-						</LabelDecoration>
+						<UsualGroup name="Группа7" id="128">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="129"/>
+							<ChildItems>
+								<PictureDecoration name="Декорация1" id="130">
+									<Visible>false</Visible>
+									<Width>2</Width>
+									<Height>1</Height>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>План закупок создан</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Picture>
+										<xr:Ref>StdPicture.CheckSyntax</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="132"/>
+								</PictureDecoration>
+								<LabelDecoration name="БюджетныйПериодЗаголовок" id="21">
+									<TextColor>style:AccentColor</TextColor>
+									<Font ref="style:NormalTextFont" height="10" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Бюджетный период</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="БюджетныйПериодЗаголовокКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="БюджетныйПериодЗаголовокРасширеннаяПодсказка" id="23"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
 						<UsualGroup name="Группа5" id="27">
 							<Group>AlwaysHorizontal</Group>
 							<Representation>None</Representation>
@@ -146,6 +170,7 @@
 					<ChildItems>
 						<Table name="СводныеДанныеПоКатегориямБюджета" id="33">
 							<ReadOnly>true</ReadOnly>
+							<Footer>true</Footer>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -188,6 +213,13 @@
 								<InputField name="СводныеДанныеПоКатегориямБюджетаКатегорияБюджета" id="49">
 									<DataPath>Объект.СводныеДанныеПоКатегориямБюджета.КатегорияБюджета</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<FooterText>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ИТОГО:</v8:content>
+										</v8:item>
+									</FooterText>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="СводныеДанныеПоКатегориямБюджетаКатегорияБюджетаКонтекстноеМеню" id="50"/>
 									<ExtendedTooltip name="СводныеДанныеПоКатегориямБюджетаКатегорияБюджетаРасширеннаяПодсказка" id="51"/>
@@ -195,6 +227,7 @@
 								<InputField name="СводныеДанныеПоКатегориямБюджетаСуммаПоПотребностям" id="52">
 									<DataPath>Объект.СводныеДанныеПоКатегориямБюджета.СуммаПоПотребностям</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.СводныеДанныеПоКатегориямБюджета.TotalСуммаПоПотребностям</FooterDataPath>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="СводныеДанныеПоКатегориямБюджетаСуммаПоПотребностямКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="СводныеДанныеПоКатегориямБюджетаСуммаПоПотребностямРасширеннаяПодсказка" id="54"/>
@@ -220,6 +253,7 @@
 					<ChildItems>
 						<Table name="Товары" id="103">
 							<ReadOnly>true</ReadOnly>
+							<Footer>true</Footer>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -259,16 +293,50 @@
 									<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="117"/>
 									<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="118"/>
 								</LabelField>
-								<InputField name="ТоварыНоменклатура" id="119">
-									<DataPath>Объект.Товары.Номенклатура</DataPath>
-									<EditMode>EnterOnInput</EditMode>
-									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-									<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="120"/>
-									<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="121"/>
-								</InputField>
+								<ColumnGroup name="ТоварыГруппа1" id="133">
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="ТоварыГруппа1РасширеннаяПодсказка" id="134"/>
+									<ChildItems>
+										<PictureField name="ТоварыИнвестиционнаяДеятельность" id="135">
+											<DataPath>Объект.Товары.ИнвестиционнаяДеятельность</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Инвестиционная деятельность</v8:content>
+												</v8:item>
+											</ToolTip>
+											<EditMode>EnterOnInput</EditMode>
+											<ShowInHeader>false</ShowInHeader>
+											<Width>2</Width>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>2</MaxWidth>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ValuesPicture>
+												<xr:Ref>CommonPicture.дс_ИнвестДеятельность</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</ValuesPicture>
+											<ContextMenu name="ТоварыИнвестиционнаяДеятельностьКонтекстноеМеню" id="136"/>
+											<ExtendedTooltip name="ТоварыИнвестиционнаяДеятельностьРасширеннаяПодсказка" id="137"/>
+										</PictureField>
+										<InputField name="ТоварыНоменклатура" id="119">
+											<DataPath>Объект.Товары.Номенклатура</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="120"/>
+											<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="121"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
 								<InputField name="ТоварыКоличество" id="122">
 									<DataPath>Объект.Товары.Количество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<FooterText>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ИТОГО:</v8:content>
+										</v8:item>
+									</FooterText>
+									<FooterHorizontalAlign>Right</FooterHorizontalAlign>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="ТоварыКоличествоРасширеннаяПодсказка" id="124"/>
@@ -276,6 +344,7 @@
 								<InputField name="ТоварыСтоимость" id="125">
 									<DataPath>Объект.Товары.Стоимость</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.Товары.TotalСтоимость</FooterDataPath>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ТоварыСтоимостьКонтекстноеМеню" id="126"/>
 									<ExtendedTooltip name="ТоварыСтоимостьРасширеннаяПодсказка" id="127"/>

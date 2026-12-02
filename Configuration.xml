@@ -1370,6 +1370,7 @@
 			<CommonPicture>ЯндексКарты</CommonPicture>
 			<CommonPicture>дс_ИсполнителиНеВПределахДня</CommonPicture>
 			<CommonPicture>дс_ОсновнаяКвалификацияИсполнителя</CommonPicture>
+			<CommonPicture>дс_ИнвестДеятельность</CommonPicture>
 			<SessionParameter>АвторизованныйПользователь</SessionParameter>
 			<SessionParameter>БуферОбмена</SessionParameter>
 			<SessionParameter>ВерсииШаблоновОграниченияДоступа</SessionParameter>
@@ -2060,6 +2061,13 @@
 			<Role>дс_ЧтениеДоступностьСотрудников</Role>
 			<Role>дс_ЧтениеДанныхПоЛимитам</Role>
 			<Role>дс_ИспользованиеМобильногоПриложения</Role>
+			<Role>дс_НастройкаИнтеграцииСОмникомм</Role>
+			<Role>дс_ЧтениеДокументовВыпускаПродукции</Role>
+			<Role>дс_ДобавлениеИзменениеДокументовВыпускаПродукции</Role>
+			<Role>дс_РПМПросмотр</Role>
+			<Role>дс_ЧтениеИПросмотрМестонахожденияОР</Role>
+			<Role>дс_ДобавлениеИРедактированиеМестонахожденияОР</Role>
+			<Role>дс_СозданиеЗаявокПоРемонтамИнвестиционнойДеятельности</Role>
 			<CommonTemplate>EmptyProjectXMLDoc</CommonTemplate>
 			<CommonTemplate>ProjectXMLSchema</CommonTemplate>
 			<CommonTemplate>ВнешняяКомпонентаРутокенМобильногоЭДО</CommonTemplate>
@@ -3121,6 +3129,7 @@
 			<CommonModule>дс_ПодменныйФондКлиент</CommonModule>
 			<CommonModule>дс_ОбновлениеГрафиковППР</CommonModule>
 			<CommonModule>дс_ОбменМобильныйТОиР_События</CommonModule>
+			<CommonModule>дс_РаботаССотрудникамиИДоступностью</CommonModule>
 			<CommonAttribute>АдресМестонахожденияЯзык1</CommonAttribute>
 			<CommonAttribute>АдресМестонахожденияЯзык2</CommonAttribute>
 			<CommonAttribute>КомментарийЯзык1</CommonAttribute>
@@ -3501,6 +3510,8 @@
 			<ScheduledJob>дс_ИнтеграцияСОмникомНаработка</ScheduledJob>
 			<ScheduledJob>дс_ОбновлениеГрафиковППР</ScheduledJob>
 			<ScheduledJob>дс_ИнтеграцияСОмникомКонтрПоказатели</ScheduledJob>
+			<ScheduledJob>дс_ОбновлениеПлановойДоступностиПерсонала</ScheduledJob>
+			<ScheduledJob>дс_ИнтеграцияСОмникомСостОбРемонта</ScheduledJob>
 			<SettingsStorage>БуферыОбменаНовостей</SettingsStorage>
 			<SettingsStorage>НастройкиНовостей</SettingsStorage>
 			<SettingsStorage>ХранилищеВариантовОтчетов</SettingsStorage>
@@ -4275,6 +4286,11 @@
 			<Constant>дс_ИспользоватьРемонтныеБригады</Constant>
 			<Constant>дс_ОсновнойСпособНазначенияИсполнителей</Constant>
 			<Constant>дс_АдресацияРаботПоСотрудникам</Constant>
+			<Constant>дс_ГраницаСозданияПлановойДоступностиПерсонала</Constant>
+			<Constant>дс_ДопустимоеПревышениеБюджетаЗаявкиНаРемонт</Constant>
+			<Constant>дс_ДатаНачалаВеденияРаздельногоБюджетаПодразделений</Constant>
+			<Constant>дс_ВидЭксплуатацииПростой</Constant>
+			<Constant>дс_ВидЭксплуатацииЭксплуатация</Constant>
 			<CommonForm>АдресРеестраМЧД</CommonForm>
 			<CommonForm>БлокировкаРаботыСВнешнимиРесурсами</CommonForm>
 			<CommonForm>БлокировкаРаботыССервисамиИнтернетПоддержки</CommonForm>
@@ -4659,6 +4675,9 @@
 			<Document>дс_Бюджет</Document>
 			<Document>дс_СписокРПМ</Document>
 			<Document>дс_ЗаказРПМ</Document>
+			<Document>дс_ПланированиеВыпускаПродукции</Document>
+			<Document>дс_ВыпускПродукции</Document>
+			<Document>дс_КорректировкиЗаявок</Document>
 			<DocumentJournal>КадровыеДокументы</DocumentJournal>
 			<Enum>АмортизационныеГруппы</Enum>
 			<Enum>ВариантЛогинаПароляДляЛентыНовостей</Enum>
@@ -5007,8 +5026,10 @@
 			<Report>дс_КонтрольБюджета</Report>
 			<Report>дс_КонтрольБюджетаГодовой</Report>
 			<Report>дс_КонтрольБюджетаДетализация</Report>
-			<Report>дс_СправкаКРазделуПроизводственныхПоказателей</Report>
+			<Report>дс_ОтчетКСправкеОценкиРемПерсонала</Report>
 			<Report>дс_УчетХодимостиНоменклатуры</Report>
+			<Report>дс_СправкаПроизводственныеПоказатели</Report>
+			<Report>дс_УчетНаработкиИРасходаНоменклатуры</Report>
 			<DataProcessor>АвтоматическоеИзвлечениеТекстов</DataProcessor>
 			<DataProcessor>АктивныеПользователи</DataProcessor>
 			<DataProcessor>БизнесСеть</DataProcessor>
@@ -5602,6 +5623,13 @@
 			<InformationRegister>дс_ДатыЗапрета</InformationRegister>
 			<InformationRegister>дс_ПараметрыМобильныхУстройств</InformationRegister>
 			<InformationRegister>дс_СтатусыРемонтовПоСотрудникам</InformationRegister>
+			<InformationRegister>дс_БюджетыПоЗаявкам</InformationRegister>
+			<InformationRegister>дс_СпособыСогласованияДополнительные</InformationRegister>
+			<InformationRegister>дс_ЛимитыСпособовСогласования</InformationRegister>
+			<InformationRegister>дс_ИсключаемаяНоменклатура</InformationRegister>
+			<InformationRegister>дс_ТекущиеЗначенияКонтролируемыхПоказателейОмником</InformationRegister>
+			<InformationRegister>дс_СтатусыЗаявокДляОсвобожденияЛимита</InformationRegister>
+			<InformationRegister>дс_МестонахождениеОР</InformationRegister>
 			<AccumulationRegister>ЗаказыНаВнутреннееПотребление</AccumulationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>торо_ВремяНахожденияВСостоянии</AccumulationRegister>
@@ -5630,6 +5658,8 @@
 			<AccumulationRegister>Удалитьторо_ВыполняемыеРемонтныеРаботыПоРегламентнымМероприятиям</AccumulationRegister>
 			<AccumulationRegister>Удалитьторо_ЗапланированныеРемонтныеРаботы</AccumulationRegister>
 			<AccumulationRegister>дс_БюджетныеЛимиты</AccumulationRegister>
+			<AccumulationRegister>дс_ПланВыпускаПродукции</AccumulationRegister>
+			<AccumulationRegister>дс_ФактическийВыпускПродукции</AccumulationRegister>
 			<ChartOfCharacteristicTypes>ДополнительныеРеквизитыИСведения</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>КатегорииНовостей</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ОбъектыАдресацииЗадач</ChartOfCharacteristicTypes>
